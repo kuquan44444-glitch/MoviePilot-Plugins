@@ -4,13 +4,15 @@
     "MediaInfo命名增强": "MediaInfo Naming Enhancer",
     "为整理模板提供HDR、编码、音频、Atmos、字幕及发布组兜底字段": "Provides HDR, codec, audio, Atmos, subtitle and release-group fallback fields for organizing templates",
     "启用插件": "Enable plugin",
-    "注入 miVideoFormat、miHdrFormat、miVideoCodec、miVideoBit、miAudioCodec、miAtmos、miSubtitle、miReleaseGroup 模板变量。只读取媒体头信息，不修改源文件。": "Injects miVideoFormat, miHdrFormat, miVideoCodec, miVideoBit, miAudioCodec, miAtmos, miSubtitle and miReleaseGroup template variables. Reads media header info only; never modifies source files."
+    "注入 miVideoFormat、miHdrFormat、miVideoCodec、miVideoBit、miAudioCodec、miAtmos、miSubtitle、miReleaseGroup 模板变量。只读取媒体头信息，不修改源文件。": "Injects miVideoFormat, miHdrFormat, miVideoCodec, miVideoBit, miAudioCodec, miAtmos, miSubtitle and miReleaseGroup template variables. Reads media header info only; never modifies source files.",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "MediaInfo命令行路径": "Đường dẫn dòng lệnh MediaInfo",
     "MediaInfo命名增强": "Tăng cường đặt tên MediaInfo",
     "为整理模板提供HDR、编码、音频、Atmos、字幕及发布组兜底字段": "Cung cấp trường dự phòng HDR, mã hóa, âm thanh, Atmos, phụ đề và nhóm phát hành cho mẫu sắp xếp",
     "启用插件": "Bật plugin",
-    "注入 miVideoFormat、miHdrFormat、miVideoCodec、miVideoBit、miAudioCodec、miAtmos、miSubtitle、miReleaseGroup 模板变量。只读取媒体头信息，不修改源文件。": "Tiêm biến mẫu miVideoFormat, miHdrFormat, miVideoCodec, miVideoBit, miAudioCodec, miAtmos, miSubtitle, miReleaseGroup. Chỉ đọc thông tin đầu media, không sửa file gốc."
+    "注入 miVideoFormat、miHdrFormat、miVideoCodec、miVideoBit、miAudioCodec、miAtmos、miSubtitle、miReleaseGroup 模板变量。只读取媒体头信息，不修改源文件。": "Tiêm biến mẫu miVideoFormat, miHdrFormat, miVideoCodec, miVideoBit, miAudioCodec, miAtmos, miSubtitle, miReleaseGroup. Chỉ đọc thông tin đầu media, không sửa file gốc.",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

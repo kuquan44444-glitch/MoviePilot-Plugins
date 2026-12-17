@@ -16,7 +16,7 @@ class MediaInfoRenameEnhancer(_PluginBase):
 
     plugin_name = "MediaInfo命名增强"
     plugin_desc = "为整理模板提供HDR、编码、音频、Atmos、字幕及发布组兜底字段"
-    plugin_version = "1.0.0"
+    plugin_version = "1.0.1"
     plugin_author = "annanygy"
     plugin_config_prefix = "mediainforenameenhancer_"
     plugin_order = 20

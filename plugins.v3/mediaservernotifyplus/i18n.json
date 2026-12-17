@@ -110,7 +110,8 @@
     "通知预览": "Notification preview",
     "陈张太康、凌振赫、常文涛、万舒心、刘思岑": "陈张太康、凌振赫、常文涛、万舒心、刘思岑",
     "需在所选媒体服务器中设置 Webhooks，并勾选对应的通知项。": "Set up Webhooks in the selected media server and check the corresponding notification items.",
-    "预览": "Preview"
+    "预览": "Preview",
+    "界面文案接入 en-US / vi-VN 多语言（i18n.json 与前端运行时，dist 已重新构建），通知、服务名称与运行时提示同步补齐译文。": "UI text now supports en-US / vi-VN (i18n.json and frontend runtime, dist rebuilt); notifications, service names, and runtime messages are translated too."
   },
   "vi-VN": {
     "66.66.66.66 本地局域网": "66.66.66.66 mạng nội bộ",
@@ -141,8 +142,8 @@
     "回调地址为：": "Địa chỉ gọi lại:",
     "地区": "Khu vực",
     "媒体库": "Thư viện media",
-    "媒体库分类": "Danh mục thư viện",
-    "媒体库通知": "Thông báo thư viện",
+    "媒体库分类": "Danh mục thư viện media",
+    "媒体库通知": "Thông báo thư viện media",
     "媒体文件从媒体库移除时通知": "Thông báo khi tệp media bị gỡ khỏi thư viện",
     "媒体文件加入媒体库时通知": "Thông báo khi tệp media được thêm vào thư viện",
     "媒体服务器": "Máy chủ media",
@@ -223,6 +224,7 @@
     "通知预览": "Xem trước thông báo",
     "陈张太康、凌振赫、常文涛、万舒心、刘思岑": "陈张太康、凌振赫、常文涛、万舒心、刘思岑",
     "需在所选媒体服务器中设置 Webhooks，并勾选对应的通知项。": "Cần đặt Webhooks trong máy chủ media đã chọn và tick mục thông báo tương ứng.",
-    "预览": "Xem trước"
+    "预览": "Xem trước",
+    "界面文案接入 en-US / vi-VN 多语言（i18n.json 与前端运行时，dist 已重新构建），通知、服务名称与运行时提示同步补齐译文。": "Giao diện hỗ trợ en-US / vi-VN (i18n.json và runtime frontend, dist đã build lại); thông báo, tên dịch vụ và gợi ý khi chạy cũng đã dịch."
   }
 }

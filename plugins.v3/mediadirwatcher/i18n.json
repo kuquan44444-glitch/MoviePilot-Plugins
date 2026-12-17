@@ -19,7 +19,11 @@
     "跟随系统设置": "Follow system settings",
     "路径需为 MoviePilot 容器内能访问到的路径。容器已挂载宿主 /media -> /media，故一般填写 /media/磁盘/目录 即可。 TV 剧按“剧集文件夹/季文件夹/剧集文件”结构可正确识别为单部剧（不会每集重复通知）。": "Paths must be accessible inside the MoviePilot container. The container mounts host /media to /media, so /media/disk/folder usually works. TV series in a \"series folder/season folder/episode file\" structure are recognized as a single series (no per-episode duplicate notifications).",
     "选填": "Optional",
-    "通知接收用户ID(留空=默认)": "Notification recipient user ID (blank = default)"
+    "通知接收用户ID(留空=默认)": "Notification recipient user ID (blank = default)",
+    "扫描完成": "Scan complete",
+    "🎬 新增{}：{}": "🎬 New {}: {}",
+    "📁 发现新增目录/文件：{}": "📁 New directory/file found: {}",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "写入NFO刮削(生成元数据文件)": "Ghi metadata NFO (tạo file metadata)",
@@ -31,8 +35,8 @@
     "电影": "Phim lẻ",
     "电视剧": "Phim truyền hình",
     "监控目录(每行一个，容器内能访问到的路径)": "Thư mục giám sát (mỗi dòng một thư mục, đường dẫn truy cập được trong container)",
-    "监控飞牛NAS指定目录，发现新增电影/电视剧后通过MP通知并刮削元数据(TMDB/豆瓣)。": "Giám sát thư mục chỉ định trên NAS fnOS, phát hiện phim lẻ/phim truyền hình mới sẽ thông báo qua MP và lấy metadata (TMDB/Douban).",
-    "目录新增监控刮削": "Giám sát thư mục & lấy metadata",
+    "监控飞牛NAS指定目录，发现新增电影/电视剧后通过MP通知并刮削元数据(TMDB/豆瓣)。": "Giám sát thư mục chỉ định trên NAS fnOS, phát hiện phim lẻ/phim truyền hình mới sẽ thông báo qua MP và lấy thông tin media (TMDB/Douban).",
+    "目录新增监控刮削": "Giám sát thư mục & lấy thông tin media",
     "立即扫描监控目录，发现并处理新增媒体": "Quét ngay thư mục giám sát, phát hiện và xử lý media mới",
     "立即运行一次": "Chạy ngay một lần",
     "自动识别": "Tự nhận diện",
@@ -41,6 +45,10 @@
     "跟随系统设置": "Theo cài đặt hệ thống",
     "路径需为 MoviePilot 容器内能访问到的路径。容器已挂载宿主 /media -> /media，故一般填写 /media/磁盘/目录 即可。 TV 剧按“剧集文件夹/季文件夹/剧集文件”结构可正确识别为单部剧（不会每集重复通知）。": "Đường dẫn phải là đường dẫn truy cập được trong container MoviePilot. Container đã gắn /media của máy chủ tới /media, nên thường điền /media/ổ đĩa/thư mục là được. Phim bộ TV theo cấu trúc \"thư mục phim/thư mục mùa/file tập\" nhận diện đúng thành một bộ phim (không thông báo lặp mỗi tập).",
     "选填": "Tùy chọn",
-    "通知接收用户ID(留空=默认)": "ID người dùng nhận thông báo (để trống = mặc định)"
+    "通知接收用户ID(留空=默认)": "ID người dùng nhận thông báo (để trống = mặc định)",
+    "扫描完成": "Quét hoàn tất",
+    "🎬 新增{}：{}": "🎬 Mới thêm {}: {}",
+    "📁 发现新增目录/文件：{}": "📁 Phát hiện thư mục/file mới: {}",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

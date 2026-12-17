@@ -30,7 +30,7 @@ class MediaDownloadFolder(_PluginBase):
     plugin_name = "媒体下载目录"
     plugin_desc = "按整理命名格式把同一影视作品的下载归入一个目录。"
     plugin_icon = "Moviepilot_A.png"
-    plugin_version = "1.0.1"
+    plugin_version = "1.0.2"
     plugin_author = "cwd0204"
     author_url = "https://github.com/cwd0204"
     plugin_config_prefix = "mediadownloadfolder_"

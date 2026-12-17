@@ -8,7 +8,8 @@
     "媒体下载目录已停用": "Media download folder is disabled",
     "已启用媒体下载目录": "Media download folder enabled",
     "按整理命名格式把同一影视作品的下载归入一个目录。": "Groups downloads of the same movie or show into one folder using the library naming format.",
-    "目录改名、删除或路径变化后，请重新选择。": "After a folder is renamed, deleted or its path changes, select it again."
+    "目录改名、删除或路径变化后，请重新选择。": "After a folder is renamed, deleted or its path changes, select it again.",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "{}（已失效，请重新选择）": "{} (đã hết hiệu lực, hãy chọn lại)",
@@ -19,6 +20,7 @@
     "媒体下载目录已停用": "Thư mục tải phim đã tắt",
     "已启用媒体下载目录": "Đã bật thư mục tải phim",
     "按整理命名格式把同一影视作品的下载归入一个目录。": "Gom các lượt tải của cùng một phim/bộ phim vào một thư mục theo định dạng đặt tên của thư viện.",
-    "目录改名、删除或路径变化后，请重新选择。": "Sau khi thư mục đổi tên, bị xóa hoặc đường dẫn thay đổi, hãy chọn lại."
+    "目录改名、删除或路径变化后，请重新选择。": "Sau khi thư mục đổi tên, bị xóa hoặc đường dẫn thay đổi, hãy chọn lại.",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

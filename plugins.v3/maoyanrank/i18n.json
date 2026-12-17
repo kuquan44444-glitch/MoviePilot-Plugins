@@ -30,7 +30,8 @@
     "芒果榜单条数": "Mango chart item count",
     "芒果热门订阅": "Mango trending subscription",
     "订阅时间：{}": "Subscription time: {}",
-    "订阅类型": "Subscription type"
+    "订阅类型": "Subscription type",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "5位cron表达式，留空自动": "Biểu thức cron 5 trường; để trống để tự động",
@@ -48,7 +49,7 @@
     "清理历史记录": "Xóa lịch sử",
     "爱奇艺榜单条数": "Số mục bảng xếp hạng iQIYI",
     "爱奇艺热门订阅": "Đăng ký theo dõi thịnh hành iQIYI",
-    "猫眼榜单订阅": "Đăng ký bảng xếp hạng Maoyan",
+    "猫眼榜单订阅": "Đăng ký theo dõi bảng xếp hạng Maoyan",
     "电影榜单条数": "Số mục bảng xếp hạng phim lẻ",
     "电影票房榜单": "Bảng doanh thu phim lẻ",
     "电视剧热度榜单": "Bảng độ nóng phim truyền hình",
@@ -63,6 +64,7 @@
     "芒果榜单条数": "Số mục bảng xếp hạng Mango",
     "芒果热门订阅": "Đăng ký theo dõi thịnh hành Mango",
     "订阅时间：{}": "Thời gian đăng ký theo dõi: {}",
-    "订阅类型": "Loại đăng ký theo dõi"
+    "订阅类型": "Loại đăng ký theo dõi",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

@@ -22,7 +22,8 @@
     "群聊会话过期秒数": "Group session expiry (seconds)",
     "群聊消息类型（留空跟随私聊设置）": "Group message types (blank follows private chat settings)",
     "通过NapCat（OneBot11）接口完整接管QQ渠道：向好友或群聊发送全部通知，支持按用户绑定通知目标，并接收QQ消息作为远程命令控制MoviePilot。": "Fully takes over the QQ channel via the NapCat (OneBot11) API: sends all notifications to friends or groups, supports per-user notification targets, and receives QQ messages as remote commands to control MoviePilot.",
-    "默认300，@激活后有效时长，超时需重新@": "Default 300, validity after @ activation; @ again after timeout"
+    "默认300，@激活后有效时长，超时需重新@": "Default 300, validity after @ activation; @ again after timeout",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "AccessToken（可选）": "AccessToken (tùy chọn)",
@@ -47,6 +48,7 @@
     "群聊会话过期秒数": "Số giây hết hạn phiên chat nhóm",
     "群聊消息类型（留空跟随私聊设置）": "Loại tin chat nhóm (để trống theo cài đặt chat riêng)",
     "通过NapCat（OneBot11）接口完整接管QQ渠道：向好友或群聊发送全部通知，支持按用户绑定通知目标，并接收QQ消息作为远程命令控制MoviePilot。": "Qua API NapCat (OneBot11) tiếp quản toàn bộ kênh QQ: gửi mọi thông báo tới bạn bè hoặc nhóm, hỗ trợ gắn đích thông báo theo người dùng, và nhận tin QQ làm lệnh từ xa điều khiển MoviePilot.",
-    "默认300，@激活后有效时长，超时需重新@": "Mặc định 300, thời gian hiệu lực sau khi kích hoạt bằng @, hết giờ cần @ lại"
+    "默认300，@激活后有效时长，超时需重新@": "Mặc định 300, thời gian hiệu lực sau khi kích hoạt bằng @, hết giờ cần @ lại",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

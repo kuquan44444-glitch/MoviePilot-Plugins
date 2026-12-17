@@ -27,7 +27,7 @@ class NapCatMsg(_PluginBase):
     # 插件图标
     plugin_icon = "https://raw.githubusercontent.com/jxxghp/MoviePilot-Plugins/main/icons/QQ.png"
     # 插件版本，需与 package.v3.json 中保持一致
-    plugin_version = "1.5.0"
+    plugin_version = "1.5.1"
     # 插件作者
     plugin_author = "gy520187"
     # 作者主页
