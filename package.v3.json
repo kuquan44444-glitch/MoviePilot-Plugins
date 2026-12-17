@@ -3,6 +3,18 @@
     "name": "简单观影日历",
     "description": "查看电影数字版、蓝光和国内电影流媒体上线时间，可手动添加到MP首页仪表盘方便查看。",
     "labels": "影视,日历,探索,仪表盘",
+    "i18n": {
+      "en-US": {
+        "name": "Simple Movie Calendar",
+        "description": "See digital, Blu-ray and Chinese streaming release dates for movies, and optionally pin them to the MoviePilot home dashboard.",
+        "labels": "Movies & TV,Calendar,Discover,Dashboard"
+      },
+      "vi-VN": {
+        "name": "Lịch chiếu phim đơn giản",
+        "description": "Xem ngày phát hành bản số, Blu-ray và trên nền tảng chiếu phim Trung Quốc, có thể ghim lên bảng điều khiển trang chủ MoviePilot.",
+        "labels": "Phim & TV,Lịch,Khám phá,Bảng điều khiển"
+      }
+    },
     "version": "0.1.10",
     "icon": "https://raw.githubusercontent.com/jxxghp/MoviePilot-Plugins/main/icons/SimpleMovieCalendar.png",
     "author": "随风飞翔",
@@ -28,6 +40,18 @@
     "name": "媒体下载目录",
     "description": "按整理命名格式把同一影视作品的下载归入一个目录。",
     "labels": "下载",
+    "i18n": {
+      "en-US": {
+        "name": "Media Download Folder",
+        "description": "Groups downloads of the same movie or show into one folder using the library naming format.",
+        "labels": "Download"
+      },
+      "vi-VN": {
+        "name": "Thư mục tải phim",
+        "description": "Gom các lượt tải của cùng một phim/bộ phim vào một thư mục theo định dạng đặt tên của thư viện.",
+        "labels": "Tải xuống"
+      }
+    },
     "version": "1.0.1",
     "icon": "Moviepilot_A.png",
     "author": "cwd0204",
@@ -42,6 +66,18 @@
     "name": "Tracker替换",
     "description": "批量替换修改种子tracker。",
     "labels": "做种",
+    "i18n": {
+      "en-US": {
+        "name": "Tracker Editor",
+        "description": "Batch-replace or edit torrent trackers.",
+        "labels": "Seeding"
+      },
+      "vi-VN": {
+        "name": "Thay tracker",
+        "description": "Thay thế hoặc chỉnh sửa tracker của torrent hàng loạt.",
+        "labels": "Seed"
+      }
+    },
     "version": "2.0",
     "icon": "trackereditor_A.png",
     "author": "honue",
@@ -57,6 +93,18 @@
     "name": "种子黑名单",
     "description": "按关键词、站点或下载历史的同站同名种子永久屏蔽下载。",
     "labels": "下载,过滤",
+    "i18n": {
+      "en-US": {
+        "name": "Torrent Blacklist",
+        "description": "Permanently blocks downloads by keyword, site, or same-name torrents from the same site in download history.",
+        "labels": "Download,Filter"
+      },
+      "vi-VN": {
+        "name": "Danh sách chặn torrent",
+        "description": "Chặn vĩnh viễn việc tải theo từ khóa, trang nguồn, hoặc torrent cùng tên cùng trang trong lịch sử tải.",
+        "labels": "Tải xuống,Lọc"
+      }
+    },
     "version": "1.0.0",
     "icon": "Moviepilot_A.png",
     "author": "cwd0204",
@@ -71,6 +119,18 @@
     "name": "站点自动签到",
     "description": "自动模拟登录、签到站点。",
     "labels": "站点",
+    "i18n": {
+      "en-US": {
+        "name": "Site Auto Sign-In",
+        "description": "Automatically signs in and checks in to tracker sites.",
+        "labels": "Sites"
+      },
+      "vi-VN": {
+        "name": "Tự động điểm danh trang nguồn",
+        "description": "Tự động đăng nhập và điểm danh các trang nguồn.",
+        "labels": "Trang nguồn"
+      }
+    },
     "version": "3.0.19",
     "icon": "signin.png",
     "author": "thsrite",
@@ -128,6 +188,18 @@
     "name": "目录新增监控刮削",
     "description": "轮询监控指定目录，发现新增电影/剧集/动画片后发送 MP 通知并可选刮削 NFO。支持目录分类标注(路径分类优先于识别结果)、首次扫描自动建基线(存量媒体不刷屏)、目录树 mtime 指纹预检(无变化零 I/O,保护机械盘)。",
     "labels": "刮削,通知,监控",
+    "i18n": {
+      "en-US": {
+        "name": "Directory Watch & Scrape",
+        "description": "Polls watched folders and, when new movies/shows/anime appear, sends a MoviePilot notification and optionally scrapes NFO metadata. Supports folder category tags (folder category wins over recognition), first-scan baseline (existing media does not spam notifications) and directory-tree mtime fingerprint pre-checks (zero I/O when unchanged, protecting HDDs).",
+        "labels": "Scraping,Notifications,Monitoring"
+      },
+      "vi-VN": {
+        "name": "Giám sát thư mục & cào dữ liệu",
+        "description": "Quét định kỳ các thư mục được giám sát; khi có phim/bộ phim/anime mới sẽ gửi thông báo MoviePilot và tùy chọn cào dữ liệu NFO. Hỗ trợ gắn nhãn danh mục theo thư mục (ưu tiên hơn kết quả nhận diện), tạo mốc nền ở lần quét đầu (phim cũ không gây spam thông báo) và kiểm tra dấu vân tay mtime của cây thư mục (không đổi thì không đọc đĩa, bảo vệ ổ HDD).",
+        "labels": "Cào dữ liệu,Thông báo,Giám sát"
+      }
+    },
     "version": "1.0.4",
     "icon": "mediadirwatcher.png",
     "author": "LCQ",
@@ -146,6 +218,18 @@
     "name": "音乐资源管理",
     "description": "MusicBrainz 艺术家大合集下载、媒体库缺失作品补全与资源命名预览；不修改做种文件。",
     "labels": "音乐,整理,下载",
+    "i18n": {
+      "en-US": {
+        "name": "Music Library Manager",
+        "description": "Downloads MusicBrainz artist collections, fills missing works in the library and previews resource naming; never modifies seeding files.",
+        "labels": "Music,Organizing,Download"
+      },
+      "vi-VN": {
+        "name": "Quản lý thư viện nhạc",
+        "description": "Tải bộ sưu tập nghệ sĩ từ MusicBrainz, bổ sung tác phẩm còn thiếu trong thư viện và xem trước cách đặt tên; không sửa file đang seed.",
+        "labels": "Âm nhạc,Sắp xếp,Tải xuống"
+      }
+    },
     "version": "1.0.0",
     "icon": "https://raw.githubusercontent.com/jxxghp/MoviePilot-Plugins/main/icons/163music_A.png",
     "author": "buaapyj",
@@ -160,6 +244,18 @@
     "name": "修改版快捷指令",
     "description": "IOS快捷指令，快速选片添加订阅。",
     "labels": "站点,仪表板",
+    "i18n": {
+      "en-US": {
+        "name": "Modified Shortcuts",
+        "description": "iOS Shortcuts to quickly pick titles and add subscriptions.",
+        "labels": "Sites,Dashboard"
+      },
+      "vi-VN": {
+        "name": "Phím tắt sửa đổi",
+        "description": "Phím tắt iOS giúp chọn phim nhanh và thêm đăng ký theo dõi.",
+        "labels": "Trang nguồn,Bảng điều khiển"
+      }
+    },
     "version": "3.0.2",
     "icon": "https://raw.githubusercontent.com/Sinterdial/MoviePilot-Plugins/main/icons/shortcut.png",
     "author": "Sinterdial, honue",
@@ -184,6 +280,18 @@
     "name": "Sportscult 比赛自动下载及简单刮削",
     "description": "添加 Sportscult 站点索引器，并可根据设置的球队名自动下载最新比赛，进行文件整理及简单的刮削；同时注册 AutoSports 媒体数据源，可在搜索中按体育比赛规则识别本站种子，在使用前务必查看配置说明：https://github.com/Sinterdial/MoviePilot-Plugins/blob/main/README.md",
     "labels": "站点",
+    "i18n": {
+      "en-US": {
+        "name": "AutoSports Match Downloads & Scraping",
+        "description": "Adds the Sportscult site indexer and can auto-download the latest matches for configured teams, organize the files and scrape basic metadata; also registers the AutoSports media source so search can recognize this site's torrents by sports-match rules. Read the setup guide before use: https://github.com/Sinterdial/MoviePilot-Plugins/blob/main/README.md",
+        "labels": "Sites"
+      },
+      "vi-VN": {
+        "name": "AutoSports tải trận đấu & cào dữ liệu",
+        "description": "Thêm bộ lập chỉ mục trang Sportscult và có thể tự tải trận đấu mới nhất của các đội đã cấu hình, sắp xếp file và cào dữ liệu cơ bản; đồng thời đăng ký nguồn dữ liệu AutoSports để tìm kiếm nhận diện torrent của trang này theo luật trận đấu thể thao. Hãy đọc hướng dẫn cấu hình trước khi dùng: https://github.com/Sinterdial/MoviePilot-Plugins/blob/main/README.md",
+        "labels": "Trang nguồn"
+      }
+    },
     "version": "3.1.1",
     "icon": "https://raw.githubusercontent.com/Sinterdial/MoviePilot-Plugins/main/icons/autosports.png",
     "author": "Sinterdial",
@@ -220,6 +328,18 @@
     "name": "AI字幕自动生成(v2)",
     "description": "使用 whisper 自动生成视频文件字幕，并使用大模型翻译字幕成中文。",
     "labels": "字幕",
+    "i18n": {
+      "en-US": {
+        "name": "AI Subtitle Generator (v2)",
+        "description": "Uses Whisper to auto-generate subtitles for video files and a large language model to translate them into Chinese.",
+        "labels": "Subtitles"
+      },
+      "vi-VN": {
+        "name": "Tạo phụ đề AI (v2)",
+        "description": "Dùng Whisper tự tạo phụ đề cho file video và dùng mô hình ngôn ngữ lớn dịch phụ đề sang tiếng Trung.",
+        "labels": "Phụ đề"
+      }
+    },
     "version": "3.1.0",
     "icon": "autosubtitles.jpeg",
     "author": "TimoYoung",
@@ -245,6 +365,18 @@
     "name": "定时清理媒体库",
     "description": "定时清理用户下载的种子、源文件、媒体库文件。",
     "labels": "媒体库",
+    "i18n": {
+      "en-US": {
+        "name": "Scheduled Library Cleanup",
+        "description": "Periodically cleans up users' downloaded torrents, source files and library files.",
+        "labels": "Library"
+      },
+      "vi-VN": {
+        "name": "Dọn thư viện theo lịch",
+        "description": "Định kỳ dọn torrent đã tải, file nguồn và file trong thư viện của người dùng.",
+        "labels": "Thư viện"
+      }
+    },
     "version": "3.1.0",
     "icon": "clean.png",
     "author": "thsrite",
@@ -263,6 +395,18 @@
     "name": "Bangumi收藏订阅",
     "description": "将Bangumi用户收藏添加到订阅",
     "labels": "订阅",
+    "i18n": {
+      "en-US": {
+        "name": "Bangumi Collection Subscriptions",
+        "description": "Adds a Bangumi user's collection to subscriptions.",
+        "labels": "Subscriptions"
+      },
+      "vi-VN": {
+        "name": "Đăng ký bộ sưu tập Bangumi",
+        "description": "Thêm bộ sưu tập của người dùng Bangumi vào danh sách đăng ký theo dõi.",
+        "labels": "Đăng ký theo dõi"
+      }
+    },
     "version": "2.1.0",
     "icon": "bangumi_b.png",
     "author": "Attente",
@@ -288,6 +432,18 @@
     "name": "站点刷流",
     "description": "自动托管多个站点刷流任务，并独立调度、统计与诊断。",
     "labels": "刷流,仪表板",
+    "i18n": {
+      "en-US": {
+        "name": "Site Ratio Farming",
+        "description": "Automatically manages ratio-farming tasks across multiple sites, with independent scheduling, statistics and diagnostics.",
+        "labels": "Ratio Farming,Dashboard"
+      },
+      "vi-VN": {
+        "name": "Cày lưu lượng trang nguồn",
+        "description": "Tự động quản lý tác vụ cày lưu lượng trên nhiều trang nguồn, với lịch chạy, thống kê và chẩn đoán độc lập.",
+        "labels": "Cày lưu lượng,Bảng điều khiển"
+      }
+    },
     "version": "6.1.8",
     "icon": "brush-flow.png",
     "author": "jxxghp,InfinityPacer,Seed680",
@@ -331,6 +487,18 @@
     "name": "ChatGPT",
     "description": "使用系统智能助手或 Agent Tokens 管理插件的 LLM 配置增强媒体名称识别。",
     "labels": "AI,识别,LLM,媒体识别,Agent Tokens",
+    "i18n": {
+      "en-US": {
+        "name": "ChatGPT",
+        "description": "Uses the system AI assistant or Agent Tokens to manage the plugin's LLM configuration and improve media name recognition.",
+        "labels": "AI,Recognition,LLM,Media Recognition,Agent Tokens"
+      },
+      "vi-VN": {
+        "name": "ChatGPT",
+        "description": "Dùng trợ lý AI của hệ thống hoặc Agent Tokens để quản lý cấu hình LLM của plugin và cải thiện nhận diện tên phim.",
+        "labels": "AI,Nhận diện,LLM,Nhận diện phim,Agent Tokens"
+      }
+    },
     "version": "3.1.3",
     "icon": "Chatgpt_A.png",
     "author": "jxxghp",
@@ -355,6 +523,18 @@
     "name": "按文件夹分类整理",
     "description": "待整理目录稳定后，结合 TMDB/豆瓣与智能助手安全分类并整理到电视剧、电影或儿童媒体库。",
     "labels": "文件整理",
+    "i18n": {
+      "en-US": {
+        "name": "Organize by Folder",
+        "description": "Once a pending folder settles, uses TMDB/Douban and the AI assistant to safely classify and organize files into TV, movie or kids libraries.",
+        "labels": "File Organizing"
+      },
+      "vi-VN": {
+        "name": "Sắp xếp theo thư mục",
+        "description": "Khi thư mục chờ xử lý đã ổn định, dùng TMDB/Douban và trợ lý AI để phân loại an toàn rồi sắp xếp vào thư viện phim bộ, phim lẻ hoặc thiếu nhi.",
+        "labels": "Sắp xếp file"
+      }
+    },
     "version": "2.0.10",
     "icon": "https://raw.githubusercontent.com/jxxghp/MoviePilot-Plugins/main/icons/courseorganizer.png",
     "author": "OneBigMoon",
@@ -402,6 +582,18 @@
     "name": "豆瓣榜单订阅",
     "description": "监控豆瓣热门榜单，自动添加订阅。",
     "labels": "订阅",
+    "i18n": {
+      "en-US": {
+        "name": "Douban Chart Subscriptions",
+        "description": "Watches Douban trending charts and auto-adds subscriptions.",
+        "labels": "Subscriptions"
+      },
+      "vi-VN": {
+        "name": "Đăng ký bảng xếp hạng Douban",
+        "description": "Theo dõi bảng xếp hạng thịnh hành của Douban và tự thêm đăng ký theo dõi.",
+        "labels": "Đăng ký theo dõi"
+      }
+    },
     "version": "3.1.0",
     "icon": "movie.jpg",
     "author": "jxxghp",
@@ -419,6 +611,18 @@
     "name": "豆瓣想看",
     "description": "同步豆瓣想看数据，自动添加订阅。",
     "labels": "订阅",
+    "i18n": {
+      "en-US": {
+        "name": "Douban Want-to-Watch",
+        "description": "Syncs Douban want-to-watch data and auto-adds subscriptions.",
+        "labels": "Subscriptions"
+      },
+      "vi-VN": {
+        "name": "Douban muốn xem",
+        "description": "Đồng bộ danh sách muốn xem trên Douban và tự thêm đăng ký theo dõi.",
+        "labels": "Đăng ký theo dõi"
+      }
+    },
     "version": "3.1.3",
     "icon": "douban.png",
     "author": "jxxghp,dwhmofly",
@@ -440,6 +644,18 @@
     "name": "下载任务分类与标签",
     "description": "自动给下载任务分类与打站点标签、剧集名称标签",
     "labels": "下载管理",
+    "i18n": {
+      "en-US": {
+        "name": "Download Categories & Tags",
+        "description": "Automatically categorizes download tasks and tags them by site and show name.",
+        "labels": "Download Management"
+      },
+      "vi-VN": {
+        "name": "Danh mục & nhãn tải xuống",
+        "description": "Tự động phân loại tác vụ tải và gắn nhãn theo trang nguồn, tên phim bộ.",
+        "labels": "Quản lý tải xuống"
+      }
+    },
     "version": "3.3.1",
     "icon": "Youtube-dl_B.png",
     "author": "叮叮当",
@@ -463,6 +679,18 @@
     "name": "TMDB剧集组刮削",
     "description": "从TMDB剧集组刮削季集的实际顺序。",
     "labels": "刮削",
+    "i18n": {
+      "en-US": {
+        "name": "TMDB Episode Group Scraping",
+        "description": "Scrapes the actual season/episode order from TMDB episode groups.",
+        "labels": "Scraping"
+      },
+      "vi-VN": {
+        "name": "Cào nhóm tập TMDB",
+        "description": "Cào thứ tự mùa/tập thực tế từ nhóm tập của TMDB.",
+        "labels": "Cào dữ liệu"
+      }
+    },
     "version": "3.2.5",
     "icon": "Element_A.png",
     "author": "叮叮当",
@@ -491,6 +719,18 @@
     "name": "MoviePilot更新推送",
     "description": "MoviePilot 推送 V3 release 更新通知、自动重启。",
     "labels": "消息通知,自动更新",
+    "i18n": {
+      "en-US": {
+        "name": "MoviePilot Update Notifications",
+        "description": "Pushes MoviePilot V3 release update notifications and can auto-restart.",
+        "labels": "Notifications,Auto Update"
+      },
+      "vi-VN": {
+        "name": "Thông báo cập nhật MoviePilot",
+        "description": "Gửi thông báo cập nhật bản phát hành MoviePilot V3 và có thể tự khởi động lại.",
+        "labels": "Thông báo,Tự cập nhật"
+      }
+    },
     "version": "3.0.0",
     "icon": "Moviepilot_A.png",
     "author": "thsrite",
@@ -505,6 +745,18 @@
     "name": "首播试看",
     "description": "定时抓取 RSS，只下载电视剧前 N 集，自动跳过合集和过大文件。",
     "labels": "订阅,RSS",
+    "i18n": {
+      "en-US": {
+        "name": "First-Episode Preview",
+        "description": "Periodically fetches RSS and downloads only the first N episodes of a show, automatically skipping packs and oversized files.",
+        "labels": "Subscriptions,RSS"
+      },
+      "vi-VN": {
+        "name": "Xem thử tập đầu",
+        "description": "Định kỳ lấy RSS và chỉ tải N tập đầu của phim bộ, tự bỏ qua gói trọn bộ và file quá lớn.",
+        "labels": "Đăng ký theo dõi,RSS"
+      }
+    },
     "version": "2.0.0",
     "icon": "rss.png",
     "author": "Raymond38324",
@@ -519,6 +771,18 @@
     "name": "V1历史记录迁移至V3",
     "description": "将 MoviePilot V1 的整理历史记录迁移至当前 MoviePilot V3。",
     "labels": "整理,历史记录",
+    "i18n": {
+      "en-US": {
+        "name": "Migrate V1 History to V3",
+        "description": "Migrates MoviePilot V1 organizing history to the current MoviePilot V3.",
+        "labels": "Organizing,History"
+      },
+      "vi-VN": {
+        "name": "Chuyển lịch sử V1 sang V3",
+        "description": "Chuyển lịch sử sắp xếp của MoviePilot V1 sang MoviePilot V3 hiện tại.",
+        "labels": "Sắp xếp,Lịch sử"
+      }
+    },
     "version": "2.1.0",
     "icon": "Moviepilot_A.png",
     "author": "jxxghp",
@@ -535,6 +799,18 @@
     "name": "IMDb源",
     "description": "让探索，推荐和媒体识别支持IMDb数据源。",
     "labels": "探索",
+    "i18n": {
+      "en-US": {
+        "name": "IMDb Source",
+        "description": "Adds IMDb as a data source for Discover, recommendations and media recognition.",
+        "labels": "Discover"
+      },
+      "vi-VN": {
+        "name": "Nguồn IMDb",
+        "description": "Thêm IMDb làm nguồn dữ liệu cho Khám phá, gợi ý và nhận diện phim.",
+        "labels": "Khám phá"
+      }
+    },
     "version": "2.1.5",
     "icon": "IMDb_IOS-OSX_App.png",
     "author": "wumode",
@@ -588,6 +864,18 @@
     "name": "媒体库刮削",
     "description": "定时对媒体库进行刮削，补齐缺失元数据和图片。",
     "labels": "刮削",
+    "i18n": {
+      "en-US": {
+        "name": "Library Scraping",
+        "description": "Periodically scrapes the media library to fill in missing metadata and artwork.",
+        "labels": "Scraping"
+      },
+      "vi-VN": {
+        "name": "Cào dữ liệu thư viện",
+        "description": "Định kỳ cào dữ liệu thư viện phim để bổ sung thông tin và hình ảnh còn thiếu.",
+        "labels": "Cào dữ liệu"
+      }
+    },
     "version": "3.1.2",
     "icon": "scraper.png",
     "author": "jxxghp",
@@ -611,6 +899,16 @@
   "MaoyanRank": {
     "name": "猫眼榜单订阅",
     "description": "监控猫眼数据，自动添加订阅。",
+    "i18n": {
+      "en-US": {
+        "name": "Maoyan Chart Subscriptions",
+        "description": "Watches Maoyan data and auto-adds subscriptions."
+      },
+      "vi-VN": {
+        "name": "Đăng ký bảng xếp hạng Maoyan",
+        "description": "Theo dõi dữ liệu Maoyan và tự thêm đăng ký theo dõi."
+      }
+    },
     "version": "4.1.4",
     "icon": "https://raw.githubusercontent.com/baozaodetudou/MoviePilot-Plugins/main/icons/maoyan.jpg",
     "color": "#fefefe",
@@ -650,6 +948,18 @@
     "name": "媒体库服务器通知",
     "description": "发送Emby/Jellyfin/Plex服务器的播放、入库等通知消息。",
     "labels": "消息通知,媒体库",
+    "i18n": {
+      "en-US": {
+        "name": "Media Server Notifications",
+        "description": "Sends playback, library-addition and other notifications from Emby/Jellyfin/Plex servers.",
+        "labels": "Notifications,Library"
+      },
+      "vi-VN": {
+        "name": "Thông báo máy chủ phim",
+        "description": "Gửi thông báo phát phim, thêm vào thư viện và các thông báo khác từ máy chủ Emby/Jellyfin/Plex.",
+        "labels": "Thông báo,Thư viện"
+      }
+    },
     "version": "2.1.4",
     "icon": "mediaplay.png",
     "author": "jxxghp",
@@ -681,6 +991,18 @@
     "name": "NeoDB 想看",
     "description": "同步 NeoDB 想看数据，自动添加订阅。",
     "labels": "订阅",
+    "i18n": {
+      "en-US": {
+        "name": "NeoDB Want-to-Watch",
+        "description": "Syncs NeoDB want-to-watch data and auto-adds subscriptions.",
+        "labels": "Subscriptions"
+      },
+      "vi-VN": {
+        "name": "NeoDB muốn xem",
+        "description": "Đồng bộ danh sách muốn xem trên NeoDB và tự thêm đăng ký theo dõi.",
+        "labels": "Đăng ký theo dõi"
+      }
+    },
     "version": "2.1.0",
     "icon": "NeoDB.jpeg",
     "author": "hcplantern",
@@ -697,6 +1019,18 @@
     "name": "演职人员刮削",
     "description": "刮削演职人员图片以及中文名称。",
     "labels": "媒体库,刮削",
+    "i18n": {
+      "en-US": {
+        "name": "Cast & Crew Scraping",
+        "description": "Scrapes cast/crew photos and Chinese names.",
+        "labels": "Library,Scraping"
+      },
+      "vi-VN": {
+        "name": "Cào dữ liệu diễn viên & đoàn phim",
+        "description": "Cào ảnh và tên tiếng Trung của diễn viên/đoàn phim.",
+        "labels": "Thư viện,Cào dữ liệu"
+      }
+    },
     "version": "3.1.3",
     "icon": "actor.png",
     "author": "jxxghp",
@@ -725,6 +1059,18 @@
     "name": "自定义订阅",
     "description": "定时刷新RSS报文，识别内容后添加订阅或直接下载。",
     "labels": "订阅",
+    "i18n": {
+      "en-US": {
+        "name": "Custom RSS Subscriptions",
+        "description": "Periodically refreshes RSS feeds, recognizes the content, then adds subscriptions or downloads directly.",
+        "labels": "Subscriptions"
+      },
+      "vi-VN": {
+        "name": "Đăng ký RSS tùy chỉnh",
+        "description": "Định kỳ làm mới nguồn RSS, nhận diện nội dung rồi thêm đăng ký theo dõi hoặc tải trực tiếp.",
+        "labels": "Đăng ký theo dõi"
+      }
+    },
     "version": "3.1.1",
     "icon": "rss.png",
     "author": "jxxghp",
@@ -743,6 +1089,18 @@
     "name": "TheTVDB探索",
     "description": "让探索支持TheTVDB的数据浏览。",
     "labels": "探索",
+    "i18n": {
+      "en-US": {
+        "name": "TheTVDB Discover",
+        "description": "Adds TheTVDB data browsing to Discover.",
+        "labels": "Discover"
+      },
+      "vi-VN": {
+        "name": "Khám phá TheTVDB",
+        "description": "Thêm duyệt dữ liệu TheTVDB vào mục Khám phá.",
+        "labels": "Khám phá"
+      }
+    },
     "version": "2.1.1",
     "icon": "TheTVDB_A.png",
     "author": "jxxghp",
@@ -760,6 +1118,18 @@
     "name": "LunaTV 资源订阅",
     "description": "接入 LunaTV/MoonTV 苹果 CMS 资源，复用 MoviePilot 原生搜索、订阅、目录、整理与媒体库链路。",
     "labels": "订阅,苹果CMS,m3u8,下载,媒体库",
+    "i18n": {
+      "en-US": {
+        "name": "LunaTV Resource Subscriptions",
+        "description": "Connects LunaTV/MoonTV Apple CMS resources and reuses MoviePilot's native search, subscription, catalog, organizing and library pipeline.",
+        "labels": "Subscriptions,Apple CMS,m3u8,Download,Library"
+      },
+      "vi-VN": {
+        "name": "Đăng ký nguồn LunaTV",
+        "description": "Kết nối nguồn Apple CMS của LunaTV/MoonTV và dùng lại quy trình tìm kiếm, đăng ký theo dõi, danh mục, sắp xếp và thư viện gốc của MoviePilot.",
+        "labels": "Đăng ký theo dõi,Apple CMS,m3u8,Tải xuống,Thư viện"
+      }
+    },
     "version": "0.4.82",
     "icon": "https://raw.githubusercontent.com/OneBigMoon/moviepilot-v3-lunatv-source/master/icons/lunatvsource.png",
     "author": "OneBigMoon",
@@ -863,6 +1233,18 @@
     "name": "动漫视频超分",
     "description": "在 MoviePilot 内直接使用 GPU 完成动漫视频 2 倍超分与 HEVC Main10 编码。",
     "labels": "动漫,视频处理,GPU",
+    "i18n": {
+      "en-US": {
+        "name": "Anime Video Upscaling",
+        "description": "Uses the GPU inside MoviePilot to upscale anime video 2x and encode it as HEVC Main10.",
+        "labels": "Anime,Video Processing,GPU"
+      },
+      "vi-VN": {
+        "name": "Nâng độ phân giải video anime",
+        "description": "Dùng GPU ngay trong MoviePilot để nâng video anime lên gấp 2 lần và mã hóa HEVC Main10.",
+        "labels": "Anime,Xử lý video,GPU"
+      }
+    },
     "version": "2.1.2",
     "icon": "ffmpeg.png",
     "author": "RWDai",
@@ -884,6 +1266,18 @@
     "name": "MediaInfo命名增强",
     "description": "为整理模板提供 HDR、编码、音频、Atmos、字幕及发布组兜底字段。",
     "labels": "文件整理,MediaInfo",
+    "i18n": {
+      "en-US": {
+        "name": "MediaInfo Naming Enhancer",
+        "description": "Provides HDR, codec, audio, Atmos, subtitle and release-group fallback fields for organizing templates.",
+        "labels": "File Organizing,MediaInfo"
+      },
+      "vi-VN": {
+        "name": "Tăng cường đặt tên MediaInfo",
+        "description": "Cung cấp các trường dự phòng HDR, codec, âm thanh, Atmos, phụ đề và nhóm phát hành cho mẫu đặt tên khi sắp xếp.",
+        "labels": "Sắp xếp file,MediaInfo"
+      }
+    },
     "version": "1.0.0",
     "author": "annanygy",
     "level": 1,
@@ -897,6 +1291,18 @@
     "name": "爱奇艺探索",
     "description": "让探索支持爱奇艺的数据浏览。",
     "labels": "探索",
+    "i18n": {
+      "en-US": {
+        "name": "iQIYI Discover",
+        "description": "Adds iQIYI data browsing to Discover.",
+        "labels": "Discover"
+      },
+      "vi-VN": {
+        "name": "Khám phá iQIYI",
+        "description": "Thêm duyệt dữ liệu iQIYI vào mục Khám phá.",
+        "labels": "Khám phá"
+      }
+    },
     "version": "2.1.6",
     "icon": "https://raw.githubusercontent.com/jxxghp/MoviePilot-Plugins/main/icons/iqiyi_A.png",
     "author": "LLL001a",
@@ -917,6 +1323,18 @@
     "name": "爱优腾探索",
     "description": "爱奇艺、腾讯视频、优酷三站合一的探索数据源，同时把四站（含芒果TV）热播榜单注入推荐页，可分别开关。",
     "labels": "探索,推荐,爱奇艺,腾讯视频,优酷,芒果TV",
+    "i18n": {
+      "en-US": {
+        "name": "iQIYI/Tencent/Youku Discover",
+        "description": "A combined Discover data source for iQIYI, Tencent Video and Youku, also injecting trending charts from all four platforms (including Mango TV) into the recommendations page, each toggleable separately.",
+        "labels": "Discover,Recommendations,iQIYI,Tencent Video,Youku,Mango TV"
+      },
+      "vi-VN": {
+        "name": "Khám phá iQIYI/Tencent/Youku",
+        "description": "Nguồn dữ liệu Khám phá gộp iQIYI, Tencent Video và Youku, đồng thời đưa bảng thịnh hành của cả bốn nền tảng (gồm Mango TV) vào trang gợi ý, bật/tắt riêng từng nền tảng.",
+        "labels": "Khám phá,Gợi ý,iQIYI,Tencent Video,Youku,Mango TV"
+      }
+    },
     "version": "1.2.1",
     "icon": "https://raw.githubusercontent.com/jxxghp/MoviePilot-Plugins/main/icons/iqiyi_A.png",
     "author": "hzhtcm",
@@ -934,6 +1352,18 @@
     "name": "邮箱通知",
     "description": "支持通过 SMTP 发送邮件通知，收件人根据通知发送范围设置从用户管理邮箱中获取。",
     "labels": "消息通知",
+    "i18n": {
+      "en-US": {
+        "name": "Email Notifications",
+        "description": "Sends email notifications via SMTP; recipients are taken from user-management email addresses according to the notification scope setting.",
+        "labels": "Notifications"
+      },
+      "vi-VN": {
+        "name": "Thông báo qua email",
+        "description": "Gửi thông báo qua email bằng SMTP; người nhận lấy từ địa chỉ email trong quản lý người dùng theo phạm vi gửi đã cấu hình.",
+        "labels": "Thông báo"
+      }
+    },
     "version": "1.3.4",
     "icon": "https://raw.githubusercontent.com/jxxghp/MoviePilot-Plugins/main/icons/email_A.png",
     "author": "LLL001a",
@@ -954,6 +1384,18 @@
     "name": "WPUSH消息推送",
     "description": "支持使用 WPUSH 发送消息通知（多渠道：微信/App/短信/邮件/钉钉/飞书等）。",
     "labels": "消息通知",
+    "i18n": {
+      "en-US": {
+        "name": "WPUSH Notifications",
+        "description": "Sends notifications via WPUSH (multiple channels: WeChat/App/SMS/email/DingTalk/Feishu, etc.).",
+        "labels": "Notifications"
+      },
+      "vi-VN": {
+        "name": "Thông báo WPUSH",
+        "description": "Gửi thông báo qua WPUSH (nhiều kênh: WeChat/App/SMS/email/DingTalk/Feishu...).",
+        "labels": "Thông báo"
+      }
+    },
     "version": "1.0.0",
     "icon": "WPush_A.png",
     "author": "Alone88",
@@ -967,6 +1409,18 @@
     "name": "蓝影论坛签到",
     "description": "使用专用密钥自动签到蓝影论坛，支持随机错峰、结果通知与签到记录。",
     "labels": "蓝影,论坛,签到",
+    "i18n": {
+      "en-US": {
+        "name": "HDBlue Forum Sign-In",
+        "description": "Auto-signs in to the HDBlue forum with a dedicated key, supporting randomized staggering, result notifications and sign-in records.",
+        "labels": "HDBlue,Forum,Sign-In"
+      },
+      "vi-VN": {
+        "name": "Điểm danh diễn đàn HDBlue",
+        "description": "Tự điểm danh diễn đàn HDBlue bằng khóa riêng, hỗ trợ lệch giờ ngẫu nhiên, thông báo kết quả và lịch sử điểm danh.",
+        "labels": "HDBlue,Diễn đàn,Điểm danh"
+      }
+    },
     "version": "2.0.2",
     "icon": "https://raw.githubusercontent.com/wzxcom/MoviePilot-Plugins/main/icons/hdblue-logo-004699311fe1.png",
     "author": "wzxcom",
@@ -983,6 +1437,18 @@
     "name": "H&R Blocker",
     "description": "屏蔽所有带H&R的种子，搜索、订阅等任何场景都不会选中H&R种子。",
     "labels": "站点,下载",
+    "i18n": {
+      "en-US": {
+        "name": "H&R Blocker",
+        "description": "Blocks all H&R torrents; they are never selected in search, subscriptions or any other scenario.",
+        "labels": "Sites,Download"
+      },
+      "vi-VN": {
+        "name": "Chặn H&R",
+        "description": "Chặn mọi torrent H&R; không bao giờ được chọn khi tìm kiếm, đăng ký theo dõi hay bất kỳ trường hợp nào khác.",
+        "labels": "Trang nguồn,Tải xuống"
+      }
+    },
     "version": "2.0.0",
     "icon": "hrblocker.png",
     "author": "ltdstudio",
@@ -1003,6 +1469,18 @@
     "name": "全屏海报墙",
     "description": "这是一个全屏海报墙插件，让所有终端可以播放精美的电影海报。抓取 MoviePilot 推荐媒体（数据源跟随系统动态增减：TMDB/豆瓣/Bangumi/AniList/第三方源，每源可分电影/电视剧）的海报图片，以照片/拼贴/纵深穿梭/滑动面板/浮动/怀旧冲印/光舞等多种动效全屏展示，支持局域网海报墙页面。",
     "labels": "媒体展示",
+    "i18n": {
+      "en-US": {
+        "name": "Full-Screen Poster Wall",
+        "description": "A full-screen poster wall plugin that plays beautiful movie posters on any terminal. It fetches posters from MoviePilot recommended media (sources follow the system dynamically: TMDB/Douban/Bangumi/AniList/third-party sources, each selectable for movies/shows) and displays them full-screen with photo/collage/depth-travel/sliding-panel/floating/retro-print/light-dance effects, with a LAN poster-wall page.",
+        "labels": "Media Display"
+      },
+      "vi-VN": {
+        "name": "Tường poster toàn màn hình",
+        "description": "Plugin tường poster toàn màn hình, trình chiếu poster phim đẹp trên mọi thiết bị. Lấy poster từ phim gợi ý của MoviePilot (nguồn thay đổi theo hệ thống: TMDB/Douban/Bangumi/AniList/nguồn bên thứ ba, chọn riêng cho phim lẻ/phim bộ) và hiển thị toàn màn hình với hiệu ứng ảnh/ghép ảnh/xuyên sâu/trượt/nổi/in hoài cổ/vũ điệu ánh sáng, kèm trang tường poster trong mạng LAN.",
+        "labels": "Hiển thị phim"
+      }
+    },
     "version": "2.0.0",
     "icon": "https://raw.githubusercontent.com/ltdstudio/posterwall/main/icons/fullscreenposterwall.png",
     "author": "ltdstudio",
@@ -1038,6 +1516,18 @@
     "name": "自动字幕下载",
     "description": "文件整理完成后自动搜索并下载缺失的字幕",
     "labels": "字幕",
+    "i18n": {
+      "en-US": {
+        "name": "Automatic Subtitle Download",
+        "description": "Automatically searches for and downloads missing subtitles after files are organized.",
+        "labels": "Subtitles"
+      },
+      "vi-VN": {
+        "name": "Tự tải phụ đề",
+        "description": "Tự tìm và tải phụ đề còn thiếu sau khi sắp xếp file xong.",
+        "labels": "Phụ đề"
+      }
+    },
     "version": "2.0.2",
     "icon": "subtitle.png",
     "author": "yubanmeiqin9048",
@@ -1055,6 +1545,18 @@
     "name": "字幕助手",
     "description": "覆盖搜索、匹配、下载、归属、落盘、维护与审计的字幕全生命周期管理。",
     "labels": "字幕",
+    "i18n": {
+      "en-US": {
+        "name": "Subtitle Assistant",
+        "description": "Full subtitle lifecycle management covering search, matching, download, ownership, saving to disk, maintenance and auditing.",
+        "labels": "Subtitles"
+      },
+      "vi-VN": {
+        "name": "Trợ lý phụ đề",
+        "description": "Quản lý toàn bộ vòng đời phụ đề: tìm kiếm, khớp, tải xuống, quyền sở hữu, lưu xuống đĩa, bảo trì và kiểm tra.",
+        "labels": "Phụ đề"
+      }
+    },
     "version": "2.0.1",
     "icon": "https://raw.githubusercontent.com/yubanmeiqin9048/MoviePilot-Plugins/main/icons/SubtitleAssistant.png",
     "author": "yubanmeiqin9048",
@@ -1071,6 +1573,18 @@
     "name": "证书管理",
     "description": "SSL 证书部署、申请与自动续期。",
     "labels": "工具,系统",
+    "i18n": {
+      "en-US": {
+        "name": "Certificate Manager",
+        "description": "SSL certificate deployment, issuance and automatic renewal.",
+        "labels": "Tools,System"
+      },
+      "vi-VN": {
+        "name": "Quản lý chứng chỉ",
+        "description": "Triển khai, cấp phát và tự gia hạn chứng chỉ SSL.",
+        "labels": "Công cụ,Hệ thống"
+      }
+    },
     "version": "1.4.1",
     "icon": "certmanager.png",
     "author": "LLL001a",
@@ -1094,6 +1608,18 @@
     "name": "QB上传限速",
     "description": "仅处理 MoviePilot 已整理入库成功的种子：分享率达到全局或站点单独阈值后自动限制上传速度（qBittorrent 与全局上传限速取较小值）；可选 AI 智能限速——调用系统设置的大模型按种子分享率、上传活跃度与站点账号分享率逐种子智能决策限速；支持多下载器、站点筛选、定时检测，停用/卸载自动恢复不限速。",
     "labels": "下载管理,Qbittorrent,Transmission,限速,分享率,站点,AI",
+    "i18n": {
+      "en-US": {
+        "name": "qB Upload Limiter",
+        "description": "Only handles torrents MoviePilot has organized into the library: once the share ratio reaches the global or per-site threshold, upload speed is automatically limited (the smaller of the qBittorrent and global upload limits applies). Optional AI smart limiting calls the system-configured LLM to decide per-torrent limits from torrent ratio, upload activity and site account ratio; supports multiple downloaders, site filtering and scheduled checks, and restores unlimited upload on disable/uninstall.",
+        "labels": "Download Management,qBittorrent,Transmission,Rate Limiting,Share Ratio,Sites,AI"
+      },
+      "vi-VN": {
+        "name": "Giới hạn tốc độ tải lên qB",
+        "description": "Chỉ xử lý torrent MoviePilot đã sắp xếp vào thư viện: khi tỷ lệ chia sẻ đạt ngưỡng chung hoặc ngưỡng riêng của trang nguồn, tốc độ tải lên tự bị giới hạn (lấy giá trị nhỏ hơn giữa giới hạn của qBittorrent và giới hạn chung). Tùy chọn giới hạn thông minh bằng AI gọi LLM đã cấu hình trong hệ thống để quyết định mức giới hạn cho từng torrent dựa trên tỷ lệ chia sẻ, hoạt động tải lên và tỷ lệ tài khoản trang nguồn; hỗ trợ nhiều trình tải, lọc theo trang nguồn, kiểm tra theo lịch, và khôi phục không giới hạn khi tắt/gỡ plugin.",
+        "labels": "Quản lý tải xuống,qBittorrent,Transmission,Giới hạn tốc độ,Tỷ lệ chia sẻ,Trang nguồn,AI"
+      }
+    },
     "version": "3.1.0",
     "icon": "Qbittorrent_A.png",
     "author": "xlmc",
@@ -1115,6 +1641,18 @@
     "name": "EMOS上传",
     "description": "MoviePilot 下载完成后自动上传到 EMOS（Emby 资源站上传分发系统），轮询下载器检测下载完成即上传源文件，支持服务器端识别、版本对比、分片并发上传。",
     "labels": "上传,EMOS,Emby,资源站",
+    "i18n": {
+      "en-US": {
+        "name": "EMOS Upload",
+        "description": "Automatically uploads to EMOS (Emby resource-site upload/distribution system) after MoviePilot downloads finish: polls the downloader and uploads source files as soon as a download completes, supporting server-side recognition, version comparison and chunked concurrent uploads.",
+        "labels": "Upload,EMOS,Emby,Resource Sites"
+      },
+      "vi-VN": {
+        "name": "Tải lên EMOS",
+        "description": "Tự tải lên EMOS (hệ thống tải lên/phân phối của trang nguồn Emby) sau khi MoviePilot tải xong: quét trình tải và tải file nguồn ngay khi hoàn tất, hỗ trợ nhận diện phía máy chủ, so sánh phiên bản và tải lên theo từng phần song song.",
+        "labels": "Tải lên,EMOS,Emby,Trang nguồn"
+      }
+    },
     "version": "3.0.0",
     "icon": "Emos_A.svg",
     "author": "xlmc",
@@ -1128,6 +1666,18 @@
     "name": "源文件联动清理",
     "description": "为手动清理下载目录设计：手动删除源文件后，自动联动清理媒体库中对应的硬链接文件、刮削文件（元数据、图片、字幕）与转移记录，支持延迟删除防止误删",
     "labels": "文件整理,媒体库",
+    "i18n": {
+      "en-US": {
+        "name": "Linked Source-File Cleanup",
+        "description": "Designed for manually cleaning the download folder: after you manually delete a source file, it automatically cleans up the matching hard-linked library file, scraped files (metadata, artwork, subtitles) and transfer records, with delayed deletion to prevent accidents.",
+        "labels": "File Organizing,Library"
+      },
+      "vi-VN": {
+        "name": "Dọn file nguồn liên kết",
+        "description": "Dành cho việc dọn thủ công thư mục tải: sau khi bạn tự xóa file nguồn, plugin tự dọn file hard-link tương ứng trong thư viện, file đã cào (dữ liệu, hình ảnh, phụ đề) và bản ghi chuyển file, có trì hoãn xóa để tránh xóa nhầm.",
+        "labels": "Sắp xếp file,Thư viện"
+      }
+    },
     "version": "2.0.0",
     "icon": "clean.png",
     "author": "xlmc",
@@ -1142,6 +1692,18 @@
     "name": "QQ消息通知（NapCat）",
     "description": "通过NapCat（OneBot11）接口完整接管QQ渠道：发送MoviePilot全部消息通知，支持用户绑定QQ通知目标定向推送，并接收QQ消息作为远程命令控制MoviePilot。",
     "labels": "消息通知,QQ,远程命令",
+    "i18n": {
+      "en-US": {
+        "name": "QQ Notifications (NapCat)",
+        "description": "Fully takes over the QQ channel via the NapCat (OneBot11) interface: sends all MoviePilot notifications, supports per-user bound QQ targets for directed pushes, and receives QQ messages as remote commands to control MoviePilot.",
+        "labels": "Notifications,QQ,Remote Commands"
+      },
+      "vi-VN": {
+        "name": "Thông báo QQ (NapCat)",
+        "description": "Tiếp quản toàn bộ kênh QQ qua giao diện NapCat (OneBot11): gửi mọi thông báo của MoviePilot, hỗ trợ gắn đích QQ theo người dùng để gửi có định hướng, và nhận tin nhắn QQ làm lệnh điều khiển MoviePilot từ xa.",
+        "labels": "Thông báo,QQ,Điều khiển từ xa"
+      }
+    },
     "version": "1.5.0",
     "icon": "https://raw.githubusercontent.com/jxxghp/MoviePilot-Plugins/main/icons/QQ.png",
     "author": "gy520187",
@@ -1166,6 +1728,18 @@
     "name": "集数标签",
     "description": "下载剧集时自动给任务打集数标签（E01、E02-03），连续集数按阈值合并，前缀/分隔符可配，改配置自动刷新存量标签，qB/Tr 通用",
     "labels": "下载器,整理",
+    "i18n": {
+      "en-US": {
+        "name": "Episode Tags",
+        "description": "Automatically tags download tasks with episode numbers (E01, E02-03) when downloading shows, merging consecutive episodes by threshold; prefix/separator are configurable, existing tags refresh automatically when the config changes, works with qB/Tr.",
+        "labels": "Downloaders,Organizing"
+      },
+      "vi-VN": {
+        "name": "Nhãn số tập",
+        "description": "Tự gắn nhãn số tập (E01, E02-03) cho tác vụ tải khi tải phim bộ, gộp các tập liên tiếp theo ngưỡng; tiền tố/dấu phân cách tùy chỉnh được, nhãn cũ tự làm mới khi đổi cấu hình, dùng được với qB/Tr.",
+        "labels": "Trình tải,Sắp xếp"
+      }
+    },
     "version": "2.0.0",
     "icon": "Youtube-dl_B.png",
     "author": "Guoyin-Wen",
@@ -1180,6 +1754,18 @@
     "name": "站点用户详情采集",
     "description": "定时采集 PT 站用户详情页的 BT 客户端信息与下载中种子明细，并提供插件 API 供三方调用。",
     "labels": "站点,数据",
+    "i18n": {
+      "en-US": {
+        "name": "Site User Detail Collection",
+        "description": "Periodically collects BT client info and in-progress torrent details from PT site user detail pages, and provides a plugin API for third-party calls.",
+        "labels": "Sites,Data"
+      },
+      "vi-VN": {
+        "name": "Thu thập chi tiết người dùng trang nguồn",
+        "description": "Định kỳ thu thập thông tin trình khách BT và chi tiết torrent đang tải từ trang chi tiết người dùng của trang PT, đồng thời cung cấp API plugin cho bên thứ ba gọi.",
+        "labels": "Trang nguồn,Dữ liệu"
+      }
+    },
     "version": "1.0.6",
     "icon": "siteuserdetail.png",
     "author": "Guoyin-Wen",
@@ -1200,6 +1786,18 @@
     "name": "媒体库通知",
     "description": "极简配置可自定义的媒体库通知消息",
     "labels": "消息通知,媒体库,自定义模板",
+    "i18n": {
+      "en-US": {
+        "name": "Library Notifications",
+        "description": "Minimal-config, customizable media library notification messages.",
+        "labels": "Notifications,Library,Custom Templates"
+      },
+      "vi-VN": {
+        "name": "Thông báo thư viện",
+        "description": "Tin nhắn thông báo thư viện phim cấu hình tối giản, tùy chỉnh được.",
+        "labels": "Thông báo,Thư viện,Mẫu tùy chỉnh"
+      }
+    },
     "version": "3.1.3",
     "icon": "mediaplay.png",
     "author": "changzhanghs",
@@ -1229,6 +1827,18 @@
     "name": "影视简介增强",
     "description": "把电影简介写得更详细，并让剧集每集都有独立简介：TMDB 中文简介优先，缺失时翻译英文简介或由 AI 依剧目上下文生成；MV 库则依据曲目信息由 AI 生成中文简介，结果写回 Emby 并锁定字段。",
     "labels": "元数据,媒体库,AI",
+    "i18n": {
+      "en-US": {
+        "name": "Synopsis Enhancer",
+        "description": "Makes movie synopses more detailed and gives every episode its own synopsis: prefers TMDB Chinese synopses, falls back to translating the English synopsis or AI-generating one from show context; for MV libraries, AI generates Chinese synopses from track info. Results are written back to Emby with the field locked.",
+        "labels": "Metadata,Library,AI"
+      },
+      "vi-VN": {
+        "name": "Tăng cường tóm tắt phim",
+        "description": "Làm tóm tắt phim lẻ chi tiết hơn và mỗi tập phim bộ có tóm tắt riêng: ưu tiên tóm tắt tiếng Trung của TMDB, thiếu thì dịch tóm tắt tiếng Anh hoặc dùng AI tạo theo ngữ cảnh phim; với thư viện MV, AI tạo tóm tắt tiếng Trung từ thông tin bài hát. Kết quả ghi lại vào Emby và khóa trường dữ liệu.",
+        "labels": "Dữ liệu phim,Thư viện,AI"
+      }
+    },
     "version": "1.14.0",
     "icon": "https://raw.githubusercontent.com/jxxghp/MoviePilot-Frontend/refs/heads/v2/src/assets/images/misc/edit.png",
     "author": "miguelito39721",
@@ -1261,6 +1871,18 @@
     "name": "站点保种统计",
     "description": "按 tracker 汇总各站点做种/辅种数量与做种体积，合并站点账户信息（上传/下载/分享率/等级/魔力/时魔估算），并给出数据过期与零做种告警。",
     "labels": "站点,做种,统计",
+    "i18n": {
+      "en-US": {
+        "name": "Site Seeding Statistics",
+        "description": "Aggregates per-site seeding/cross-seeding counts and seeding volume by tracker, merges site account info (upload/download/ratio/level/bonus/estimated hourly bonus), and warns on stale data and zero seeding.",
+        "labels": "Sites,Seeding,Statistics"
+      },
+      "vi-VN": {
+        "name": "Thống kê seed theo trang nguồn",
+        "description": "Tổng hợp số lượng seed/seed chéo và dung lượng seed của từng trang theo tracker, gộp thông tin tài khoản trang nguồn (tải lên/tải xuống/tỷ lệ/cấp bậc/điểm thưởng/ước tính điểm theo giờ), cảnh báo dữ liệu cũ và không còn seed.",
+        "labels": "Trang nguồn,Seed,Thống kê"
+      }
+    },
     "version": "1.6.0",
     "icon": "https://raw.githubusercontent.com/jxxghp/MoviePilot-Frontend/refs/heads/v2/src/assets/images/misc/statistic.png",
     "author": "miguelito39721",
@@ -1284,6 +1906,18 @@
     "name": "影视库完整性检查",
     "description": "检查剧集缺集、同季版本不一致与多文件，支持 Emby 与本地目录（含 strm、NFO、媒体信息），可选 AI 建议，只生成报告不改动文件。",
     "labels": "媒体库,Emby,检查,AI",
+    "i18n": {
+      "en-US": {
+        "name": "Library Integrity Check",
+        "description": "Checks for missing episodes, inconsistent versions within a season and duplicate files, supporting Emby and local folders (including strm, NFO and media info), with optional AI suggestions; report-only, never modifies files.",
+        "labels": "Library,Emby,Checks,AI"
+      },
+      "vi-VN": {
+        "name": "Kiểm tra toàn vẹn thư viện",
+        "description": "Kiểm tra tập bị thiếu, phiên bản không nhất quán trong cùng mùa và file trùng, hỗ trợ Emby và thư mục cục bộ (gồm strm, NFO, thông tin phim), tùy chọn gợi ý AI; chỉ tạo báo cáo, không sửa file.",
+        "labels": "Thư viện,Emby,Kiểm tra,AI"
+      }
+    },
     "version": "1.0.12",
     "icon": "Emby_A.png",
     "author": "Derrors",
@@ -1303,6 +1937,18 @@
     "name": "隧道在线带宽释放",
     "description": "监控隧道/组网EasyTier内指定主机在线时,暂停下载器有上传流量的任务或开启全局限速（需配合采集端），监测 Jellyfin/Emby 外部播放自动限速",
     "labels": "隧道,做种,限速",
+    "i18n": {
+      "en-US": {
+        "name": "Tunnel Bandwidth Yielding",
+        "description": "When a specified host on the tunnel/EasyTier mesh is online, pauses downloader tasks with upload traffic or enables global rate limiting (requires a collector agent), and auto-limits speed when external Jellyfin/Emby playback is detected.",
+        "labels": "Tunnel,Seeding,Rate Limiting"
+      },
+      "vi-VN": {
+        "name": "Nhường băng thông đường hầm",
+        "description": "Khi máy chủ chỉ định trong đường hầm/mạng EasyTier đang trực tuyến, tạm dừng tác vụ tải có lưu lượng tải lên hoặc bật giới hạn tốc độ chung (cần chương trình thu thập đi kèm), và tự giới hạn tốc độ khi phát hiện phát phim Jellyfin/Emby từ bên ngoài.",
+        "labels": "Đường hầm,Seed,Giới hạn tốc độ"
+      }
+    },
     "version": "0.0.1",
     "icon": "Librespeed_A.png",
     "author": "RamenRa",
@@ -1317,6 +1963,18 @@
     "name": "促销标签",
     "description": "自动为下载任务打上 PT 站点促销标签（免费/2X免费/50%/2X等），并在限时促销到期后自动移除标签。",
     "labels": "下载器,站点",
+    "i18n": {
+      "en-US": {
+        "name": "Promotion Tags",
+        "description": "Automatically tags download tasks with PT site promotion labels (Free/2X Free/50%/2X, etc.) and removes the tag automatically when a timed promotion expires.",
+        "labels": "Downloaders,Sites"
+      },
+      "vi-VN": {
+        "name": "Nhãn khuyến mãi",
+        "description": "Tự gắn nhãn khuyến mãi của trang PT cho tác vụ tải (Free/2X Free/50%/2X...) và tự gỡ nhãn khi khuyến mãi có thời hạn kết thúc.",
+        "labels": "Trình tải,Trang nguồn"
+      }
+    },
     "version": "2.0.1",
     "icon": "seed.png",
     "author": "Guoyin-Wen",
@@ -1332,6 +1990,18 @@
     "name": "Trakt 观看清理",
     "description": "根据 Trakt 播放记录，自动清理下载器中已观看的种子。",
     "labels": "Trakt,清理",
+    "i18n": {
+      "en-US": {
+        "name": "Trakt Watch Cleanup",
+        "description": "Automatically cleans watched torrents from the downloader based on Trakt playback history.",
+        "labels": "Trakt,Cleanup"
+      },
+      "vi-VN": {
+        "name": "Dọn theo lịch sử xem Trakt",
+        "description": "Tự dọn torrent đã xem khỏi trình tải dựa trên lịch sử phát của Trakt.",
+        "labels": "Trakt,Dọn dẹp"
+      }
+    },
     "version": "2.0.2",
     "icon": "Trakt_A.png",
     "author": "Guoyin-Wen",
@@ -1353,6 +2023,18 @@
     "name": "STRM媒体信息补全",
     "description": "整理入库后自动从 .strm 文件名生成 .strm.nfo（分辨率/编码/HDR/音频/字幕），供 Emby 的 STRM Probe NFO 插件读取，让媒体播放器显示媒体信息；全程不访问云盘。",
     "labels": "媒体库",
+    "i18n": {
+      "en-US": {
+        "name": "STRM Media Info Completion",
+        "description": "After organizing into the library, auto-generates .strm.nfo from the .strm filename (resolution/codec/HDR/audio/subtitles) for Emby's STRM Probe NFO plugin to read, so media players show media info; never accesses cloud drives.",
+        "labels": "Library"
+      },
+      "vi-VN": {
+        "name": "Bổ sung thông tin phim STRM",
+        "description": "Sau khi sắp xếp vào thư viện, tự tạo .strm.nfo từ tên file .strm (độ phân giải/codec/HDR/âm thanh/phụ đề) để plugin STRM Probe NFO của Emby đọc, giúp trình phát hiển thị thông tin phim; không truy cập ổ đĩa đám mây.",
+        "labels": "Thư viện"
+      }
+    },
     "version": "1.0.5",
     "icon": "scraper.svg",
     "author": "dmw1215",
@@ -1371,6 +2053,18 @@
     "name": "特典播放顺序",
     "description": "精确映射 TMDb 与 TVDB 单集，同步 Season 0 特典播放位置，支持预览和修复已有 NFO。",
     "labels": "刮削,Jellyfin,特典",
+    "i18n": {
+      "en-US": {
+        "name": "Special Episode Order",
+        "description": "Precisely maps TMDb and TVDB episodes and syncs Season 0 special-episode playback positions, supporting preview and repair of existing NFO files.",
+        "labels": "Scraping,Jellyfin,Specials"
+      },
+      "vi-VN": {
+        "name": "Thứ tự tập đặc biệt",
+        "description": "Khớp chính xác tập giữa TMDb và TVDB, đồng bộ vị trí phát của tập đặc biệt Season 0, hỗ trợ xem trước và sửa file NFO hiện có.",
+        "labels": "Cào dữ liệu,Jellyfin,Tập đặc biệt"
+      }
+    },
     "version": "3.2.0",
     "icon": "specialepisodeorder.png",
     "author": "OpportunityLiu",
@@ -1389,6 +2083,18 @@
     "name": "动态企微可信IP",
     "description": "修改企业微信应用可信IP,可本地扫码刷新Cookie,直接调用接口更稳定",
     "labels": "消息通知,企业微信",
+    "i18n": {
+      "en-US": {
+        "name": "Dynamic WeCom Trusted IP",
+        "description": "Updates the WeCom (Enterprise WeChat) app trusted IP; can refresh the Cookie by scanning a QR code locally, and direct API calls are more stable.",
+        "labels": "Notifications,WeCom"
+      },
+      "vi-VN": {
+        "name": "IP tin cậy WeCom động",
+        "description": "Cập nhật IP tin cậy của ứng dụng WeCom (WeChat doanh nghiệp); có thể quét mã QR tại chỗ để làm mới Cookie, gọi API trực tiếp ổn định hơn.",
+        "labels": "Thông báo,WeCom"
+      }
+    },
     "version": "2.0.3",
     "icon": "Wecom_A.png",
     "author": "书小白,iamchq",
@@ -1406,6 +2112,18 @@
     "name": "企业微信可信IP助手",
     "description": "自动检测动态公网IP并同步到企业微信应用的可信IP白名单，解决企业微信应用 not allow to access from your ip 报错。默认IP源全部为实测可用的IPv4专用接口；Cookie保活优先走一次普通HTTP请求（含Set-Cookie续期），仅在探活失败时才启动浏览器内核，显著降低CPU占用；登录态失效时记录待同步标记，恢复后自动补写。支持CookieCloud、扫码登录、手机验证码。",
     "labels": "企业微信,企微,可信IP,动态IP,DDNS,工具",
+    "i18n": {
+      "en-US": {
+        "name": "WeCom Trusted IP Assistant",
+        "description": "Automatically detects the dynamic public IP and syncs it to the WeCom app trusted-IP allowlist, fixing the 'not allow to access from your ip' error. Default IP sources are all field-tested IPv4-only endpoints; Cookie keep-alive first tries a plain HTTP request (including Set-Cookie renewal) and only starts the browser engine if the probe fails, greatly reducing CPU use; when the login session expires it records a pending-sync flag and backfills automatically once restored. Supports CookieCloud, QR-code login and SMS verification codes.",
+        "labels": "WeCom,Trusted IP,Dynamic IP,DDNS,Tools"
+      },
+      "vi-VN": {
+        "name": "Trợ lý IP tin cậy WeCom",
+        "description": "Tự phát hiện IP công cộng động và đồng bộ vào danh sách IP tin cậy của ứng dụng WeCom, khắc phục lỗi 'not allow to access from your ip'. Nguồn IP mặc định đều là điểm cuối IPv4 đã kiểm chứng thực tế; giữ Cookie ưu tiên một yêu cầu HTTP thường (gồm gia hạn Set-Cookie), chỉ khi kiểm tra thất bại mới khởi động trình duyệt, giảm mạnh CPU; khi phiên đăng nhập hết hạn sẽ ghi dấu chờ đồng bộ và tự bổ sung khi khôi phục. Hỗ trợ CookieCloud, đăng nhập quét mã QR và mã xác thực SMS.",
+        "labels": "WeCom,IP tin cậy,IP động,DDNS,Công cụ"
+      }
+    },
     "version": "1.3.0",
     "icon": "wecomipguard.png",
     "author": "workroom2008",
@@ -1424,6 +2142,18 @@
     "name": "极空间影视",
     "description": "极空间官方授权登录（不用 cookie），整理后只刷新对应目录；极影视已看列表，可按选项移出库或连同做种一起删除。",
     "labels": "极空间,媒体库",
+    "i18n": {
+      "en-US": {
+        "name": "ZSpace Video",
+        "description": "Official ZSpace authorized login (no cookie needed); after organizing, refreshes only the matching folder; for the ZSpace Video watched list, can remove titles from the library or delete them together with seeding, per option.",
+        "labels": "ZSpace,Library"
+      },
+      "vi-VN": {
+        "name": "Phim ZSpace",
+        "description": "Đăng nhập ủy quyền chính thức của ZSpace (không cần cookie); sau khi sắp xếp chỉ làm mới thư mục tương ứng; với danh sách đã xem của ZSpace Video, có thể gỡ khỏi thư viện hoặc xóa cùng lúc với seed tùy theo lựa chọn.",
+        "labels": "ZSpace,Thư viện"
+      }
+    },
     "version": "0.2.6",
     "icon": "Zspace_A.png",
     "author": "xiaoyaner0201",
