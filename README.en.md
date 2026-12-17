@@ -27,8 +27,9 @@ See [docs/Plugin_I18n.md](./docs/Plugin_I18n.md) for the conventions and
 host integration design. Note: reading the marketplace `i18n` field,
 backend dynamic-template matching, and translating notifications before
 delivery belong to the MoviePilot host repository; until then, unmatched
-text falls back to the original Chinese. Individual plugin `README.md`
-files are currently still in Chinese.
+text falls back to the original Chinese. The 37 V3 plugins that ship a
+`README.md` also provide English and Vietnamese versions as
+`README.en.md` / `README.vi.md` in the same plugin directory.
 
 ## Repository layout
 

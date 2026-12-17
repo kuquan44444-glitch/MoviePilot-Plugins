@@ -28,8 +28,9 @@ Máy chủ media, Quy trình tự động, Bảng điều khiển, Trợ lý AI.
 Chi tiết quy ước và cách máy chủ tích hợp: [docs/Plugin_I18n.md](./docs/Plugin_I18n.md).
 Lưu ý: phần đọc `i18n` của chợ plugin, khớp mẫu động ở backend và dịch
 thông báo trước khi gửi thuộc về kho máy chủ MoviePilot; khi chưa có,
-văn bản chưa khớp sẽ hiển thị nguyên văn tiếng Trung. Nội dung
-`README.md` của từng plugin hiện vẫn là tiếng Trung.
+văn bản chưa khớp sẽ hiển thị nguyên văn tiếng Trung. 37 plugin V3 có
+`README.md` cũng có bản tiếng Anh và tiếng Việt là `README.en.md` /
+`README.vi.md` trong cùng thư mục plugin.
 
 ## Cấu trúc kho
 

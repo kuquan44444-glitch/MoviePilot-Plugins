@@ -146,8 +146,9 @@ Bảng điều khiển、Trợ lý AI，CI 守门防回退。
 
 尚未覆盖（宿主/上游任务）：插件市场 catalog 的 `i18n` 字段读取、
 后端动态模板匹配、通知下发前翻译遍历、changelog 展示替换，均需
-宿主仓库实现（见下节）；各插件 `README.md` 正文仍为中文，根目录
-提供 `README.en.md` / `README.vi.md` 用户说明；API `summary` 与
+宿主仓库实现（见下节）；37 个带 `README.md` 的 V3 插件已在同目录提供
+`README.en.md` / `README.vi.md` 英越版说明，根目录亦提供
+`README.en.md` / `README.vi.md` 用户说明；API `summary` 与
 schema `Field(description=)` 为开发者/Agent 面向文本，未纳入。
 
 ## 宿主接入设计
