@@ -17,7 +17,9 @@
     "留空则不启用定时刷新；建议每 2 小时刷新一次": "Leave blank to disable scheduled refresh; every 2 hours recommended",
     "种类": "Category",
     "获取爱奇艺探索数据": "Get iQIYI Discover data",
-    "让探索支持爱奇艺的数据浏览。": "Adds iQIYI data browsing to Discover."
+    "让探索支持爱奇艺的数据浏览。": "Adds iQIYI data browsing to Discover.",
+    "爱奇艺探索Cookie定时刷新": "iQIYI Discover cookie scheduled refresh",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "从爱奇艺浏览器复制 Cookie（含 __dfp）": "Sao chép Cookie từ trang iQIYI trên trình duyệt (gồm __dfp)",
@@ -37,6 +39,8 @@
     "留空则不启用定时刷新；建议每 2 小时刷新一次": "Để trống thì không bật làm mới định kỳ; khuyến nghị mỗi 2 giờ làm mới một lần",
     "种类": "Chủng loại",
     "获取爱奇艺探索数据": "Lấy dữ liệu Khám phá iQIYI",
-    "让探索支持爱奇艺的数据浏览。": "Thêm duyệt dữ liệu iQIYI vào mục Khám phá."
+    "让探索支持爱奇艺的数据浏览。": "Thêm duyệt dữ liệu iQIYI vào mục Khám phá.",
+    "爱奇艺探索Cookie定时刷新": "Làm mới Cookie Khám phá iQIYI theo lịch",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

@@ -38,7 +38,9 @@
     "让探索，推荐和媒体识别支持IMDb数据源。": "Adds IMDb as a data source for Discover, recommendations and media recognition.",
     "评分": "Rating",
     "语言": "Language",
-    "风格": "Genre"
+    "风格": "Genre",
+    "刷新主屏幕组件": "Refresh home-screen widget",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "IMDb 编辑精选组件": "Widget Tuyển chọn của biên tập IMDb",
@@ -79,6 +81,8 @@
     "让探索，推荐和媒体识别支持IMDb数据源。": "Thêm IMDb làm nguồn dữ liệu cho Khám phá, gợi ý và nhận diện phim.",
     "评分": "Điểm đánh giá",
     "语言": "Ngôn ngữ",
-    "风格": "Phong cách"
+    "风格": "Phong cách",
+    "刷新主屏幕组件": "Làm mới tiện ích màn hình chính",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

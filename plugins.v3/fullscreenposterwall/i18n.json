@@ -105,7 +105,10 @@
     "隐藏文字（只看海报不看标题/年份）": "Hide text (posters only, no title/year)",
     "（混合源）": "(mixed source)",
     "💡 修改以上效果/间隔/数据源等：": "💡 To change the effect/interval/data sources above:",
-    "💡 在同一 Wi-Fi 内的手机/电脑浏览器直接打开（无需登录）：": "💡 Open directly in a phone/computer browser on the same Wi-Fi (no login needed):"
+    "💡 在同一 Wi-Fi 内的手机/电脑浏览器直接打开（无需登录）：": "💡 Open directly in a phone/computer browser on the same Wi-Fi (no login needed):",
+    "持久化失败": "Persistence failed",
+    "请求体不是合法对象": "Request body is not a valid object",
+    "界面文案接入 en-US / vi-VN 多语言（i18n.json 与前端运行时，dist 已重新构建），通知、服务名称与运行时提示同步补齐译文。": "UI text now supports en-US / vi-VN (i18n.json and frontend runtime, dist rebuilt); notifications, service names, and runtime messages are translated too."
   },
   "vi-VN": {
     " · 完成": " · Xong",
@@ -213,6 +216,9 @@
     "隐藏文字（只看海报不看标题/年份）": "Ẩn chữ (chỉ xem poster, không tiêu đề/năm)",
     "（混合源）": "(nguồn hỗn hợp)",
     "💡 修改以上效果/间隔/数据源等：": "💡 Để đổi hiệu ứng/khoảng/nguồn dữ liệu ở trên:",
-    "💡 在同一 Wi-Fi 内的手机/电脑浏览器直接打开（无需登录）：": "💡 Mở trực tiếp bằng trình duyệt điện thoại/máy tính cùng Wi-Fi (không cần đăng nhập):"
+    "💡 在同一 Wi-Fi 内的手机/电脑浏览器直接打开（无需登录）：": "💡 Mở trực tiếp bằng trình duyệt điện thoại/máy tính cùng Wi-Fi (không cần đăng nhập):",
+    "持久化失败": "Lưu bền vững thất bại",
+    "请求体不是合法对象": "Thân yêu cầu không phải đối tượng hợp lệ",
+    "界面文案接入 en-US / vi-VN 多语言（i18n.json 与前端运行时，dist 已重新构建），通知、服务名称与运行时提示同步补齐译文。": "Giao diện hỗ trợ en-US / vi-VN (i18n.json và runtime frontend, dist đã build lại); thông báo, tên dịch vụ và gợi ý khi chạy cũng đã dịch."
   }
 }

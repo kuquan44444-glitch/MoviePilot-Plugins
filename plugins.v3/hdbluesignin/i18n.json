@@ -9,7 +9,10 @@
     "本页显示缓存，不会因打开页面发起签到。可在设置中执行连接测试刷新数据，或立即签到。": "This page shows cached data and does not trigger sign-in when opened. Run a connection test in settings to refresh, or sign in now.",
     "测试连接与立即签到同时开启时，只执行连接测试。停用插件会清理待执行任务；不会自动补签往日或消费补签卡。": "When connection test and sign-in-now are both on, only the connection test runs. Disabling the plugin clears pending tasks; it never backfills past sign-ins or consumes make-up cards.",
     "蓝影论坛签到": "HDBlue Forum Sign-In",
-    "近期论坛签到": "Recent forum sign-ins"
+    "近期论坛签到": "Recent forum sign-ins",
+    "蓝影论坛签到 · ": "Blue Shadow forum check-in · ",
+    "蓝影论坛签到（北京时间）": "Blue Shadow forum check-in (Beijing time)",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "仅失败": "Chỉ thất bại",
@@ -21,6 +24,9 @@
     "本页显示缓存，不会因打开页面发起签到。可在设置中执行连接测试刷新数据，或立即签到。": "Trang này hiển thị dữ liệu đệm, mở trang không kích hoạt điểm danh. Có thể kiểm tra kết nối trong cài đặt để làm mới dữ liệu, hoặc điểm danh ngay.",
     "测试连接与立即签到同时开启时，只执行连接测试。停用插件会清理待执行任务；不会自动补签往日或消费补签卡。": "Khi kiểm tra kết nối và điểm danh ngay cùng bật, chỉ chạy kiểm tra kết nối. Tắt plugin sẽ dọn tác vụ chờ; không tự điểm danh bù ngày cũ hay tiêu thẻ điểm danh bù.",
     "蓝影论坛签到": "Điểm danh diễn đàn HDBlue",
-    "近期论坛签到": "Điểm danh diễn đàn gần đây"
+    "近期论坛签到": "Điểm danh diễn đàn gần đây",
+    "蓝影论坛签到 · ": "Điểm danh diễn đàn Lam Ảnh · ",
+    "蓝影论坛签到（北京时间）": "Điểm danh diễn đàn Lam Ảnh (giờ Bắc Kinh)",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

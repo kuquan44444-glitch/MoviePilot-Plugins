@@ -6,7 +6,8 @@
     "将 MoviePilot V1 的整理历史记录迁移至当前 MoviePilot V3。": "Migrates MoviePilot V1 organizing history to the current MoviePilot V3.",
     "开始迁移至 V3": "Start migration to V3",
     "登录密码": "Login password",
-    "登录用户名": "Login username"
+    "登录用户名": "Login username",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "MoviePilot V1 需保持启动且可正常访问；V1 与当前 V3 的目录映射需保持一致。整理历史会直接写入当前 V3 数据库，完成后会收到系统通知。": "MoviePilot V1 phải đang chạy và truy cập được; ánh xạ thư mục của V1 phải khớp với V3 hiện tại. Lịch sử sắp xếp sẽ ghi thẳng vào cơ sở dữ liệu V3 hiện tại, xong sẽ có thông báo hệ thống.",
@@ -15,6 +16,7 @@
     "将 MoviePilot V1 的整理历史记录迁移至当前 MoviePilot V3。": "Chuyển lịch sử sắp xếp của MoviePilot V1 sang MoviePilot V3 hiện tại.",
     "开始迁移至 V3": "Bắt đầu chuyển sang V3",
     "登录密码": "Mật khẩu đăng nhập",
-    "登录用户名": "Tên đăng nhập"
+    "登录用户名": "Tên đăng nhập",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

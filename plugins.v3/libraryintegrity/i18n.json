@@ -28,12 +28,24 @@
     "采纳": "Accept",
     "问题": "Issue",
     "问题数量超过上限，报告已截断。可添加忽略规则或缩小扫描的媒体库范围。": "Issue count exceeds the cap; the report is truncated. Add ignore rules or narrow the scanned library scope.",
-    "（另有 {} 项沿用上次结果）": "({} more items reuse the last result)"
+    "（另有 {} 项沿用上次结果）": "({} more items reuse the last result)",
+    "【影视库完整性检查】扫描完成": "[Media library integrity check] Scan complete",
+    "已开始扫描，稍后刷新查看进度": "Scan started; refresh later to see progress",
+    "已忽略：{}": "Ignored: {}",
+    "已有扫描正在进行": "A scan is already in progress",
+    "已采纳，下次扫描生效": "Accepted; takes effect on next scan",
+    "范围键无效": "Invalid scope key",
+    "规则格式无效": "Invalid rule format",
+    "规则类型无效": "Invalid rule type",
+    "请先启用插件": "Enable the plugin first",
+    "调度器未运行，无法开始扫描": "Scheduler is not running; cannot start scan",
+    "问题类型无效": "Invalid issue type",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "5 位 cron 表达式，留空不定时": "Biểu thức cron 5 trường; để trống nếu không hẹn giờ",
     "AI 摘要": "Tóm tắt AI",
-    "Emby 媒体库名称": "Tên thư viện Emby",
+    "Emby 媒体库名称": "Tên thư viện media Emby",
     "Emby 服务器": "Máy chủ Emby",
     "上次扫描 {}，耗时 {} 秒；{}，{} 个媒体库，{} 部剧 / {} 个单集条目 / {} 部电影；读取 NFO {} 个，TMDB 查询 {} 次，新读取媒体信息 {} 个，AI 调用 {} 次": "Quét lần trước {}, tốn {} giây; {}, {} thư viện, {} phim bộ / {} mục tập lẻ / {} phim lẻ; đọc {} NFO, truy vấn TMDB {} lần, đọc mới thông tin media {} mục, gọi AI {} lần",
     "仅显示前 {} 条，共 {} 条；完整数据可调用插件 /report 接口获取。": "Chỉ hiện {} bản ghi đầu, tổng {} bản ghi; dữ liệu đầy đủ lấy qua giao diện /report của plugin.",
@@ -59,6 +71,18 @@
     "采纳": "Chấp nhận",
     "问题": "Vấn đề",
     "问题数量超过上限，报告已截断。可添加忽略规则或缩小扫描的媒体库范围。": "Số vấn đề vượt giới hạn, báo cáo đã cắt ngắn. Có thể thêm quy tắc bỏ qua hoặc thu hẹp phạm vi thư viện quét.",
-    "（另有 {} 项沿用上次结果）": "(còn {} mục dùng lại kết quả lần trước)"
+    "（另有 {} 项沿用上次结果）": "(còn {} mục dùng lại kết quả lần trước)",
+    "【影视库完整性检查】扫描完成": "[Kiểm tra toàn vẹn thư viện media] Quét hoàn tất",
+    "已开始扫描，稍后刷新查看进度": "Đã bắt đầu quét, làm mới sau để xem tiến độ",
+    "已忽略：{}": "Đã bỏ qua: {}",
+    "已有扫描正在进行": "Đã có lượt quét đang chạy",
+    "已采纳，下次扫描生效": "Đã chấp nhận, có hiệu lực ở lượt quét tới",
+    "范围键无效": "Khóa phạm vi không hợp lệ",
+    "规则格式无效": "Định dạng quy tắc không hợp lệ",
+    "规则类型无效": "Loại quy tắc không hợp lệ",
+    "请先启用插件": "Hãy bật plugin trước",
+    "调度器未运行，无法开始扫描": "Bộ lập lịch chưa chạy, không thể bắt đầu quét",
+    "问题类型无效": "Loại vấn đề không hợp lệ",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

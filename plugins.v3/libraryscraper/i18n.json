@@ -12,21 +12,23 @@
     "每一行一个目录": "One folder per line",
     "立即运行一次": "Run once now",
     "覆盖所有元数据和图片": "Overwrite all metadata and images",
-    "覆盖模式": "Overwrite mode"
+    "覆盖模式": "Overwrite mode",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "5位cron表达式，留空自动": "Biểu thức cron 5 trường; để trống để tự động",
     "不覆盖已有元数据": "Không ghi đè metadata đã có",
-    "刮削路径后拼接#电视剧/电影，强制指定该媒体路径媒体类型。不加默认根据文件名自动识别媒体类型。": "Thêm #电视剧/#电影 sau đường dẫn lấy metadata để ép loại media cho đường dẫn đó. Không thêm thì tự nhận diện loại media theo tên file.",
-    "削刮路径": "Đường dẫn lấy metadata",
+    "刮削路径后拼接#电视剧/电影，强制指定该媒体路径媒体类型。不加默认根据文件名自动识别媒体类型。": "Thêm #电视剧/#电影 sau đường dẫn lấy thông tin media để ép loại media cho đường dẫn đó. Không thêm thì tự nhận diện loại media theo tên file.",
+    "削刮路径": "Đường dẫn lấy thông tin media",
     "启用插件": "Bật plugin",
-    "媒体库刮削": "Lấy metadata thư viện",
-    "定时对媒体库进行刮削，补齐缺失元数据和图片。": "Định kỳ lấy metadata thư viện phim để bổ sung thông tin và hình ảnh còn thiếu.",
+    "媒体库刮削": "Lấy thông tin media thư viện",
+    "定时对媒体库进行刮削，补齐缺失元数据和图片。": "Định kỳ lấy thông tin media thư viện phim để bổ sung thông tin và hình ảnh còn thiếu.",
     "执行周期": "Chu kỳ chạy",
     "排除路径": "Đường dẫn loại trừ",
     "每一行一个目录": "Mỗi dòng một thư mục",
     "立即运行一次": "Chạy ngay một lần",
     "覆盖所有元数据和图片": "Ghi đè mọi metadata và ảnh",
-    "覆盖模式": "Chế độ ghi đè"
+    "覆盖模式": "Chế độ ghi đè",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

@@ -40,7 +40,11 @@
     "订阅拦截": "Subscription interception",
     "该分类下暂无记录": "No records in this category",
     "资源选择": "Resource selection",
-    "重置默认": "Reset to defaults"
+    "重置默认": "Reset to defaults",
+    "【{}】拦截H&R种子": "[{}] Blocked H&R torrent",
+    "【{}】拦截H&R种子下载": "[{}] Blocked H&R torrent download",
+    "种子：{}\n站点：{}\n原因：{}\n来源：{}": "Torrent: {}\nSite: {}\nReason: {}\nSource: {}",
+    "界面文案接入 en-US / vi-VN 多语言（i18n.json 与前端运行时，dist 已重新构建），通知、服务名称与运行时提示同步补齐译文。": "UI text now supports en-US / vi-VN (i18n.json and frontend runtime, dist rebuilt); notifications, service names, and runtime messages are translated too."
   },
   "vi-VN": {
     " · 联动 ": " · Liên kết ",
@@ -83,6 +87,10 @@
     "订阅拦截": "Chặn đăng ký theo dõi",
     "该分类下暂无记录": "Danh mục này chưa có bản ghi",
     "资源选择": "Chọn tài nguyên",
-    "重置默认": "Đặt lại mặc định"
+    "重置默认": "Đặt lại mặc định",
+    "【{}】拦截H&R种子": "[{}] Đã chặn torrent H&R",
+    "【{}】拦截H&R种子下载": "[{}] Đã chặn tải torrent H&R",
+    "种子：{}\n站点：{}\n原因：{}\n来源：{}": "Torrent: {}\nTrang nguồn: {}\nLý do: {}\nNguồn: {}",
+    "界面文案接入 en-US / vi-VN 多语言（i18n.json 与前端运行时，dist 已重新构建），通知、服务名称与运行时提示同步补齐译文。": "Giao diện hỗ trợ en-US / vi-VN (i18n.json và runtime frontend, dist đã build lại); thông báo, tên dịch vụ và gợi ý khi chạy cũng đã dịch."
   }
 }

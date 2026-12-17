@@ -17,11 +17,12 @@
     "集数标签": "Episode Tags",
     "默认 -，可改为空或其他字符": "Default -, may be empty or another character",
     "默认 2；连续超过该集数则合并，≤1 不合并": "Default 2; merges beyond this many consecutive episodes, ≤1 never merges",
-    "默认 E，必填；留空自动回退 E": "Default E, required; blank falls back to E"
+    "默认 E，必填；留空自动回退 E": "Default E, required; blank falls back to E",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "下载剧集时自动给任务打集数标签（E01、E02-03），连续集数按阈值合并，前缀/分隔符可配，改配置自动刷新存量标签，qB/Tr 通用": "Tự gắn nhãn số tập (E01, E02-03) cho tác vụ tải khi tải phim bộ, gộp các tập liên tiếp theo ngưỡng; tiền tố/dấu phân cách tùy chỉnh được, nhãn cũ tự làm mới khi đổi cấu hình, dùng được với qB/Tr.",
-    "下载器": "Trình tải",
+    "下载器": "Trình tải xuống",
     "包含标签(可选)": "Nhãn bao gồm (tùy chọn)",
     "合并分隔符": "Dấu phân cách khi gộp",
     "合并阈值": "Ngưỡng gộp",
@@ -37,6 +38,7 @@
     "集数标签": "Nhãn số tập",
     "默认 -，可改为空或其他字符": "Mặc định -, có thể đổi thành trống hoặc ký tự khác",
     "默认 2；连续超过该集数则合并，≤1 不合并": "Mặc định 2; liên tục vượt số tập này thì gộp, ≤1 không gộp",
-    "默认 E，必填；留空自动回退 E": "Mặc định E, bắt buộc; để trống tự dự phòng E"
+    "默认 E，必填；留空自动回退 E": "Mặc định E, bắt buộc; để trống tự dự phòng E",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }
