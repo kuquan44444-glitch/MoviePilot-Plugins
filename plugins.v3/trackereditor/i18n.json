@@ -15,7 +15,9 @@
     "支持 qBittorrent 和 Transmission 4.0 及以上，适用于 MoviePilot V3。": "Supports qBittorrent and Transmission 4.0+, for MoviePilot V3.",
     "每一行一个配置，中间以|分隔\n待替换文本|替换的文本": "One config per line, separated by |\nText to replace|Replacement text",
     "用户名": "Username",
-    "立即运行一次": "Run once now"
+    "立即运行一次": "Run once now",
+    "定时Tracker替换": "Scheduled tracker replacement",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "Tracker替换": "Thay tracker",
@@ -23,16 +25,18 @@
     "host主机ip": "IP máy chủ",
     "qb/tr端口": "Cổng qB/Tr",
     "tracker替换配置": "Cấu hình thay tracker",
-    "下载器类型": "Loại trình tải",
+    "下载器类型": "Loại trình tải xuống",
     "发送通知": "Gửi thông báo",
     "定时执行": "Chạy định kỳ",
     "密码": "Mật khẩu",
-    "对下载器中所有符合代替换文本的tacker进行字符串replace替换\n现有tracker: https://baidu.com/announce.php?passkey=xxxx\n待替换 baidu.com 或 https://baidu.com\n用于替换的文本 qq.com 或 https://qq.com\n结果为 https://qq.com/announce.php?passkey=xxxx": "Thay chuỗi tracker của mọi torrent trong trình tải khớp văn bản cần thay\nTracker hiện có: https://baidu.com/announce.php?passkey=xxxx\nVăn bản cần thay: baidu.com hoặc https://baidu.com\nVăn bản thay thế: qq.com hoặc https://qq.com\nKết quả: https://qq.com/announce.php?passkey=xxxx",
+    "对下载器中所有符合代替换文本的tacker进行字符串replace替换\n现有tracker: https://baidu.com/announce.php?passkey=xxxx\n待替换 baidu.com 或 https://baidu.com\n用于替换的文本 qq.com 或 https://qq.com\n结果为 https://qq.com/announce.php?passkey=xxxx": "Thay chuỗi tracker của mọi torrent trong trình tải xuống khớp văn bản cần thay\nTracker hiện có: https://baidu.com/announce.php?passkey=xxxx\nVăn bản cần thay: baidu.com hoặc https://baidu.com\nVăn bản thay thế: qq.com hoặc https://qq.com\nKết quả: https://qq.com/announce.php?passkey=xxxx",
     "强烈建议自己先添加一个tracker测试替换是否符合预期，程序是否正常运行": "Rất khuyến nghị tự thêm một tracker trước để kiểm tra việc thay có đúng kỳ vọng và chương trình chạy bình thường không",
     "批量替换修改种子tracker": "Thay thế hoặc chỉnh sửa tracker của torrent hàng loạt",
     "支持 qBittorrent 和 Transmission 4.0 及以上，适用于 MoviePilot V3。": "Hỗ trợ qBittorrent và Transmission 4.0 trở lên, dùng cho MoviePilot V3.",
     "每一行一个配置，中间以|分隔\n待替换文本|替换的文本": "Mỗi dòng một cấu hình, ở giữa phân cách bằng |\nVăn bản cần thay|Văn bản thay thế",
     "用户名": "Tên người dùng",
-    "立即运行一次": "Chạy ngay một lần"
+    "立即运行一次": "Chạy ngay một lần",
+    "定时Tracker替换": "Thay tracker theo lịch",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

@@ -38,7 +38,7 @@ class UpdateWeChatIp(_PluginBase):
     # 插件图标
     plugin_icon = "Wecom_A.png"
     # 插件版本，必须和 package.v3.json 中保持一致
-    plugin_version = "2.0.3"
+    plugin_version = "2.0.4"
     # 作者信息
     plugin_author = "书小白,iamchq"
     author_url = "https://github.com/thshu/MoviePilot-Plugins"

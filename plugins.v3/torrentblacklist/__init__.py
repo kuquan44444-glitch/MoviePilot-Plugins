@@ -14,7 +14,7 @@ class TorrentBlacklist(_PluginBase):
     plugin_name = "种子黑名单"
     plugin_desc = "按关键词、站点或下载历史的同站同名种子永久屏蔽下载。"
     plugin_icon = "Moviepilot_A.png"
-    plugin_version = "1.0.1"
+    plugin_version = "1.0.2"
     plugin_author = "cwd0204"
     author_url = "https://github.com/cwd0204"
     plugin_config_prefix = "torrentblacklist_"

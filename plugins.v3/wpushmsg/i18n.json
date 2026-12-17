@@ -15,7 +15,8 @@
     "请在 https://wpush.cn/settings 获取 API Key，并在 https://wpush.cn/channels 绑定至少一个推送渠道。接口成功以响应 JSON code===0 判定（并非仅 HTTP 2xx）。": "Get an API Key at https://wpush.cn/settings and bind at least one push channel at https://wpush.cn/channels. API success is judged by response JSON code===0 (not just HTTP 2xx).",
     "邮件": "Email",
     "钉钉": "DingTalk",
-    "飞书": "Feishu"
+    "飞书": "Feishu",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "App 推送": "Đẩy thông báo qua app",
@@ -33,6 +34,7 @@
     "请在 https://wpush.cn/settings 获取 API Key，并在 https://wpush.cn/channels 绑定至少一个推送渠道。接口成功以响应 JSON code===0 判定（并非仅 HTTP 2xx）。": "Hãy lấy API Key tại https://wpush.cn/settings và liên kết ít nhất một kênh đẩy tại https://wpush.cn/channels. API thành côngxác định theo JSON phản hồi code===0 (không chỉ HTTP 2xx).",
     "邮件": "Email",
     "钉钉": "DingTalk",
-    "飞书": "Feishu"
+    "飞书": "Feishu",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

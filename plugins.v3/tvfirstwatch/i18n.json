@@ -14,7 +14,11 @@
     "清空历史": "Clear history",
     "集号": "Episode number",
     "首播试看": "First-Episode Preview",
-    "首播试看立即检查": "Premiere preview check now"
+    "首播试看立即检查": "Premiere preview check now",
+    "历史已清空": "History cleared",
+    "订阅": "Subscription",
+    "首播试看轮询": "First-air preview polling",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     " | 共 {} 条记录": " | tổng {} bản ghi",
@@ -31,6 +35,10 @@
     "清空历史": "Xóa sạch lịch sử",
     "集号": "Số tập",
     "首播试看": "Xem thử tập đầu",
-    "首播试看立即检查": "Kiểm tra xem thử tập đầu ngay"
+    "首播试看立即检查": "Kiểm tra xem thử tập đầu ngay",
+    "历史已清空": "Lịch sử đã xóa sạch",
+    "订阅": "Đăng ký theo dõi",
+    "首播试看轮询": "Thăm dò xem thử tập đầu",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

@@ -57,7 +57,8 @@
     "重试站点": "Retry sites",
     "限定站点（可选）": "Limit to site (optional)",
     "页": "",
-    "黑名单管理": "Blacklist management"
+    "黑名单管理": "Blacklist management",
+    "界面文案接入 en-US / vi-VN 多语言（i18n.json 与前端运行时，dist 已重新构建），通知、服务名称与运行时提示同步补齐译文。": "UI text now supports en-US / vi-VN (i18n.json and frontend runtime, dist rebuilt); notifications, service names, and runtime messages are translated too."
   },
   "vi-VN": {
     "· 同站同名完整标题": "· Cùng trang, cùng tiêu đề đầy đủ",
@@ -117,6 +118,7 @@
     "重试站点": "Thử lại trang nguồn",
     "限定站点（可选）": "Giới hạn trang nguồn (tùy chọn)",
     "页": "",
-    "黑名单管理": "Quản lý danh sách đen"
+    "黑名单管理": "Quản lý danh sách đen",
+    "界面文案接入 en-US / vi-VN 多语言（i18n.json 与前端运行时，dist 已重新构建），通知、服务名称与运行时提示同步补齐译文。": "Giao diện hỗ trợ en-US / vi-VN (i18n.json và runtime frontend, dist đã build lại); thông báo, tên dịch vụ và gợi ý khi chạy cũng đã dịch."
   }
 }

@@ -44,7 +44,21 @@
     "📺 Trakt 观看状态": "📺 Trakt watch status",
     "🔍 试运行": "🔍 Dry run",
     "🔐 ③ 点击此处打开 Trakt 授权页面，授权后获取 PIN 码": "🔐 ③ Click here to open the Trakt authorization page and get the PIN after authorizing",
-    "🔑 Trakt 授权配置": "🔑 Trakt authorization settings"
+    "🔑 Trakt 授权配置": "🔑 Trakt authorization settings",
+    "Trakt 观看 {} 条记录，下载器中无种子。\n\n观看: {}": "Trakt watched {} records; no torrents in downloader.\n\nWatched: {}",
+    "Trakt 观看清理{}{}报告": "Trakt watched cleanup {}{} report",
+    "Trakt 账户无观看记录，跳过清理。": "Trakt account has no watch history; cleanup skipped.",
+    "仅管理员可操作 Trakt 清理队列": "Only administrators can operate the Trakt cleanup queue",
+    "删除种子失败（下载器返回失败）": "Failed to delete torrent (downloader returned failure)",
+    "删除种子异常，请查看插件日志": "Torrent deletion error; see plugin logs",
+    "已清理：{}": "Cleaned: {}",
+    "已清除发现状态，下次扫描将重新计时": "Discovery state cleared; next scan restarts timing",
+    "插件已停用": "Plugin disabled",
+    "旧队列缺少下载器信息，请重新扫描后再清理": "Old queue lacks downloader information; rescan before cleanup",
+    "该种子不在待清理队列中": "This torrent is not in the cleanup queue",
+    "请先填写并保存 Client ID": "Fill in and save the Client ID first",
+    "请点击链接授权": "Click the link to authorize",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "0 */6 * * *（每6小时）": "0 */6 * * * (mỗi 6 giờ)",
@@ -74,7 +88,7 @@
     "排除": "Loại trừ",
     "排除标签": "Nhãn loại trừ",
     "暂无清理记录": "Chưa có lịch sử dọn dẹp",
-    "根据 Trakt 播放记录，自动清理下载器中已观看的种子。": "Tự dọn torrent đã xem khỏi trình tải dựa trên lịch sử phát của Trakt.",
+    "根据 Trakt 播放记录，自动清理下载器中已观看的种子。": "Tự dọn torrent đã xem khỏi trình tải xuống dựa trên lịch sử phát của Trakt.",
     "清理": "Dọn dẹp",
     "清理 {} · 跳过 {} · 失败 {} · 排除 {}": "Đã dọn {} · Bỏ qua {} · Thất bại {} · Loại trừ {}",
     "清理已看剧集": "Dọn phim bộ đã xem",
@@ -91,6 +105,20 @@
     "📺 Trakt 观看状态": "📺 Trạng thái xem Trakt",
     "🔍 试运行": "🔍 Chạy thử",
     "🔐 ③ 点击此处打开 Trakt 授权页面，授权后获取 PIN 码": "🔐 ③ Bấm vào đây mở trang ủy quyền Trakt, ủy quyền xong lấy mã PIN",
-    "🔑 Trakt 授权配置": "🔑 Cấu hình ủy quyền Trakt"
+    "🔑 Trakt 授权配置": "🔑 Cấu hình ủy quyền Trakt",
+    "Trakt 观看 {} 条记录，下载器中无种子。\n\n观看: {}": "Trakt đã xem {} bản ghi, trình tải xuống không có torrent.\n\nĐã xem: {}",
+    "Trakt 观看清理{}{}报告": "Báo cáo dọn đã xem Trakt {}{}",
+    "Trakt 账户无观看记录，跳过清理。": "Tài khoản Trakt không có lịch sử xem, bỏ qua dọn dẹp.",
+    "仅管理员可操作 Trakt 清理队列": "Chỉ quản trị viên mới thao tác được hàng đợi dọn Trakt",
+    "删除种子失败（下载器返回失败）": "Xóa torrent thất bại (trình tải xuống trả về thất bại)",
+    "删除种子异常，请查看插件日志": "Xóa torrent bất thường, hãy xem nhật ký plugin",
+    "已清理：{}": "Đã dọn: {}",
+    "已清除发现状态，下次扫描将重新计时": "Đã xóa trạng thái phát hiện, lượt quét tới sẽ tính lại thời gian",
+    "插件已停用": "Plugin đã tắt",
+    "旧队列缺少下载器信息，请重新扫描后再清理": "Hàng đợi cũ thiếu thông tin trình tải xuống, hãy quét lại trước khi dọn",
+    "该种子不在待清理队列中": "Torrent này không nằm trong hàng đợi chờ dọn",
+    "请先填写并保存 Client ID": "Hãy điền và lưu Client ID trước",
+    "请点击链接授权": "Hãy bấm liên kết để ủy quyền",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }
