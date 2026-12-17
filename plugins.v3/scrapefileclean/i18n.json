@@ -23,7 +23,11 @@
     "自定义刮削文件后缀": "Custom scraped-file suffixes",
     "过滤关键字": "Filter keywords",
     "🔗 监控目录配置": "🔗 Monitored folder settings",
-    "🧹 源文件联动清理插件": "🧹 Source File Linked Cleanup plugin"
+    "🧹 源文件联动清理插件": "🧹 Source File Linked Cleanup plugin",
+    "📁 目录清理": "📁 Directory cleanup",
+    "🗑️ 清理空目录：{}": "🗑️ Cleaned empty directory: {}",
+    "🧹 源文件联动清理": "🧹 Source-file linked cleanup",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "10 ~ 86400 秒，默认 30 秒": "10–86400 giây, mặc định 30 giây",
@@ -49,6 +53,10 @@
     "自定义刮削文件后缀": "Hậu tố file metadata tùy chỉnh",
     "过滤关键字": "Từ khóa lọc",
     "🔗 监控目录配置": "🔗 Cấu hình thư mục giám sát",
-    "🧹 源文件联动清理插件": "🧹 Plugin Dọn liên đới file gốc"
+    "🧹 源文件联动清理插件": "🧹 Plugin Dọn liên đới file gốc",
+    "📁 目录清理": "📁 Dọn thư mục",
+    "🗑️ 清理空目录：{}": "🗑️ Dọn thư mục trống: {}",
+    "🧹 源文件联动清理": "🧹 Dọn liên kết file nguồn",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

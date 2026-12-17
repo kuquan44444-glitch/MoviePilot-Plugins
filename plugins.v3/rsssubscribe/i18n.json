@@ -24,7 +24,12 @@
     "立即运行一次": "Run once now",
     "类型：{}": "Type: {}",
     "自定义订阅": "Custom RSS Subscriptions",
-    "订阅": "Subscription"
+    "订阅": "Subscription",
+    "API密钥错误": "Invalid API key",
+    "删除成功": "Deleted successfully",
+    "未找到历史记录": "History record not found",
+    "自定义订阅服务": "Custom subscription service",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "5位cron表达式，留空自动": "Biểu thức cron 5 trường; để trống để tự động",
@@ -50,7 +55,12 @@
     "种子大小(GB)": "Kích thước torrent (GB)",
     "立即运行一次": "Chạy ngay một lần",
     "类型：{}": "Loại: {}",
-    "自定义订阅": "Đăng ký RSS tùy chỉnh",
-    "订阅": "Đăng ký theo dõi"
+    "自定义订阅": "Đăng ký theo dõi RSS tùy chỉnh",
+    "订阅": "Đăng ký theo dõi",
+    "API密钥错误": "Khóa API không đúng",
+    "删除成功": "Đã xóa thành công",
+    "未找到历史记录": "Không tìm thấy bản ghi lịch sử",
+    "自定义订阅服务": "Dịch vụ đăng ký theo dõi tùy chỉnh",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

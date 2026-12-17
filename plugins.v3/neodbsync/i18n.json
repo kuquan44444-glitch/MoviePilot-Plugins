@@ -15,7 +15,12 @@
     "用户 Token 列表": "User token list",
     "立即运行一次": "Run once now",
     "类型：{}": "Type: {}",
-    "获取 NeoDB Token 的方法请见：https://www.eallion.com/neodb_token/": "How to get a NeoDB Token: https://www.eallion.com/neodb_token/"
+    "获取 NeoDB Token 的方法请见：https://www.eallion.com/neodb_token/": "How to get a NeoDB Token: https://www.eallion.com/neodb_token/",
+    "NeoDB 想看同步服务": "NeoDB want-to-watch sync service",
+    "同步 NeoDB 想看数据完成！": "NeoDB want-to-watch sync complete!",
+    "开始同步 NeoDB 想看 ...": "Starting NeoDB want-to-watch sync ...",
+    "订阅": "Subscription",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "5位cron表达式，留空自动": "Biểu thức cron 5 trường; để trống để tự động",
@@ -33,6 +38,11 @@
     "用户 Token 列表": "Danh sách token người dùng",
     "立即运行一次": "Chạy ngay một lần",
     "类型：{}": "Loại: {}",
-    "获取 NeoDB Token 的方法请见：https://www.eallion.com/neodb_token/": "Cách lấy Token NeoDB xem tại: https://www.eallion.com/neodb_token/"
+    "获取 NeoDB Token 的方法请见：https://www.eallion.com/neodb_token/": "Cách lấy Token NeoDB xem tại: https://www.eallion.com/neodb_token/",
+    "NeoDB 想看同步服务": "Dịch vụ đồng bộ muốn xem NeoDB",
+    "同步 NeoDB 想看数据完成！": "Đồng bộ dữ liệu muốn xem NeoDB hoàn tất!",
+    "开始同步 NeoDB 想看 ...": "Bắt đầu đồng bộ muốn xem NeoDB ...",
+    "订阅": "Đăng ký theo dõi",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

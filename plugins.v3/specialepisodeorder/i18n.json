@@ -15,7 +15,8 @@
     "特典播放顺序": "Special Episode Order",
     "立即运行一次": "Run once now",
     "精确映射 TMDb 与 TVDB 单集，同步 Season 0 特典播放位置，支持预览和修复已有 NFO。": "Precisely maps TMDb and TVDB episodes and syncs Season 0 special-episode playback positions, supporting preview and repair of existing NFO files.",
-    "缓存已清空。": "Cache cleared."
+    "缓存已清空。": "Cache cleared.",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "仅预览（不修改 NFO）": "Chỉ xem trước (không sửa NFO)",
@@ -33,6 +34,7 @@
     "特典播放顺序": "Thứ tự tập đặc biệt",
     "立即运行一次": "Chạy ngay một lần",
     "精确映射 TMDb 与 TVDB 单集，同步 Season 0 特典播放位置，支持预览和修复已有 NFO。": "Khớp chính xác tập giữa TMDb và TVDB, đồng bộ vị trí phát của tập đặc biệt Season 0, hỗ trợ xem trước và sửa file NFO hiện có.",
-    "缓存已清空。": "Đã xóa sạch đệm."
+    "缓存已清空。": "Đã xóa sạch đệm.",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

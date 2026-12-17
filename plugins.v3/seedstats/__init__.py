@@ -65,7 +65,7 @@ class SeedStats(_PluginBase):
     plugin_icon = (
         "https://raw.githubusercontent.com/jxxghp/MoviePilot-Frontend/refs/heads/v2/src/assets/images/misc/statistic.png"
     )
-    plugin_version = "1.6.0"
+    plugin_version = "1.6.1"
     plugin_label = "站点,做种,统计"
     plugin_author = "miguelito39721"
     plugin_config_prefix = "seedstats_"

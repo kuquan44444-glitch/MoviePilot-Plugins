@@ -15,7 +15,8 @@
     "模糊搜索": "Fuzzy search",
     "添加订阅": "Add subscription",
     "留空默认是mp的api_key": "Blank defaults to the MP api_key",
-    "运行快捷指令时是否抓取媒体图片，若遇到网络问题，请关闭此选项": "Fetch media images when running the shortcut; turn off if you hit network problems"
+    "运行快捷指令时是否抓取媒体图片，若遇到网络问题，请关闭此选项": "Fetch media images when running the shortcut; turn off if you hit network problems",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "IOS快捷指令，快速选片添加订阅": "Phím tắt iOS giúp chọn phim nhanh và thêm đăng ký theo dõi",
@@ -33,6 +34,7 @@
     "模糊搜索": "Tìm kiếm mờ",
     "添加订阅": "Thêm đăng ký theo dõi",
     "留空默认是mp的api_key": "Để trống mặc định là api_key của MP",
-    "运行快捷指令时是否抓取媒体图片，若遇到网络问题，请关闭此选项": "Khi chạy phím tắt có lấy ảnh media không, gặp vấn đề mạng hãy tắt tùy chọn này"
+    "运行快捷指令时是否抓取媒体图片，若遇到网络问题，请关闭此选项": "Khi chạy phím tắt có lấy ảnh media không, gặp vấn đề mạng hãy tắt tùy chọn này",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

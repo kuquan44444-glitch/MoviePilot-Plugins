@@ -30,7 +30,7 @@ class NeoDBSync(_PluginBase):
     # 插件图标
     plugin_icon = "NeoDB.jpeg"
     # 插件版本
-    plugin_version = "2.1.0"
+    plugin_version = "2.1.1"
     # 插件作者
     plugin_author = "hcplantern"
     # 作者主页

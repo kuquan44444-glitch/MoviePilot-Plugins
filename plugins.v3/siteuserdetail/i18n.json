@@ -24,13 +24,20 @@
     "详情页兜底 hash": "Detail-page fallback hash",
     "详情页请求上限": "Detail-page request cap",
     "返回最近一次采集（定时或 collect 接口）存储的数据，不触发采集，支持 sites 参数（站点域名，逗号分隔）过滤": "Returns data stored from the latest collection (scheduled or collect API) without triggering collection; supports filtering by the sites parameter (site domains, comma-separated)",
-    "采集站点": "Collection sites"
+    "采集站点": "Collection sites",
+    "【站点用户详情采集】": "[Site user detail collection]",
+    "已有采集任务在进行中": "A collection task is already in progress",
+    "暂无采集数据，请先执行一次采集": "No collection data yet; run a collection first",
+    "没有可采集的站点": "No sites available to collect",
+    "站点用户详情采集服务": "Site user detail collection service",
+    "采集执行失败: {}": "Collection failed: {}",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "5位cron或小时间隔，默认每6小时": "Cron 5 trường hoặc khoảng giờ, mặc định mỗi 6 giờ",
     "API：GET /api/v1/plugin/SiteUserDetail/collect?apikey=<TOKEN>&sites=<域名,逗号分隔> 实时采集并返回；GET /api/v1/plugin/SiteUserDetail/snapshot 读取最近快照。返回 clients/torrents 两个平铺列表（每项含 site/domain），聚合分组由调用方完成。": "API: GET /api/v1/plugin/SiteUserDetail/collect?apikey=<TOKEN>&sites=<tên miền, cách nhau bằng dấu phẩy> thu thập và trả dữ liệu trực tiếp; GET /api/v1/plugin/SiteUserDetail/snapshot đọc ảnh chụp gần nhất. Trả hai danh sách phẳng clients và torrents (mỗi mục có site/domain); việc gom nhóm do bên gọi tự làm.",
     "{} 个站点未解析到客户端数据，可能为站点限制（如馒头 API 无 peers 明细）或模板暂不支持": "{} trang nguồn không phân tích được dữ liệu máy khách, có thể do trang hạn chế (như API M-Team không có chi tiết peers) hoặc mẫu chưa hỗ trợ",
-    "下载器匹配 hash": "Khớp trình tải theo hash",
+    "下载器匹配 hash": "Khớp trình tải xuống theo hash",
     "全部站点均解析到客户端数据": "Mọi trang nguồn đều đọc được dữ liệu client",
     "匹配不到时访问种子详情页解析（注意请求量）": "Không khớp thì mở trang chi tiết torrent để phân tích (chú ý lượng yêu cầu)",
     "发送采集通知": "Gửi thông báo thu thập",
@@ -39,7 +46,7 @@
     "定时采集 PT 站用户详情页的 BT 客户端与下载中种子数据，并通过插件 API 供三方调用。": "Định kỳ thu thập dữ liệu client BT và torrent đang tải từ trang chi tiết người dùng của trang PT, cung cấp qua API plugin cho bên thứ ba gọi.",
     "实时从各站采集最新数据（与定时任务同一逻辑），支持 sites 参数（站点域名，逗号分隔）限定范围": "Thu thập dữ liệu mới nhất từ các trang theo thời gian thực (cùng logic tác vụ định kỳ), hỗ trợ tham số sites (tên miền trang, cách nhau bằng dấu phẩy) để giới hạn phạm vi",
     "执行周期": "Chu kỳ chạy",
-    "按种子名在下载器种子列表匹配 infohash": "Khớp infohash theo tên torrent trong danh sách torrent của trình tải",
+    "按种子名在下载器种子列表匹配 infohash": "Khớp infohash theo tên torrent trong danh sách torrent của trình tải xuống",
     "无促销 ×{}": "Không khuyến mãi ×{}",
     "暂无采集数据：请开启插件定时采集，或在设置中「立即运行一次」，也可调用 collect 接口实时采集。": "Chưa có dữ liệu thu thập: hãy bật thu thập định kỳ của plugin, hoặc \"Chạy ngay một lần\" trong cài đặt, cũng có thể gọi API collect để thu thập thời gian thực.",
     "每站每次采集最多访问的详情页数": "Số trang chi tiết tối đa truy cập mỗi trang mỗi lần thu thập",
@@ -47,10 +54,17 @@
     "立即运行一次": "Chạy ngay một lần",
     "站点并发数": "Số trang song song",
     "站点用户详情采集": "Thu thập chi tiết người dùng trang nguồn",
-    "站点需在 MoviePilot 中配置有效 Cookie/UA（M-Team 需 APIKEY）；hash 回填需已配置下载器。客户端表格解析不到的站点会返回全空值条目。": "Trang nguồn cần cấu hình Cookie/UA hợp lệ trong MoviePilot (M-Team cần APIKEY); điền ngược hash cần đã cấu hình trình tải. Trang không phân tích được bảng client sẽ trả mục toàn giá trị trống.",
+    "站点需在 MoviePilot 中配置有效 Cookie/UA（M-Team 需 APIKEY）；hash 回填需已配置下载器。客户端表格解析不到的站点会返回全空值条目。": "Trang nguồn cần cấu hình Cookie/UA hợp lệ trong MoviePilot (M-Team cần APIKEY); điền ngược hash cần đã cấu hình trình tải xuống. Trang không phân tích được bảng client sẽ trả mục toàn giá trị trống.",
     "详情页兜底 hash": "Hash dự phòng trang chi tiết",
     "详情页请求上限": "Giới hạn yêu cầu trang chi tiết",
     "返回最近一次采集（定时或 collect 接口）存储的数据，不触发采集，支持 sites 参数（站点域名，逗号分隔）过滤": "Trả dữ liệu lưu từ lần thu thập gần nhất (định kỳ hoặc API collect), không kích hoạt thu thập, hỗ trợ lọc bằng tham số sites (tên miền trang, cách nhau bằng dấu phẩy)",
-    "采集站点": "Trang thu thập"
+    "采集站点": "Trang thu thập",
+    "【站点用户详情采集】": "[Thu thập chi tiết người dùng trang nguồn]",
+    "已有采集任务在进行中": "Đã có tác vụ thu thập đang chạy",
+    "暂无采集数据，请先执行一次采集": "Chưa có dữ liệu thu thập, hãy chạy thu thập một lần trước",
+    "没有可采集的站点": "Không có trang nguồn có thể thu thập",
+    "站点用户详情采集服务": "Dịch vụ thu thập chi tiết người dùng trang nguồn",
+    "采集执行失败: {}": "Thu thập thất bại: {}",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

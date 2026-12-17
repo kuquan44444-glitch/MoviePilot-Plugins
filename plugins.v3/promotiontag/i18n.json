@@ -13,7 +13,12 @@
     "标签前缀(可选)": "Tag prefix (optional)",
     "生效下载器": "Active downloaders",
     "立即执行一次": "Run once now",
-    "自动为下载任务打上 PT 站点促销标签（免费/2X免费/50%/2X等），并在限时促销到期后自动移除标签。": "Automatically tags download tasks with PT site promotion labels (Free/2X Free/50%/2X, etc.) and removes the tag automatically when a timed promotion expires."
+    "自动为下载任务打上 PT 站点促销标签（免费/2X免费/50%/2X等），并在限时促销到期后自动移除标签。": "Automatically tags download tasks with PT site promotion labels (Free/2X Free/50%/2X, etc.) and removes the tag automatically when a timed promotion expires.",
+    "\n...共 {} 条": "\n...{} items in total",
+    "兜底扫描补全促销标签": "Fallback scan to fill promotion tags",
+    "刷新已完成种子促销标签": "Refresh promotion tags for completed torrents",
+    "刷新未完成种子促销标签": "Refresh promotion tags for incomplete torrents",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "下载添加时从站点促销信息打标签（免费/2X免费/50%/2X 等）；限时促销到期后自动移除标签；兜底扫描会从站点种子列表反查促销，覆盖手动添加等未被事件触发的种子。时区偏移为站点时间相对本地快多少分钟。": "Khi thêm lượt tải, gắn nhãn theo thông tin khuyến mãi của trang nguồn (Miễn phí/2X miễn phí/50%/2X...); khuyến mãi có hạn hết hạn sẽ tự gỡ nhãn. Quét dự phòng tra ngược khuyến mãi từ danh sách torrent của trang, bao phủ torrent thêm tay không qua sự kiện. Độ lệch múi giờ là giờ của trang nhanh hơn giờ máy bao nhiêu phút.",
@@ -27,8 +32,13 @@
     "时区偏移(分钟)": "Độ lệch múi giờ (phút)",
     "未完成种子刷新间隔(小时)": "Khoảng làm mới torrent chưa hoàn tất (giờ)",
     "标签前缀(可选)": "Tiền tố nhãn (tùy chọn)",
-    "生效下载器": "Trình tải áp dụng",
+    "生效下载器": "Trình tải xuống áp dụng",
     "立即执行一次": "Chạy ngay một lần",
-    "自动为下载任务打上 PT 站点促销标签（免费/2X免费/50%/2X等），并在限时促销到期后自动移除标签。": "Tự gắn nhãn khuyến mãi của trang PT cho tác vụ tải (Free/2X Free/50%/2X...) và tự gỡ nhãn khi khuyến mãi có thời hạn kết thúc."
+    "自动为下载任务打上 PT 站点促销标签（免费/2X免费/50%/2X等），并在限时促销到期后自动移除标签。": "Tự gắn nhãn khuyến mãi của trang PT cho tác vụ tải (Free/2X Free/50%/2X...) và tự gỡ nhãn khi khuyến mãi có thời hạn kết thúc.",
+    "\n...共 {} 条": "\n...tổng {} mục",
+    "兜底扫描补全促销标签": "Quét dự phòng bổ sung nhãn khuyến mãi",
+    "刷新已完成种子促销标签": "Làm mới nhãn khuyến mãi cho torrent đã hoàn tất",
+    "刷新未完成种子促销标签": "Làm mới nhãn khuyến mãi cho torrent chưa hoàn tất",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

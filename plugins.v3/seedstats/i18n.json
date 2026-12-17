@@ -29,12 +29,15 @@
     "辅种占比": "Cross-seeding share",
     "辅种（做种中）": "Cross-seeding (seeding)",
     "首次统计进行中，稍后自动刷新": "First statistics run in progress; auto-refreshing shortly",
-    "首次统计进行中，请稍等十几秒后重新打开本页面。": "First statistics run in progress; wait a dozen seconds and reopen this page."
+    "首次统计进行中，请稍等十几秒后重新打开本页面。": "First statistics run in progress; wait a dozen seconds and reopen this page.",
+    "做种数": "Seeder count",
+    "站点保种统计刷新": "Site seeding statistics refresh",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "bgp.technology=BGP\npt.example.com=示例站": "bgp.technology=BGP\npt.example.com=TrangMau",
     "tracker 站点映射": "Ánh xạ tracker với trang nguồn",
-    "不选则统计全部已启用下载器": "Không chọn thì thống kê mọi trình tải đang bật",
+    "不选则统计全部已启用下载器": "Không chọn thì thống kê mọi trình tải xuống đang bật",
     "做种/辅种趋势（最近 7 天）": "Xu hướng seed / seed phụ (7 ngày gần nhất)",
     "做种数 Top 12": "Top 12 theo số lượng seed",
     "共 {} 个站点 ｜ 统计时间 {}": "Tổng {} trang nguồn ｜ Thời gian thống kê {}",
@@ -56,11 +59,14 @@
     "站点保种统计汇总": "Tổng hợp thống kê seed trang nguồn",
     "站点数据超过该时长未更新会在页面提示": "Dữ liệu trang quá thời gian này chưa cập nhật sẽ nhắc trên trang",
     "站点数据过期阈值(小时)": "Ngưỡng dữ liệu trang quá hạn (giờ)",
-    "统计的下载器": "Trình tải thống kê",
+    "统计的下载器": "Trình tải xuống thống kê",
     "辅种 = 带「辅种」标签且正在做种的任务；辅种暂停单列。时魔* = 插件自建魔力快照增量 ÷ 时间（粗估标记为日级快照回退，非站点官方数值）；效率* = 每小时魔力 / 做种体积(TB)。": "Seed phụ = tác vụ có nhãn seed phụ và đang seed; seed phụ tạm dừng liệt kê riêng. Điểm thưởng theo giờ* = chênh lệch ảnh chụp điểm thưởng của plugin ÷ thời gian (ước tính thô đánh dấu dự phòng ảnh chụp theo ngày, không phải số chính thức của trang); Hiệu suất* = điểm thưởng mỗi giờ / dung lượng seed (TB).",
     "辅种占比": "Tỉ lệ seed phụ",
     "辅种（做种中）": "Seed phụ (đang seed)",
     "首次统计进行中，稍后自动刷新": "Thống kê lần đầu đang tiến hành, lát nữa tự làm mới",
-    "首次统计进行中，请稍等十几秒后重新打开本页面。": "Thống kê lần đầu đang tiến hành, chờ hơn mười giây rồi mở lại trang này."
+    "首次统计进行中，请稍等十几秒后重新打开本页面。": "Thống kê lần đầu đang tiến hành, chờ hơn mười giây rồi mở lại trang này.",
+    "做种数": "Số seeder",
+    "站点保种统计刷新": "Làm mới thống kê giữ seed trang nguồn",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

@@ -17,13 +17,22 @@
     "查看电影数字版、蓝光和国内电影流媒体上线时间，可手动添加到MP首页仪表盘方便查看。": "See digital, Blu-ray and Chinese streaming release dates for movies, and optionally pin them to the MoviePilot home dashboard.",
     "简单观影日历": "Simple Movie Calendar",
     "评分": "Rating",
-    "豆瓣": "Douban"
+    "豆瓣": "Douban",
+    "当前显示缓存数据": "Showing cached data",
+    "插件已停用": "Plugin disabled",
+    "插件状态已变更，请刷新": "Plugin status changed; please refresh",
+    "日历正在加载，请稍后刷新": "Calendar is loading; refresh later",
+    "更新失败或正在更新，已有缓存继续保留": "Update failed or in progress; existing cache kept",
+    "更新成功": "Update succeeded",
+    "简单观影日历更新": "Movie release calendar update",
+    "页码、数量或搜索条件无效": "Invalid page, count, or search criteria",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "仪表板影片数量（1–20）": "Số phim trên bảng điều khiển (1–20)",
     "全部排期": "Mọi lịch phát hành",
     "全部类型": "Mọi loại",
-    "关闭观影日历": "Đóng lịch chiếu phim",
+    "关闭观影日历": "Đóng Lịch phát hành phim",
     "北京时间": "Giờ Bắc Kinh",
     "即将发行": "Sắp phát hành",
     "即将发行电影": "Phim sắp phát hành",
@@ -37,6 +46,15 @@
     "查看电影数字版、蓝光和国内电影流媒体上线时间，可手动添加到MP首页仪表盘方便查看。": "Xem ngày phát hành bản số, Blu-ray và trên nền tảng chiếu phim Trung Quốc, có thể ghim lên bảng điều khiển trang chủ MoviePilot.",
     "简单观影日历": "Lịch phát hành phim",
     "评分": "Điểm đánh giá",
-    "豆瓣": "Douban"
+    "豆瓣": "Douban",
+    "当前显示缓存数据": "Đang hiển thị dữ liệu đệm",
+    "插件已停用": "Plugin đã tắt",
+    "插件状态已变更，请刷新": "Trạng thái plugin đã thay đổi, hãy làm mới",
+    "日历正在加载，请稍后刷新": "Lịch đang tải, hãy làm mới sau",
+    "更新失败或正在更新，已有缓存继续保留": "Cập nhật thất bại hoặc đang cập nhật, dữ liệu đệm hiện có vẫn giữ",
+    "更新成功": "Cập nhật thành công",
+    "简单观影日历更新": "Cập nhật lịch phát hành phim",
+    "页码、数量或搜索条件无效": "Số trang, số lượng hoặc điều kiện tìm kiếm không hợp lệ",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

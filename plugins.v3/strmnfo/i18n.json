@@ -23,7 +23,13 @@
     "立即运行一次": "Run once now",
     "覆盖已有 .strm.nfo": "Overwrite existing .strm.nfo",
     "触发": "Trigger",
-    "跳过": "Skipped"
+    "跳过": "Skipped",
+    "STRM 文件不存在或不是有效文件": "STRM file does not exist or is not a valid file",
+    "[STRM媒体信息补全]": "[STRM media info completion]",
+    "全量扫描完成：扫描 {} 个 .strm，生成 {} 个 nfo，跳过 {}，无法解析 {}，失败 {}。": "Full scan complete: scanned {} .strm, generated {} nfo, skipped {}, unparseable {}, failed {}.",
+    "命令菜单": "Command menu",
+    "插件未启用，命令已忽略。": "Plugin not enabled; command ignored.",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "STRM媒体信息补全": "Bổ sung thông tin phim STRM",
@@ -49,6 +55,12 @@
     "立即运行一次": "Chạy ngay một lần",
     "覆盖已有 .strm.nfo": "Ghi đè .strm.nfo đã có",
     "触发": "Kích hoạt",
-    "跳过": "Bỏ qua"
+    "跳过": "Bỏ qua",
+    "STRM 文件不存在或不是有效文件": "File STRM không tồn tại hoặc không phải file hợp lệ",
+    "[STRM媒体信息补全]": "[Bổ sung thông tin media STRM]",
+    "全量扫描完成：扫描 {} 个 .strm，生成 {} 个 nfo，跳过 {}，无法解析 {}，失败 {}。": "Quét toàn bộ hoàn tất: đã quét {} .strm, tạo {} nfo, bỏ qua {}, không phân tích được {}, thất bại {}.",
+    "命令菜单": "Menu lệnh",
+    "插件未启用，命令已忽略。": "Plugin chưa bật, lệnh đã bị bỏ qua.",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }
