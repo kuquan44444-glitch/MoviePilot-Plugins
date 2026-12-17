@@ -1,0 +1,28 @@
+{
+  "en-US": {
+    "5位cron表达式": "5-field cron expression",
+    "MoviePilot推送release更新通知、自动重启。": "Pushes MoviePilot release update notifications and auto-restarts.",
+    "MoviePilot更新推送": "MoviePilot Update Notifications",
+    "前端": "Frontend",
+    "发送通知": "Send notifications",
+    "后端": "Backend",
+    "启用插件": "Enable plugin",
+    "如要开启自动重启，请确认MOVIEPILOT_AUTO_UPDATE设置为true，重启即更新。": "To enable auto-restart, make sure MOVIEPILOT_AUTO_UPDATE is true; restart applies the update.",
+    "更新类型": "Update type",
+    "检查周期": "Check interval",
+    "自动重启": "Auto-restart"
+  },
+  "vi-VN": {
+    "5位cron表达式": "Biểu thức cron 5 trường",
+    "MoviePilot推送release更新通知、自动重启。": "Đẩy thông báo cập nhật bản phát hành MoviePilot và tự khởi động lại.",
+    "MoviePilot更新推送": "Thông báo cập nhật MoviePilot",
+    "前端": "Giao diện",
+    "发送通知": "Gửi thông báo",
+    "后端": "Máy chủ",
+    "启用插件": "Bật plugin",
+    "如要开启自动重启，请确认MOVIEPILOT_AUTO_UPDATE设置为true，重启即更新。": "Muốn bật tự khởi động lại, hãy chắc chắn MOVIEPILOT_AUTO_UPDATE đặt là true, khởi động lại là cập nhật.",
+    "更新类型": "Loại cập nhật",
+    "检查周期": "Chu kỳ kiểm tra",
+    "自动重启": "Tự khởi động lại"
+  }
+}

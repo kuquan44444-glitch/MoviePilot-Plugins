@@ -1,0 +1,22 @@
+{
+  "en-US": {
+    "Webhook 推送": "Webhook push",
+    "任一监控主机在线、或（开启播放监测时）Jellyfin/Emby 有播放即让位；监控主机全部离线且无播放后恢复。上线通知同一主机每小时最多一次。停用插件时会尝试撤销对下载器的所有操作。": "Yields when any monitored host is online or (with playback monitoring on) Jellyfin/Emby is playing; resumes after all monitored hosts are offline with no playback. Online notifications are at most once per hour per host. Disabling the plugin tries to undo all downloader actions.",
+    "全局限速": "Global speed limit",
+    "失联释放是独立的超时策略，并不代表主机已离线；启用后会在长时间无有效快照时会撤销对下载器的所有操作。暂停结果待确认的任务仍需手动核对。": "Loss-of-contact release is a separate timeout policy and does not mean the host is offline; when enabled, after a long period without a valid snapshot it undoes all downloader actions. Tasks whose pause result is unconfirmed still need manual checking.",
+    "暂停上传任务": "Pause upload tasks",
+    "监控隧道/组网EasyTier内指定主机在线时暂停下载器有上传流量的任务或开启全局限速（需配合采集端）；也可监测 Jellyfin/Emby 外部播放自动限速": "When specified hosts in the tunnel/EasyTier network are online, pauses downloader tasks with upload traffic or enables global speed limiting (requires the collector); can also monitor external Jellyfin/Emby playback for auto limiting",
+    "轮询查询": "Polling query",
+    "隧道在线带宽释放": "Tunnel Bandwidth Yielding"
+  },
+  "vi-VN": {
+    "Webhook 推送": "Đẩy thông báo Webhook",
+    "任一监控主机在线、或（开启播放监测时）Jellyfin/Emby 有播放即让位；监控主机全部离线且无播放后恢复。上线通知同一主机每小时最多一次。停用插件时会尝试撤销对下载器的所有操作。": "Nhường băng thông khi bất kỳ máy được giám sát nào trực tuyến, hoặc (khi bật giám sát phát) Jellyfin/Emby đang phát; khôi phục khi mọi máy giám sát ngoại tuyến và không còn phát. Thông báo trực tuyến tối đa mỗi giờ một lần cho mỗi máy. Khi tắt plugin sẽ cố hoàn tác mọi thao tác với trình tải.",
+    "全局限速": "Giới hạn tốc độ toàn cục",
+    "失联释放是独立的超时策略，并不代表主机已离线；启用后会在长时间无有效快照时会撤销对下载器的所有操作。暂停结果待确认的任务仍需手动核对。": "Giải phóng khi mất liên lạc là chính sách hết giờ riêng, không có nghĩa máy đã ngoại tuyến; khi bật, nếu lâu không có ảnh chụp hợp lệ sẽ hoàn tác mọi thao tác với trình tải. Tác vụ chưa xác nhận kết quả tạm dừng vẫn cần kiểm tra tay.",
+    "暂停上传任务": "Tạm dừng tác vụ tải lên",
+    "监控隧道/组网EasyTier内指定主机在线时暂停下载器有上传流量的任务或开启全局限速（需配合采集端）；也可监测 Jellyfin/Emby 外部播放自动限速": "Khi máy chỉ định trong đường hầm/mạng EasyTier trực tuyến thì tạm dừng tác vụ trình tải có lưu lượng tải lên hoặc bật giới hạn tốc độ toàn cục (cần phối hợp đầu thu thập); cũng giám sát được phát ngoài Jellyfin/Emby để tự giới hạn tốc độ",
+    "轮询查询": "Truy vấn quét định kỳ",
+    "隧道在线带宽释放": "Nhường băng thông đường hầm"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "en-US": {
+    "作品目录复用当前整理格式中的标题目录，保留所选根的类型、分类开关。格式必须只引用作品标题、年份或来源 ID。启用后适用请求若配置失效会取消下载；不会移动既有任务或修改历史。": "The work folder reuses the title folder from the current organizing format, keeping the selected root’s type and category switches. The format must reference only the work title, year or source ID. Once enabled, applicable requests cancel the download if the config becomes invalid; existing tasks are not moved and history is not modified.",
+    "分别选择已有下载根目录。仅未指定保存路径或明确使用该根目录的下载会归组；其它目录、自定义子目录和目录别名保持原行为。未选择的媒体类型不处理。": "Select existing download root folders separately. Only downloads with no save path or explicitly using that root are grouped; other folders, custom subfolders and folder aliases keep their original behavior. Unselected media types are not processed.",
+    "启用媒体下载目录": "Enable media download folder",
+    "媒体下载目录": "Media Download Folder",
+    "媒体下载目录已停用": "Media download folder is disabled",
+    "已启用媒体下载目录": "Media download folder enabled",
+    "按整理命名格式把同一影视作品的下载归入一个目录。": "Groups downloads of the same movie or show into one folder using the library naming format.",
+    "目录改名、删除或路径变化后，请重新选择。": "After a folder is renamed, deleted or its path changes, select it again."
+  },
+  "vi-VN": {
+    "作品目录复用当前整理格式中的标题目录，保留所选根的类型、分类开关。格式必须只引用作品标题、年份或来源 ID。启用后适用请求若配置失效会取消下载；不会移动既有任务或修改历史。": "Thư mục tác phẩm dùng lại thư mục tiêu đề trong định dạng sắp xếp hiện tại, giữ loại và công tắc phân loại của thư mục gốc đã chọn. Định dạng chỉ được tham chiếu tiêu đề tác phẩm, năm hoặc ID nguồn. Khi đã bật, yêu cầu áp dụng sẽ hủy tải nếu cấu hình mất hiệu lực; không di chuyển tác vụ cũ hay sửa lịch sử.",
+    "分别选择已有下载根目录。仅未指定保存路径或明确使用该根目录的下载会归组；其它目录、自定义子目录和目录别名保持原行为。未选择的媒体类型不处理。": "Chọn riêng các thư mục gốc tải xuống đã có. Chỉ lượt tải không chỉ định đường dẫn lưu hoặc dùng rõ thư mục gốc đó mới được gom nhóm; thư mục khác, thư mục con tùy chỉnh và bí danh thư mục giữ nguyên hành vi cũ. Loại media không chọn sẽ không xử lý.",
+    "启用媒体下载目录": "Bật thư mục tải phim",
+    "媒体下载目录": "Thư mục tải phim",
+    "媒体下载目录已停用": "Thư mục tải phim đã tắt",
+    "已启用媒体下载目录": "Đã bật thư mục tải phim",
+    "按整理命名格式把同一影视作品的下载归入一个目录。": "Gom các lượt tải của cùng một phim/bộ phim vào một thư mục theo định dạng đặt tên của thư viện.",
+    "目录改名、删除或路径变化后，请重新选择。": "Sau khi thư mục đổi tên, bị xóa hoặc đường dẫn thay đổi, hãy chọn lại."
+  }
+}

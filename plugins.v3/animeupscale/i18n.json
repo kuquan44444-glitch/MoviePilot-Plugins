@@ -1,0 +1,26 @@
+{
+  "en-US": {
+    "动漫视频超分": "Anime Video Upscaling",
+    "在 MoviePilot 内直接使用 GPU 完成动漫视频 2 倍超分与 HEVC Main10 编码。": "Uses the GPU inside MoviePilot to upscale anime video 2x and encode it as HEVC Main10.",
+    "文件": "File",
+    "最近任务": "Recent tasks",
+    "模型": "Model",
+    "状态": "Status",
+    "说明": "Description",
+    "输入": "Input",
+    "进度": "Progress",
+    "错误": "Error"
+  },
+  "vi-VN": {
+    "动漫视频超分": "Nâng độ phân giải video anime",
+    "在 MoviePilot 内直接使用 GPU 完成动漫视频 2 倍超分与 HEVC Main10 编码。": "Dùng GPU ngay trong MoviePilot để nâng video anime lên gấp 2 lần và mã hóa HEVC Main10.",
+    "文件": "File",
+    "最近任务": "Tác vụ gần đây",
+    "模型": "Mô hình",
+    "状态": "Trạng thái",
+    "说明": "Mô tả",
+    "输入": "Đầu vào",
+    "进度": "Tiến độ",
+    "错误": "Lỗi"
+  }
+}

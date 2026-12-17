@@ -1,0 +1,14 @@
+{
+  "en-US": {
+    "全屏海报墙": "Full-Screen Poster Wall",
+    "全屏海报墙 · 实时预览": "Fullscreen Poster Wall · Live preview",
+    "在同一 Wi-Fi / 局域网内用其他设备浏览器打开 URL；先用 MoviePilot 账号登录，然后进入 Dashboard / 插件列表 → 全屏海报墙 → 全屏播放。": "Open the URL in a browser on another device on the same Wi-Fi/LAN; log in with your MoviePilot account first, then go to Dashboard / Plugins → Fullscreen Poster Wall → Fullscreen play.",
+    "这是一个全屏海报墙插件，让所有终端可以播放精美的电影海报。抓取 MoviePilot 推荐媒体（流行趋势/TMDB热门电影/TMDB热门电视剧）的海报图片，以照片/拼贴/纵深穿梭/滑动面板/浮动/怀旧冲印/光舞等多种动效全屏展示，支持局域网海报墙页面。": "A fullscreen poster wall plugin that plays beautiful movie posters on every terminal. It fetches posters from MoviePilot recommended media (trending / TMDB popular movies / TMDB popular TV) and displays them fullscreen with photo, collage, depth-travel, sliding panel, floating, retro print, light dance and other effects, with a LAN poster wall page."
+  },
+  "vi-VN": {
+    "全屏海报墙": "Tường poster toàn màn hình",
+    "全屏海报墙 · 实时预览": "Tường poster toàn màn hình · Xem trước trực tiếp",
+    "在同一 Wi-Fi / 局域网内用其他设备浏览器打开 URL；先用 MoviePilot 账号登录，然后进入 Dashboard / 插件列表 → 全屏海报墙 → 全屏播放。": "Mở URL bằng trình duyệt thiết bị khác trong cùng Wi-Fi/mạng LAN; đăng nhập tài khoản MoviePilot trước, rồi vào Dashboard / Danh sách plugin → Tường poster toàn màn hình → Phát toàn màn hình.",
+    "这是一个全屏海报墙插件，让所有终端可以播放精美的电影海报。抓取 MoviePilot 推荐媒体（流行趋势/TMDB热门电影/TMDB热门电视剧）的海报图片，以照片/拼贴/纵深穿梭/滑动面板/浮动/怀旧冲印/光舞等多种动效全屏展示，支持局域网海报墙页面。": "Đây là plugin tường poster toàn màn hình, để mọi thiết bị phát poster phim đẹp. Lấy ảnh poster media đề xuất MoviePilot (xu hướng thịnh hành/phim lẻ thịnh hành TMDB/phim truyền hình thịnh hành TMDB), hiển thị toàn màn hình với nhiều hiệu ứng ảnh/ghép ảnh/xuyên sâu/bảng trượt/nổi/in hoài cổ/múa ánh sáng, hỗ trợ trang tường poster mạng LAN."
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "en-US": {
+    "SMTP授权码/密码": "SMTP authorization code / password",
+    "SMTP服务器": "SMTP server",
+    "SMTP端口": "SMTP port",
+    "使用SSL加密": "Use SSL encryption",
+    "发件人邮箱": "Sender email",
+    "发送通知": "Send notifications",
+    "启用插件": "Enable plugin",
+    "手动发送 - 通知内容": "Manual send - notification content",
+    "手动发送 - 通知标题": "Manual send - notification title",
+    "支持通过 SMTP 发送邮件通知，收件人根据通知发送范围设置从用户管理邮箱中获取。": "Sends email notifications via SMTP; recipients are taken from user-management email addresses according to the notification scope setting.",
+    "收件人根据通知发送范围设置（all/user/admin）从用户管理邮箱中获取，邮箱为空时跳过。多数邮箱需使用授权码而非登录密码。": "Recipients come from user-management emails according to the notification scope (all/user/admin); empty emails are skipped. Most mailboxes require an authorization code instead of the login password.",
+    "消息类型": "Message type",
+    "请输入通知内容": "Enter notification content",
+    "请输入通知标题": "Enter notification title",
+    "通知模板": "Notification template",
+    "邮箱授权码": "Email authorization code",
+    "邮箱消息通知插件通过 SMTP 服务器发送邮件通知。收件人根据通知发送范围设置（all/user/admin）从用户管理邮箱中获取，邮箱为空时跳过。配置 SMTP 服务器、发件人邮箱与授权码后即可启用。": "The email notification plugin sends mail via an SMTP server. Recipients come from user-management emails according to the notification scope (all/user/admin); empty emails are skipped. Configure the SMTP server, sender email and authorization code to enable it.",
+    "邮箱通知": "Email Notifications"
+  },
+  "vi-VN": {
+    "SMTP授权码/密码": "Mã ủy quyền / mật khẩu SMTP",
+    "SMTP服务器": "Máy chủ SMTP",
+    "SMTP端口": "Cổng SMTP",
+    "使用SSL加密": "Dùng mã hóa SSL",
+    "发件人邮箱": "Email người gửi",
+    "发送通知": "Gửi thông báo",
+    "启用插件": "Bật plugin",
+    "手动发送 - 通知内容": "Gửi tay - nội dung thông báo",
+    "手动发送 - 通知标题": "Gửi tay - tiêu đề thông báo",
+    "支持通过 SMTP 发送邮件通知，收件人根据通知发送范围设置从用户管理邮箱中获取。": "Gửi thông báo qua email bằng SMTP; người nhận lấy từ địa chỉ email trong quản lý người dùng theo phạm vi gửi đã cấu hình.",
+    "收件人根据通知发送范围设置（all/user/admin）从用户管理邮箱中获取，邮箱为空时跳过。多数邮箱需使用授权码而非登录密码。": "Người nhận lấy từ email quản lý người dùng theo phạm vi gửi thông báo (all/user/admin), email trống sẽ bỏ qua. Đa số hộp thư cần dùng mã ủy quyền thay vì mật khẩu đăng nhập.",
+    "消息类型": "Loại tin nhắn",
+    "请输入通知内容": "Nhập nội dung thông báo",
+    "请输入通知标题": "Nhập tiêu đề thông báo",
+    "通知模板": "Mẫu thông báo",
+    "邮箱授权码": "Mã ủy quyền email",
+    "邮箱消息通知插件通过 SMTP 服务器发送邮件通知。收件人根据通知发送范围设置（all/user/admin）从用户管理邮箱中获取，邮箱为空时跳过。配置 SMTP 服务器、发件人邮箱与授权码后即可启用。": "Plugin thông báo email gửi thư qua máy chủ SMTP. Người nhận lấy từ email quản lý người dùng theo phạm vi gửi thông báo (all/user/admin), email trống bỏ qua. Cấu hình máy chủ SMTP, email người gửi và mã ủy quyền xong là bật được.",
+    "邮箱通知": "Thông báo qua email"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "en-US": {
+    "5位cron表达式，留空自动": "5-field cron expression; leave blank for automatic",
+    "不覆盖已有元数据": "Do not overwrite existing metadata",
+    "刮削路径后拼接#电视剧/电影，强制指定该媒体路径媒体类型。不加默认根据文件名自动识别媒体类型。": "Append #电视剧 (TV) or #电影 (Movie) after the scraping path to force the media type for that path. Without it, the media type is auto-recognized from file names.",
+    "削刮路径": "Scraping path",
+    "启用插件": "Enable plugin",
+    "媒体库刮削": "Library Scraping",
+    "定时对媒体库进行刮削，补齐缺失元数据和图片。": "Periodically scrapes the media library to fill in missing metadata and artwork.",
+    "执行周期": "Run schedule",
+    "排除路径": "Exclude paths",
+    "每一行一个目录": "One folder per line",
+    "立即运行一次": "Run once now",
+    "覆盖所有元数据和图片": "Overwrite all metadata and images",
+    "覆盖模式": "Overwrite mode"
+  },
+  "vi-VN": {
+    "5位cron表达式，留空自动": "Biểu thức cron 5 trường; để trống để tự động",
+    "不覆盖已有元数据": "Không ghi đè metadata đã có",
+    "刮削路径后拼接#电视剧/电影，强制指定该媒体路径媒体类型。不加默认根据文件名自动识别媒体类型。": "Thêm #电视剧/#电影 sau đường dẫn cào dữ liệu để ép loại media cho đường dẫn đó. Không thêm thì tự nhận diện loại media theo tên file.",
+    "削刮路径": "Đường dẫn cào dữ liệu",
+    "启用插件": "Bật plugin",
+    "媒体库刮削": "Cào dữ liệu thư viện",
+    "定时对媒体库进行刮削，补齐缺失元数据和图片。": "Định kỳ cào dữ liệu thư viện phim để bổ sung thông tin và hình ảnh còn thiếu.",
+    "执行周期": "Chu kỳ chạy",
+    "排除路径": "Đường dẫn loại trừ",
+    "每一行一个目录": "Mỗi dòng một thư mục",
+    "立即运行一次": "Chạy ngay một lần",
+    "覆盖所有元数据和图片": "Ghi đè mọi metadata và ảnh",
+    "覆盖模式": "Chế độ ghi đè"
+  }
+}

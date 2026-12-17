@@ -1,0 +1,42 @@
+{
+  "en-US": {
+    "从爱奇艺浏览器复制 Cookie（含 __dfp）": "Copy the Cookie from the iQIYI browser page (including __dfp)",
+    "使用说明": "Instructions",
+    "例如 0 */2 * * *（每 2 小时）": "e.g. 0 */2 * * * (every 2 hours)",
+    "关闭": "Off",
+    "启用插件": "Enable plugin",
+    "定时刷新 Cookie 周期（Cron 表达式）": "Cookie refresh schedule (cron expression)",
+    "快捷周期：": "Quick schedule:",
+    "每 1 小时": "Every 1 hour",
+    "每 2 小时": "Every 2 hours",
+    "每 3 小时": "Every 3 hours",
+    "爱奇艺 Cookie": "iQIYI Cookie",
+    "爱奇艺探索": "iQIYI Discover",
+    "爱奇艺接口有风控，插件会通过浏览器自动获取 Cookie（含 __dfp 设备指纹）以绕过风控。爱奇艺 Cookie 有效时间极短（约 2-3 小时），失效后需重新获取（约 20-30 秒），会导致探索页首次加载变慢。启用「定时刷新 Cookie 周期」（建议每 2 小时）可在后台提前刷新 Cookie，有效改善探索页加载时间。如需手动配置，可访问 iqiyi.com/list/tv/ 后从浏览器开发者工具复制 Cookie 填入上方。": "The iQIYI API has risk controls; the plugin fetches a Cookie via the browser automatically (including the __dfp device fingerprint) to bypass them. iQIYI Cookies last a very short time (about 2–3 hours); after expiry they must be fetched again (about 20–30 seconds), slowing the first Discover load. Enabling the Cookie refresh schedule (every 2 hours recommended) refreshes in the background ahead of time and noticeably improves Discover load time. For manual setup, visit iqiyi.com/list/tv/ and copy the Cookie from browser devtools into the field above.",
+    "用于绕过爱奇艺风控，访问 iqiyi.com/list/tv/ 后从浏览器开发者工具复制，支持表格格式": "Used to bypass iQIYI risk controls; visit iqiyi.com/list/tv/ and copy from browser devtools; table format supported",
+    "留空则不启用定时刷新；建议每 2 小时刷新一次": "Leave blank to disable scheduled refresh; every 2 hours recommended",
+    "种类": "Category",
+    "获取爱奇艺探索数据": "Get iQIYI Discover data",
+    "让探索支持爱奇艺的数据浏览。": "Adds iQIYI data browsing to Discover."
+  },
+  "vi-VN": {
+    "从爱奇艺浏览器复制 Cookie（含 __dfp）": "Sao chép Cookie từ trang iQIYI trên trình duyệt (gồm __dfp)",
+    "使用说明": "Hướng dẫn sử dụng",
+    "例如 0 */2 * * *（每 2 小时）": "Ví dụ 0 */2 * * * (mỗi 2 giờ)",
+    "关闭": "Tắt",
+    "启用插件": "Bật plugin",
+    "定时刷新 Cookie 周期（Cron 表达式）": "Chu kỳ làm mới Cookie định kỳ (biểu thức cron)",
+    "快捷周期：": "Chu kỳ nhanh:",
+    "每 1 小时": "Mỗi 1 giờ",
+    "每 2 小时": "Mỗi 2 giờ",
+    "每 3 小时": "Mỗi 3 giờ",
+    "爱奇艺 Cookie": "Cookie iQIYI",
+    "爱奇艺探索": "Khám phá iQIYI",
+    "爱奇艺接口有风控，插件会通过浏览器自动获取 Cookie（含 __dfp 设备指纹）以绕过风控。爱奇艺 Cookie 有效时间极短（约 2-3 小时），失效后需重新获取（约 20-30 秒），会导致探索页首次加载变慢。启用「定时刷新 Cookie 周期」（建议每 2 小时）可在后台提前刷新 Cookie，有效改善探索页加载时间。如需手动配置，可访问 iqiyi.com/list/tv/ 后从浏览器开发者工具复制 Cookie 填入上方。": "API iQIYI có kiểm soát rủi ro, plugin sẽ qua trình duyệt tự lấy Cookie (gồm dấu vân tay thiết bị __dfp) để vượt qua. Cookie iQIYI hiệu lực rất ngắn (khoảng 2–3 giờ), hết hạn phải lấy lại (khoảng 20–30 giây), khiến trang Khám phá tải lần đầu chậm. Bật \"Chu kỳ làm mới Cookie định kỳ\" (khuyến nghị mỗi 2 giờ) sẽ làm mới trước ở nền, cải thiện rõ thời gian tải trang Khám phá. Muốn cấu hình tay, truy cập iqiyi.com/list/tv/ rồi sao chép Cookie từ công cụ nhà phát triển trình duyệt điền vào phía trên.",
+    "用于绕过爱奇艺风控，访问 iqiyi.com/list/tv/ 后从浏览器开发者工具复制，支持表格格式": "Dùng vượt kiểm soát rủi ro iQIYI, truy cập iqiyi.com/list/tv/ rồi sao chép từ công cụ nhà phát triển trình duyệt, hỗ trợ định dạng bảng",
+    "留空则不启用定时刷新；建议每 2 小时刷新一次": "Để trống thì không bật làm mới định kỳ; khuyến nghị mỗi 2 giờ làm mới một lần",
+    "种类": "Chủng loại",
+    "获取爱奇艺探索数据": "Lấy dữ liệu Khám phá iQIYI",
+    "让探索支持爱奇艺的数据浏览。": "Thêm duyệt dữ liệu iQIYI vào mục Khám phá."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "en-US": {
+    "下载添加时从站点促销信息打标签（免费/2X免费/50%/2X 等）；限时促销到期后自动移除标签；兜底扫描会从站点种子列表反查促销，覆盖手动添加等未被事件触发的种子。时区偏移为站点时间相对本地快多少分钟。": "Tags torrents from site promotion info when added (Free / 2X Free / 50% / 2X, etc.); removes the tag when a timed promotion expires. A fallback scan reverse-checks promotions from the site torrent list, covering manually added torrents not triggered by events. Timezone offset is how many minutes the site clock is ahead of local time.",
+    "促销标签": "Promotion Tags",
+    "兜底扫描间隔(小时)": "Fallback scan interval (hours)",
+    "发送通知": "Send notifications",
+    "启用兜底扫描": "Enable fallback scan",
+    "启用插件": "Enable plugin",
+    "如 PT": "e.g. PT",
+    "已完成种子刷新间隔(小时)": "Completed torrent refresh interval (hours)",
+    "时区偏移(分钟)": "Timezone offset (minutes)",
+    "未完成种子刷新间隔(小时)": "Incomplete torrent refresh interval (hours)",
+    "标签前缀(可选)": "Tag prefix (optional)",
+    "生效下载器": "Active downloaders",
+    "立即执行一次": "Run once now",
+    "自动为下载任务打上 PT 站点促销标签（免费/2X免费/50%/2X等），并在限时促销到期后自动移除标签。": "Automatically tags download tasks with PT site promotion labels (Free/2X Free/50%/2X, etc.) and removes the tag automatically when a timed promotion expires."
+  },
+  "vi-VN": {
+    "下载添加时从站点促销信息打标签（免费/2X免费/50%/2X 等）；限时促销到期后自动移除标签；兜底扫描会从站点种子列表反查促销，覆盖手动添加等未被事件触发的种子。时区偏移为站点时间相对本地快多少分钟。": "Khi thêm lượt tải, gắn nhãn theo thông tin khuyến mãi của trang nguồn (Miễn phí/2X miễn phí/50%/2X...); khuyến mãi có hạn hết hạn sẽ tự gỡ nhãn. Quét dự phòng tra ngược khuyến mãi từ danh sách torrent của trang, bao phủ torrent thêm tay không qua sự kiện. Độ lệch múi giờ là giờ của trang nhanh hơn giờ máy bao nhiêu phút.",
+    "促销标签": "Nhãn khuyến mãi",
+    "兜底扫描间隔(小时)": "Khoảng quét dự phòng (giờ)",
+    "发送通知": "Gửi thông báo",
+    "启用兜底扫描": "Bật quét dự phòng",
+    "启用插件": "Bật plugin",
+    "如 PT": "Ví dụ PT",
+    "已完成种子刷新间隔(小时)": "Khoảng làm mới torrent đã hoàn tất (giờ)",
+    "时区偏移(分钟)": "Độ lệch múi giờ (phút)",
+    "未完成种子刷新间隔(小时)": "Khoảng làm mới torrent chưa hoàn tất (giờ)",
+    "标签前缀(可选)": "Tiền tố nhãn (tùy chọn)",
+    "生效下载器": "Trình tải áp dụng",
+    "立即执行一次": "Chạy ngay một lần",
+    "自动为下载任务打上 PT 站点促销标签（免费/2X免费/50%/2X等），并在限时促销到期后自动移除标签。": "Tự gắn nhãn khuyến mãi của trang PT cho tác vụ tải (Free/2X Free/50%/2X...) và tự gỡ nhãn khi khuyến mãi có thời hạn kết thúc."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "en-US": {
+    "全局清理方式": "Global cleanup mode",
+    "全局清理日期": "Global cleanup date",
+    "启用插件": "Enable plugin",
+    "媒体库文件": "Library files",
+    "定时清理媒体库": "Scheduled Library Cleanup",
+    "定时清理用户下载的种子、源文件、媒体库文件。": "Periodically cleans up users' downloaded torrents, source files and library files.",
+    "开启通知": "Enable notifications",
+    "所有文件": "All files",
+    "执行周期": "Run schedule",
+    "暂无数据": "No data yet",
+    "每一行一个配置，支持以下几种配置方式，清理方式支持 src、desc、all 分别对应源文件，媒体库文件，所有文件\n用户名缺省默认清理所有用户(慎重留空)，清理天数缺省默认使用全局清理天数，清理方式缺省默认使用全局清理方式\n用户名/插件名（豆瓣想看、豆瓣榜单、RSS订阅）\n用户名#清理方式\n用户名:清理天数\n用户名:清理天数#清理方式": "One config per line; the following formats are supported. Cleanup mode src/desc/all means source files, library files, all files\nMissing username defaults to all users (leave blank with care); missing days defaults to the global cleanup days; missing mode defaults to the global cleanup mode\nUsername/plugin name (豆瓣想看, 豆瓣榜单, RSS订阅)\nUsername#mode\nUsername:days\nUsername:days#mode",
+    "清理多少天之前的下载记录（天）": "Clean download records older than (days)",
+    "清理配置": "Cleanup configuration",
+    "源文件": "Source files",
+    "立即运行一次": "Run once now"
+  },
+  "vi-VN": {
+    "全局清理方式": "Cách dọn dẹp toàn cục",
+    "全局清理日期": "Ngày dọn dẹp toàn cục",
+    "启用插件": "Bật plugin",
+    "媒体库文件": "File thư viện",
+    "定时清理媒体库": "Dọn thư viện theo lịch",
+    "定时清理用户下载的种子、源文件、媒体库文件。": "Định kỳ dọn torrent đã tải, file nguồn và file trong thư viện của người dùng.",
+    "开启通知": "Bật thông báo",
+    "所有文件": "Mọi file",
+    "执行周期": "Chu kỳ chạy",
+    "暂无数据": "Chưa có dữ liệu",
+    "每一行一个配置，支持以下几种配置方式，清理方式支持 src、desc、all 分别对应源文件，媒体库文件，所有文件\n用户名缺省默认清理所有用户(慎重留空)，清理天数缺省默认使用全局清理天数，清理方式缺省默认使用全局清理方式\n用户名/插件名（豆瓣想看、豆瓣榜单、RSS订阅）\n用户名#清理方式\n用户名:清理天数\n用户名:清理天数#清理方式": "Mỗi dòng một cấu hình, hỗ trợ các cách cấu hình sau, cách dọn hỗ trợ src, desc, all tương ứng file gốc, file thư viện, mọi file\nThiếu tên người dùng mặc định dọn mọi người dùng (cẩn thận khi để trống), thiếu số ngày mặc định dùng số ngày dọn toàn cục, thiếu cách dọn mặc định dùng cách dọn toàn cục\nTên người dùng/tên plugin (豆瓣想看、豆瓣榜单、RSS订阅)\nTên người dùng#cách dọn\nTên người dùng:số ngày\nTên người dùng:số ngày#cách dọn",
+    "清理多少天之前的下载记录（天）": "Dọn bản ghi tải trước bao nhiêu ngày (ngày)",
+    "清理配置": "Cấu hình dọn dẹp",
+    "源文件": "File gốc",
+    "立即运行一次": "Chạy ngay một lần"
+  }
+}

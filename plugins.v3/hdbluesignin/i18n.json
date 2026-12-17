@@ -1,0 +1,26 @@
+{
+  "en-US": {
+    "仅失败": "Failures only",
+    "使用专用密钥自动签到蓝影论坛，支持随机错峰、结果通知与签到记录。": "Auto-signs in to the HDBlue forum with a dedicated key, supporting randomized staggering, result notifications and sign-in records.",
+    "全部结果": "All results",
+    "关闭": "Off",
+    "在蓝影论坛个人设置 → MoviePilot 签到中生成专用密钥。签到以北京时间为准，奖励由论坛决定。": "Generate a dedicated key in HDBlue forum profile settings → MoviePilot sign-in. Sign-in follows Beijing time; rewards are decided by the forum.",
+    "最近执行记录": "Recent run history",
+    "本页显示缓存，不会因打开页面发起签到。可在设置中执行连接测试刷新数据，或立即签到。": "This page shows cached data and does not trigger sign-in when opened. Run a connection test in settings to refresh, or sign in now.",
+    "测试连接与立即签到同时开启时，只执行连接测试。停用插件会清理待执行任务；不会自动补签往日或消费补签卡。": "When connection test and sign-in-now are both on, only the connection test runs. Disabling the plugin clears pending tasks; it never backfills past sign-ins or consumes make-up cards.",
+    "蓝影论坛签到": "HDBlue Forum Sign-In",
+    "近期论坛签到": "Recent forum sign-ins"
+  },
+  "vi-VN": {
+    "仅失败": "Chỉ thất bại",
+    "使用专用密钥自动签到蓝影论坛，支持随机错峰、结果通知与签到记录。": "Tự điểm danh diễn đàn HDBlue bằng khóa riêng, hỗ trợ lệch giờ ngẫu nhiên, thông báo kết quả và lịch sử điểm danh.",
+    "全部结果": "Mọi kết quả",
+    "关闭": "Tắt",
+    "在蓝影论坛个人设置 → MoviePilot 签到中生成专用密钥。签到以北京时间为准，奖励由论坛决定。": "Tạo khóa chuyên dụng trong cài đặt cá nhân diễn đàn HDBlue → Điểm danh MoviePilot. Điểm danh theo giờ Bắc Kinh, phần thưởng do diễn đàn quyết định.",
+    "最近执行记录": "Lịch sử chạy gần đây",
+    "本页显示缓存，不会因打开页面发起签到。可在设置中执行连接测试刷新数据，或立即签到。": "Trang này hiển thị dữ liệu đệm, mở trang không kích hoạt điểm danh. Có thể kiểm tra kết nối trong cài đặt để làm mới dữ liệu, hoặc điểm danh ngay.",
+    "测试连接与立即签到同时开启时，只执行连接测试。停用插件会清理待执行任务；不会自动补签往日或消费补签卡。": "Khi kiểm tra kết nối và điểm danh ngay cùng bật, chỉ chạy kiểm tra kết nối. Tắt plugin sẽ dọn tác vụ chờ; không tự điểm danh bù ngày cũ hay tiêu thẻ điểm danh bù.",
+    "蓝影论坛签到": "Điểm danh diễn đàn HDBlue",
+    "近期论坛签到": "Điểm danh diễn đàn gần đây"
+  }
+}

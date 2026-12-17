@@ -1,0 +1,38 @@
+{
+  "en-US": {
+    "IOS快捷指令，快速选片添加订阅": "iOS Shortcuts to quickly pick titles and add subscriptions",
+    "下载任务": "Download tasks",
+    "仅订阅功能，导入快捷指令后按提示填入MP网址和该插件的plugin_key：https://www.icloud.com/shortcuts/f7805a73c25c427baed53663b0d777f7": "Subscription only: after importing the shortcut, fill in the MP URL and this plugin’s plugin_key as prompted: https://www.icloud.com/shortcuts/f7805a73c25c427baed53663b0d777f7",
+    "修改版快捷指令": "Modified Shortcuts",
+    "只有订阅功能，暂无下载快捷指令": "Subscription only; no download shortcut yet",
+    "启用插件": "Enable plugin",
+    "快捷指令列表展示数量": "Shortcut list display count",
+    "感谢Nest的想法和honue的原始代码。独立自 2025/06/04，MoviePilot版本需为 1.8.3+，只有订阅功能的快捷指令，暂无下载快捷指令。": "Thanks to Nest for the idea and honue for the original code. Independent since 2025/06/04; requires MoviePilot 1.8.3+. Subscription-only shortcut; no download shortcut yet.",
+    "插件plugin_key": "Plugin plugin_key",
+    "搜索种子": "Search torrents",
+    "数量过多会影响快捷指令速度": "Too many will slow down the shortcut",
+    "查询剧集季信息": "Query series season info",
+    "模糊搜索": "Fuzzy search",
+    "添加订阅": "Add subscription",
+    "留空默认是mp的api_key": "Blank defaults to the MP api_key",
+    "运行快捷指令时是否抓取媒体图片，若遇到网络问题，请关闭此选项": "Fetch media images when running the shortcut; turn off if you hit network problems"
+  },
+  "vi-VN": {
+    "IOS快捷指令，快速选片添加订阅": "Phím tắt iOS giúp chọn phim nhanh và thêm đăng ký theo dõi",
+    "下载任务": "Tác vụ tải xuống",
+    "仅订阅功能，导入快捷指令后按提示填入MP网址和该插件的plugin_key：https://www.icloud.com/shortcuts/f7805a73c25c427baed53663b0d777f7": "Chỉ chức năng đăng ký theo dõi: sau khi nhập phím tắt, điền địa chỉ MP và plugin_key của plugin này theo hướng dẫn: https://www.icloud.com/shortcuts/f7805a73c25c427baed53663b0d777f7",
+    "修改版快捷指令": "Phím tắt sửa đổi",
+    "只有订阅功能，暂无下载快捷指令": "Chỉ có chức năng đăng ký theo dõi, chưa có phím tắt tải",
+    "启用插件": "Bật plugin",
+    "快捷指令列表展示数量": "Số lượng hiển thị danh sách phím tắt",
+    "感谢Nest的想法和honue的原始代码。独立自 2025/06/04，MoviePilot版本需为 1.8.3+，只有订阅功能的快捷指令，暂无下载快捷指令。": "Cảm ơn ý tưởng của Nest và mã gốc của honue. Độc lập từ 2025/06/04, cần MoviePilot 1.8.3+, phím tắt chỉ có chức năng đăng ký theo dõi, chưa có phím tắt tải.",
+    "插件plugin_key": "plugin_key của plugin",
+    "搜索种子": "Tìm torrent",
+    "数量过多会影响快捷指令速度": "Số lượng quá nhiều ảnh hưởng tốc độ phím tắt",
+    "查询剧集季信息": "Tra thông tin mùa phim bộ",
+    "模糊搜索": "Tìm kiếm mờ",
+    "添加订阅": "Thêm đăng ký theo dõi",
+    "留空默认是mp的api_key": "Để trống mặc định là api_key của MP",
+    "运行快捷指令时是否抓取媒体图片，若遇到网络问题，请关闭此选项": "Khi chạy phím tắt có lấy ảnh media không, gặp vấn đề mạng hãy tắt tùy chọn này"
+  }
+}

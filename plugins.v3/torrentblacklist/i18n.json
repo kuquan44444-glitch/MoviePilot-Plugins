@@ -1,0 +1,10 @@
+{
+  "en-US": {
+    "按关键词、站点或下载历史的同站同名种子永久屏蔽下载。": "Permanently blocks downloads by keyword, site, or same-name torrents from the same site in download history.",
+    "种子黑名单": "Torrent Blacklist"
+  },
+  "vi-VN": {
+    "按关键词、站点或下载历史的同站同名种子永久屏蔽下载。": "Chặn vĩnh viễn việc tải theo từ khóa, trang nguồn, hoặc torrent cùng tên cùng trang trong lịch sử tải.",
+    "种子黑名单": "Danh sách chặn torrent"
+  }
+}

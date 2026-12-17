@@ -1,0 +1,34 @@
+{
+  "en-US": {
+    "启用插件": "Enable plugin",
+    "屏蔽H&R助手配置中已激活全站H&R的站点（该站所有种子均视为H&R）": "Block sites with site-wide H&R activated in the H&R assistant settings (all torrents from that site count as H&R)",
+    "屏蔽H&R标记种子": "Block H&R-flagged torrents",
+    "屏蔽所有带H&R的种子，搜索、订阅等任何场景都不会选中H&R种子。": "Blocks all H&R torrents; they are never selected in search, subscriptions or any other scenario.",
+    "屏蔽站点搜索结果中带有H&R标记的种子": "Block torrents with the H&R flag in site search results",
+    "工作方式：在「资源选择」阶段从候选列表中剔除H&R种子（订阅、搜索择优、豆瓣同步等自动场景均生效），并在「实际下载」前二次兜底拦截。H&R判定来源：①站点搜索结果中的H&R标记；②H&R助手配置中 hr_active 已激活的全站H&R站点（需已安装并配置H&R助手）。": "How it works: removes H&R torrents from the candidate list at the resource-selection stage (subscriptions, search best-pick, Douban sync and other automatic scenarios), with a second fallback block right before the actual download. H&R sources: ① the H&R flag in site search results; ② site-wide H&R sites with hr_active enabled in the H&R assistant settings (requires the H&R assistant installed and configured).",
+    "手动下载H&R种子时同样拦截（关闭则仅自动选择场景生效）": "Also block manual H&R downloads (when off, only automatic selection scenarios apply)",
+    "拦截H&R种子时发送消息通知": "Send a notification when blocking an H&R torrent",
+    "拦截手动下载": "Block manual downloads",
+    "拦截通知": "Block notifications",
+    "查看当前生效配置及联动解析出的全站H&R站点清单": "View the effective config and the resolved site-wide H&R site list",
+    "查看最近屏蔽的H&R种子记录（最多100条）": "View recently blocked H&R torrent records (max 100)",
+    "清空全部屏蔽记录": "Clear all block records",
+    "联动H&R助手": "Link H&R assistant"
+  },
+  "vi-VN": {
+    "启用插件": "Bật plugin",
+    "屏蔽H&R助手配置中已激活全站H&R的站点（该站所有种子均视为H&R）": "Chặn trang đã kích hoạt H&R toàn trang trong cấu hình trợ lý H&R (mọi torrent của trang đó coi là H&R)",
+    "屏蔽H&R标记种子": "Chặn torrent có dấu H&R",
+    "屏蔽所有带H&R的种子，搜索、订阅等任何场景都不会选中H&R种子。": "Chặn mọi torrent H&R; không bao giờ được chọn khi tìm kiếm, đăng ký theo dõi hay bất kỳ trường hợp nào khác.",
+    "屏蔽站点搜索结果中带有H&R标记的种子": "Chặn torrent có dấu H&R trong kết quả tìm kiếm của trang nguồn",
+    "工作方式：在「资源选择」阶段从候选列表中剔除H&R种子（订阅、搜索择优、豆瓣同步等自动场景均生效），并在「实际下载」前二次兜底拦截。H&R判定来源：①站点搜索结果中的H&R标记；②H&R助手配置中 hr_active 已激活的全站H&R站点（需已安装并配置H&R助手）。": "Cách hoạt động: loại torrent H&R khỏi danh sách ứng viên ở giai đoạn chọn tài nguyên (đăng ký theo dõi, chọn tốt nhất khi tìm kiếm, đồng bộ Douban và các tình huống tự động khác đều áp dụng), đồng thời chặn dự phòng lần hai ngay trước khi tải thật. Nguồnxác định H&R: ① dấu H&R trong kết quả tìm kiếm của trang; ② trang H&R toàn trang đã bật hr_active trong cấu hình trợ lý H&R (cần đã cài và cấu hình trợ lý H&R).",
+    "手动下载H&R种子时同样拦截（关闭则仅自动选择场景生效）": "Tải tay torrent H&R cũng chặn (tắt thì chỉ áp dụng tình huống chọn tự động)",
+    "拦截H&R种子时发送消息通知": "Chặn torrent H&R thì gửi thông báo",
+    "拦截手动下载": "Chặn tải thủ công",
+    "拦截通知": "Thông báo chặn",
+    "查看当前生效配置及联动解析出的全站H&R站点清单": "Xem cấu hình đang hiệu lực và danh sách trang H&R toàn trang phân tích liên đới",
+    "查看最近屏蔽的H&R种子记录（最多100条）": "Xem bản ghi torrent H&R bị chặn gần đây (tối đa 100)",
+    "清空全部屏蔽记录": "Xóa sạch mọi bản ghi chặn",
+    "联动H&R助手": "Liên đới trợ lý H&R"
+  }
+}

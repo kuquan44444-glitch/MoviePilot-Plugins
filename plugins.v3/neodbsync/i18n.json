@@ -1,0 +1,34 @@
+{
+  "en-US": {
+    "5位cron表达式，留空自动": "5-field cron expression; leave blank for automatic",
+    "NeoDB 想看": "NeoDB Want-to-Watch",
+    "NeoDB 用户 Token，多个用英文逗号分隔": "NeoDB user token(s), separated by commas",
+    "发送通知": "Send notifications",
+    "同步 NeoDB 想看": "Sync NeoDB Want to Watch",
+    "同步 NeoDB 想看数据，自动添加订阅。": "Syncs NeoDB want-to-watch data and auto-adds subscriptions.",
+    "同步天数": "Sync days",
+    "启用插件": "Enable plugin",
+    "执行周期": "Run schedule",
+    "暂无数据": "No data yet",
+    "清理历史记录": "Clear history",
+    "用户 Token 列表": "User token list",
+    "立即运行一次": "Run once now",
+    "获取 NeoDB Token 的方法请见：https://www.eallion.com/neodb_token/": "How to get a NeoDB Token: https://www.eallion.com/neodb_token/"
+  },
+  "vi-VN": {
+    "5位cron表达式，留空自动": "Biểu thức cron 5 trường; để trống để tự động",
+    "NeoDB 想看": "NeoDB muốn xem",
+    "NeoDB 用户 Token，多个用英文逗号分隔": "Token người dùng NeoDB, nhiều token cách nhau bằng dấu phẩy",
+    "发送通知": "Gửi thông báo",
+    "同步 NeoDB 想看": "Đồng bộ NeoDB Muốn xem",
+    "同步 NeoDB 想看数据，自动添加订阅。": "Đồng bộ danh sách muốn xem trên NeoDB và tự thêm đăng ký theo dõi.",
+    "同步天数": "Số ngày đồng bộ",
+    "启用插件": "Bật plugin",
+    "执行周期": "Chu kỳ chạy",
+    "暂无数据": "Chưa có dữ liệu",
+    "清理历史记录": "Xóa lịch sử",
+    "用户 Token 列表": "Danh sách token người dùng",
+    "立即运行一次": "Chạy ngay một lần",
+    "获取 NeoDB Token 的方法请见：https://www.eallion.com/neodb_token/": "Cách lấy Token NeoDB xem tại: https://www.eallion.com/neodb_token/"
+  }
+}

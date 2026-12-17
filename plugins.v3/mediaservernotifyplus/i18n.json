@@ -1,0 +1,34 @@
+{
+  "en-US": {
+    "剧情简介": "Synopsis",
+    "地区": "Region",
+    "媒体库分类": "Library category",
+    "媒体库通知": "Library Notifications",
+    "季集": "Season/Episode",
+    "播放进度": "Playback progress",
+    "时间": "Time",
+    "服务器": "Server",
+    "极简配置可自定义的媒体库通知消息": "Minimal-config, customizable media library notification messages.",
+    "演员": "Cast",
+    "用户": "User",
+    "示例影片": "Sample title",
+    "设备": "Device",
+    "评分": "Rating"
+  },
+  "vi-VN": {
+    "剧情简介": "Tóm tắt nội dung",
+    "地区": "Khu vực",
+    "媒体库分类": "Danh mục thư viện",
+    "媒体库通知": "Thông báo thư viện",
+    "季集": "Mùa/Tập",
+    "播放进度": "Tiến độ phát",
+    "时间": "Thời gian",
+    "服务器": "Máy chủ",
+    "极简配置可自定义的媒体库通知消息": "Tin nhắn thông báo thư viện phim cấu hình tối giản, tùy chỉnh được.",
+    "演员": "Diễn viên",
+    "用户": "Người dùng",
+    "示例影片": "Phim mẫu",
+    "设备": "Thiết bị",
+    "评分": "Điểm đánh giá"
+  }
+}

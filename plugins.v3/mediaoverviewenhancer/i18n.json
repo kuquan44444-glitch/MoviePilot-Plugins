@@ -1,0 +1,10 @@
+{
+  "en-US": {
+    "影视简介增强": "Synopsis Enhancer",
+    "把电影简介写得更详细，并让剧集每集都有独立简介：TMDB 中文简介优先，缺失时翻译英文简介或由 AI 依剧集上下文生成；MV 库则依据曲目信息由 AI 生成中文简介，结果写回 Emby 并锁定字段。": "Writes fuller movie synopses and gives every episode its own synopsis: prefers the TMDB Chinese synopsis, otherwise translates the English one or generates it with AI from episode context; for MV libraries, AI generates Chinese synopses from track info. Results are written back to Emby with fields locked."
+  },
+  "vi-VN": {
+    "影视简介增强": "Tăng cường tóm tắt phim",
+    "把电影简介写得更详细，并让剧集每集都有独立简介：TMDB 中文简介优先，缺失时翻译英文简介或由 AI 依剧集上下文生成；MV 库则依据曲目信息由 AI 生成中文简介，结果写回 Emby 并锁定字段。": "Viết tóm tắt phim chi tiết hơn và để mỗi tập có tóm tắt riêng: ưu tiên tóm tắt tiếng Trung TMDB, thiếu thì dịch tóm tắt tiếng Anh hoặc AI tạo theo ngữ cảnh tập; thư viện MV thì AI tạo tóm tắt tiếng Trung theo thông tin bài hát, kết quả ghi lại Emby và khóa trường."
+  }
+}

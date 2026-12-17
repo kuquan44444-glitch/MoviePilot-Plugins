@@ -1,0 +1,36 @@
+{
+  "en-US": {
+    "5位cron表达式，留空自动": "5-field cron expression; leave blank for automatic",
+    "发送通知": "Send notifications",
+    "同步天数": "Sync days",
+    "同步豆瓣想看": "Sync Douban Want to Watch",
+    "同步豆瓣想看数据，自动添加订阅。": "Syncs Douban want-to-watch data and auto-adds subscriptions.",
+    "启用插件": "Enable plugin",
+    "执行周期": "Run schedule",
+    "搜索下载": "Search and download",
+    "搜索下载开启后，会优先按订阅优先级规则组搜索过滤下载，搜索站点为设置的订阅站点，下载失败/无资源/剧集不完整时仍会添加订阅": "With search-download on, it first searches and filters downloads by the subscription priority rule group on the configured subscription sites; if the download fails, no resource is found, or episodes are incomplete, a subscription is still added",
+    "暂无数据": "No data yet",
+    "清理历史记录": "Clear history",
+    "用户列表": "User list",
+    "立即运行一次": "Run once now",
+    "豆瓣想看": "Douban Want-to-Watch",
+    "豆瓣用户ID，多个用英文逗号分隔": "Douban user IDs, separated by commas"
+  },
+  "vi-VN": {
+    "5位cron表达式，留空自动": "Biểu thức cron 5 trường; để trống để tự động",
+    "发送通知": "Gửi thông báo",
+    "同步天数": "Số ngày đồng bộ",
+    "同步豆瓣想看": "Đồng bộ Douban Muốn xem",
+    "同步豆瓣想看数据，自动添加订阅。": "Đồng bộ danh sách muốn xem trên Douban và tự thêm đăng ký theo dõi.",
+    "启用插件": "Bật plugin",
+    "执行周期": "Chu kỳ chạy",
+    "搜索下载": "Tìm kiếm và tải",
+    "搜索下载开启后，会优先按订阅优先级规则组搜索过滤下载，搜索站点为设置的订阅站点，下载失败/无资源/剧集不完整时仍会添加订阅": "Bật tìm kiếm tải sẽ ưu tiên tìm và lọc tải theo nhóm quy tắc ưu tiên đăng ký theo dõi, trang tìm kiếm là trang đăng ký đã cài; tải thất bại/không có tài nguyên/tập chưa đủ vẫn thêm đăng ký theo dõi",
+    "暂无数据": "Chưa có dữ liệu",
+    "清理历史记录": "Xóa lịch sử",
+    "用户列表": "Danh sách người dùng",
+    "立即运行一次": "Chạy ngay một lần",
+    "豆瓣想看": "Douban muốn xem",
+    "豆瓣用户ID，多个用英文逗号分隔": "ID người dùng Douban, nhiều ID cách nhau bằng dấu phẩy"
+  }
+}

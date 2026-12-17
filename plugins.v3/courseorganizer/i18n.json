@@ -1,0 +1,30 @@
+{
+  "en-US": {
+    "只记录建议，不移动文件。先核对名称和目标位置，再决定是否开启自动整理。": "Only records suggestions without moving files. Verify names and target locations first, then decide whether to enable auto-organizing.",
+    "安全预览": "Safe preview",
+    "按文件夹分类整理": "Organize by Folder",
+    "插件独立维护下载目录和归档目录，可添加多个目录。自动识别仅映射现有 tv/movie/children 内置 key；其他归档目录可在人工确认时选择。": "The plugin maintains its own download and archive folders; multiple folders can be added. Auto-recognition only maps the existing built-in tv/movie/children keys; other archive folders can be chosen during manual confirmation.",
+    "整理识别设置": "Organizing recognition settings",
+    "暂无可预览记录。选择目录并开启安全预览后，这里会显示建议。": "No preview records yet. Choose folders and enable safe preview; suggestions will appear here.",
+    "目录未完整配置或下载目录不可读取时，将自动保持安全预览。": "If folders are incompletely configured or the download folder is unreadable, safe preview stays on automatically.",
+    "目录流向": "Folder flow",
+    "稳定后识别、分类并整理到电视剧、电影或儿童媒体库": "Once stable, recognizes, categorizes and organizes into TV, movie or kids libraries",
+    "自动整理符合条件的项目": "Auto-organize eligible items",
+    "运行状态": "Run status",
+    "预览状态统计": "Preview status statistics"
+  },
+  "vi-VN": {
+    "只记录建议，不移动文件。先核对名称和目标位置，再决定是否开启自动整理。": "Chỉ ghi gợi ý, không di chuyển file. Kiểm tra tên và vị trí đích trước, rồi mới quyết định bật sắp xếp tự động.",
+    "安全预览": "Xem trước an toàn",
+    "按文件夹分类整理": "Sắp xếp theo thư mục",
+    "插件独立维护下载目录和归档目录，可添加多个目录。自动识别仅映射现有 tv/movie/children 内置 key；其他归档目录可在人工确认时选择。": "Plugin tự quản lý thư mục tải và thư mục lưu trữ, thêm được nhiều thư mục. Nhận diện tự động chỉ ánh xạ các key có sẵn tv/movie/children; thư mục lưu trữ khác chọn được khi xác nhận tay.",
+    "整理识别设置": "Cài đặt nhận diện sắp xếp",
+    "暂无可预览记录。选择目录并开启安全预览后，这里会显示建议。": "Chưa có bản ghi xem trước. Chọn thư mục và bật xem trước an toàn, gợi ý sẽ hiện ở đây.",
+    "目录未完整配置或下载目录不可读取时，将自动保持安全预览。": "Khi thư mục chưa cấu hình đầy đủ hoặc thư mục tải không đọc được, sẽ tự giữ xem trước an toàn.",
+    "目录流向": "Luồng thư mục",
+    "稳定后识别、分类并整理到电视剧、电影或儿童媒体库": "Ổn định rồi nhận diện, phân loại và sắp xếp vào thư viện phim truyền hình, phim lẻ hoặc trẻ em",
+    "自动整理符合条件的项目": "Tự sắp xếp mục đủ điều kiện",
+    "运行状态": "Trạng thái chạy",
+    "预览状态统计": "Thống kê trạng thái xem trước"
+  }
+}

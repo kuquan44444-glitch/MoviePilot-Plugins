@@ -1,0 +1,38 @@
+{
+  "en-US": {
+    "App 推送": "App push",
+    "WPUSH 消息推送插件通过 https://api.wpush.cn/api/v1/send 发送通知，支持微信、App、短信、邮件、钉钉、飞书等渠道。成功判定以接口返回 JSON 的 code===0 为准。": "The WPUSH plugin sends notifications via https://api.wpush.cn/api/v1/send, supporting WeChat, app, SMS, email, DingTalk, Feishu and other channels. Success is when the returned JSON has code===0.",
+    "WPUSH消息推送": "WPUSH Notifications",
+    "topic_code，可选": "topic_code, optional",
+    "主题编码（可选）": "Topic code (optional)",
+    "企业微信": "WeCom",
+    "启用插件": "Enable plugin",
+    "微信公众号": "WeChat Official Account",
+    "推送渠道": "Push channel",
+    "支持使用 WPUSH 发送消息通知（多渠道：微信/App/短信/邮件/钉钉/飞书等）。": "Sends notifications via WPUSH (multiple channels: WeChat/App/SMS/email/DingTalk/Feishu, etc.).",
+    "消息类型": "Message type",
+    "短信": "SMS",
+    "请在 https://wpush.cn/settings 获取 API Key，并在 https://wpush.cn/channels 绑定至少一个推送渠道。接口成功以响应 JSON code===0 判定（并非仅 HTTP 2xx）。": "Get an API Key at https://wpush.cn/settings and bind at least one push channel at https://wpush.cn/channels. API success is judged by response JSON code===0 (not just HTTP 2xx).",
+    "邮件": "Email",
+    "钉钉": "DingTalk",
+    "飞书": "Feishu"
+  },
+  "vi-VN": {
+    "App 推送": "Đẩy thông báo qua app",
+    "WPUSH 消息推送插件通过 https://api.wpush.cn/api/v1/send 发送通知，支持微信、App、短信、邮件、钉钉、飞书等渠道。成功判定以接口返回 JSON 的 code===0 为准。": "Plugin WPUSH gửi thông báo qua https://api.wpush.cn/api/v1/send, hỗ trợ WeChat, app, SMS, email, DingTalk, Feishu và các kênh khác. Thành công khi JSON trả về có code===0.",
+    "WPUSH消息推送": "Thông báo WPUSH",
+    "topic_code，可选": "topic_code, tùy chọn",
+    "主题编码（可选）": "Mã chủ đề (tùy chọn)",
+    "企业微信": "WeCom",
+    "启用插件": "Bật plugin",
+    "微信公众号": "Tài khoản chính thức WeChat",
+    "推送渠道": "Kênh đẩy thông báo",
+    "支持使用 WPUSH 发送消息通知（多渠道：微信/App/短信/邮件/钉钉/飞书等）。": "Gửi thông báo qua WPUSH (nhiều kênh: WeChat/App/SMS/email/DingTalk/Feishu...).",
+    "消息类型": "Loại tin nhắn",
+    "短信": "SMS",
+    "请在 https://wpush.cn/settings 获取 API Key，并在 https://wpush.cn/channels 绑定至少一个推送渠道。接口成功以响应 JSON code===0 判定（并非仅 HTTP 2xx）。": "Hãy lấy API Key tại https://wpush.cn/settings và liên kết ít nhất một kênh đẩy tại https://wpush.cn/channels. API thành côngxác định theo JSON phản hồi code===0 (không chỉ HTTP 2xx).",
+    "邮件": "Email",
+    "钉钉": "DingTalk",
+    "飞书": "Feishu"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "en-US": {
+    "内容": "Content",
+    "多任务运行概览": "Multi-task run overview",
+    "标题": "Title",
+    "站点刷流": "Site Ratio Farming",
+    "自动托管多个站点刷流任务，并独立调度、统计与诊断。": "Automatically manages ratio-farming tasks across multiple sites, with independent scheduling, statistics and diagnostics."
+  },
+  "vi-VN": {
+    "内容": "Nội dung",
+    "多任务运行概览": "Tổng quan chạy đa tác vụ",
+    "标题": "Tiêu đề",
+    "站点刷流": "Cày lưu lượng trang nguồn",
+    "自动托管多个站点刷流任务，并独立调度、统计与诊断。": "Tự động quản lý tác vụ cày lưu lượng trên nhiều trang nguồn, với lịch chạy, thống kê và chẩn đoán độc lập."
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "en-US": {
+    "MoviePilot V1 需保持启动且可正常访问；V1 与当前 V3 的目录映射需保持一致。整理历史会直接写入当前 V3 数据库，完成后会收到系统通知。": "MoviePilot V1 must stay running and reachable, and its folder mapping must match the current V3. Organizing history is written directly into the current V3 database; you will get a system notification when done.",
+    "MoviePilot V1地址": "MoviePilot V1 address",
+    "V1历史记录迁移至V3": "Migrate V1 History to V3",
+    "将 MoviePilot V1 的整理历史记录迁移至当前 MoviePilot V3。": "Migrates MoviePilot V1 organizing history to the current MoviePilot V3.",
+    "开始迁移至 V3": "Start migration to V3",
+    "登录密码": "Login password",
+    "登录用户名": "Login username"
+  },
+  "vi-VN": {
+    "MoviePilot V1 需保持启动且可正常访问；V1 与当前 V3 的目录映射需保持一致。整理历史会直接写入当前 V3 数据库，完成后会收到系统通知。": "MoviePilot V1 phải đang chạy và truy cập được; ánh xạ thư mục của V1 phải khớp với V3 hiện tại. Lịch sử sắp xếp sẽ ghi thẳng vào cơ sở dữ liệu V3 hiện tại, xong sẽ có thông báo hệ thống.",
+    "MoviePilot V1地址": "Địa chỉ MoviePilot V1",
+    "V1历史记录迁移至V3": "Chuyển lịch sử V1 sang V3",
+    "将 MoviePilot V1 的整理历史记录迁移至当前 MoviePilot V3。": "Chuyển lịch sử sắp xếp của MoviePilot V1 sang MoviePilot V3 hiện tại.",
+    "开始迁移至 V3": "Bắt đầu chuyển sang V3",
+    "登录密码": "Mật khẩu đăng nhập",
+    "登录用户名": "Tên đăng nhập"
+  }
+}

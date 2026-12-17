@@ -1,0 +1,42 @@
+{
+  "en-US": {
+    "下载剧集时自动给任务打集数标签（E01、E02-03），连续集数按阈值合并，前缀/分隔符可配，改配置自动刷新存量标签，qB/Tr 通用": "Automatically tags download tasks with episode numbers (E01, E02-03) when downloading shows, merging consecutive episodes by threshold; prefix/separator are configurable, existing tags refresh automatically when the config changes, works with qB/Tr.",
+    "下载器": "Downloader",
+    "包含标签(可选)": "Include tags (optional)",
+    "合并分隔符": "Merge separator",
+    "合并阈值": "Merge threshold",
+    "启用插件": "Enable plugin",
+    "定时补全周期": "Scheduled completion interval",
+    "排除标签(可选)": "Exclude tags (optional)",
+    "标签前缀": "Tag prefix",
+    "标签格式：{前缀}{集数}，连续集数超过合并阈值时合并为一个标签（如 E01-03）。前缀默认 E（必填，留空自动回退 E，老版本默认 E 无缝兼容）；合并阈值默认 2（连续 ≤2 集各打一个标签，≥3 集合并为一个；≤1 则永不合并）；分隔符默认 -（可改为空）。修改前缀/合并阈值/分隔符保存后会自动全量刷新所有种子的标签到新格式，旧版本标签（E01-E12 范围、旧前缀）在补全/刷新时自动迁移。无下载记录的种子会读取种子文件列表解析集数；电影默认跳过。命中任一排除标签的种子跳过；配置了包含标签时仅处理命中任一包含标签的种子（留空则处理全部）。标签过滤仅影响存量扫描（定时/立即补全），不影响新下载任务的即时打标签。": "Tag format: {prefix}{episode}; consecutive episodes beyond the merge threshold merge into one tag (e.g. E01-03). Prefix defaults to E (required; blank falls back to E, seamlessly compatible with the old default); merge threshold defaults to 2 (≤2 consecutive episodes get individual tags, ≥3 merge into one; ≤1 never merges); separator defaults to - (may be empty). After changing prefix/threshold/separator and saving, all torrent tags refresh to the new format, and old tags (E01-E12 ranges, old prefixes) migrate during completion/refresh. Torrents without download records get episode numbers parsed from their file list; movies are skipped by default. Torrents matching any exclude tag are skipped; with include tags configured, only torrents matching any include tag are processed (blank processes all). Tag filtering only affects existing-library scans (scheduled/immediate completion), not instant tagging of new downloads.",
+    "立即补全/刷新(一次)": "Complete/refresh now (once)",
+    "跳过电影": "Skip movies",
+    "逗号分隔，如：电影,手动管理": "Comma-separated, e.g. Movies,Manual",
+    "逗号分隔，如：电视剧,动漫；留空则处理全部": "Comma-separated, e.g. TV,Anime; blank processes all",
+    "集数标签": "Episode Tags",
+    "默认 -，可改为空或其他字符": "Default -, may be empty or another character",
+    "默认 2；连续超过该集数则合并，≤1 不合并": "Default 2; merges beyond this many consecutive episodes, ≤1 never merges",
+    "默认 E，必填；留空自动回退 E": "Default E, required; blank falls back to E"
+  },
+  "vi-VN": {
+    "下载剧集时自动给任务打集数标签（E01、E02-03），连续集数按阈值合并，前缀/分隔符可配，改配置自动刷新存量标签，qB/Tr 通用": "Tự gắn nhãn số tập (E01, E02-03) cho tác vụ tải khi tải phim bộ, gộp các tập liên tiếp theo ngưỡng; tiền tố/dấu phân cách tùy chỉnh được, nhãn cũ tự làm mới khi đổi cấu hình, dùng được với qB/Tr.",
+    "下载器": "Trình tải",
+    "包含标签(可选)": "Nhãn bao gồm (tùy chọn)",
+    "合并分隔符": "Dấu phân cách khi gộp",
+    "合并阈值": "Ngưỡng gộp",
+    "启用插件": "Bật plugin",
+    "定时补全周期": "Chu kỳ bổ sung định kỳ",
+    "排除标签(可选)": "Nhãn loại trừ (tùy chọn)",
+    "标签前缀": "Tiền tố nhãn",
+    "标签格式：{前缀}{集数}，连续集数超过合并阈值时合并为一个标签（如 E01-03）。前缀默认 E（必填，留空自动回退 E，老版本默认 E 无缝兼容）；合并阈值默认 2（连续 ≤2 集各打一个标签，≥3 集合并为一个；≤1 则永不合并）；分隔符默认 -（可改为空）。修改前缀/合并阈值/分隔符保存后会自动全量刷新所有种子的标签到新格式，旧版本标签（E01-E12 范围、旧前缀）在补全/刷新时自动迁移。无下载记录的种子会读取种子文件列表解析集数；电影默认跳过。命中任一排除标签的种子跳过；配置了包含标签时仅处理命中任一包含标签的种子（留空则处理全部）。标签过滤仅影响存量扫描（定时/立即补全），不影响新下载任务的即时打标签。": "Định dạng nhãn: {tiền tố}{số tập}, tập liên tục vượt ngưỡng gộp sẽ gộp thành một nhãn (ví dụ E01-03). Tiền tố mặc định E (bắt buộc, để trống tự dự phòng E, tương thích liền mạch mặc định E bản cũ); ngưỡng gộp mặc định 2 (liên tục ≤2 tập mỗi tập một nhãn, ≥3 tập gộp một; ≤1 thì không bao giờ gộp); dấu phân cách mặc định - (có thể để trống). Sửa tiền tố/ngưỡng gộp/dấu phân cách rồi lưu sẽ tự làm mới toàn bộ nhãn torrent sang định dạng mới, nhãn bản cũ (phạm vi E01-E12, tiền tố cũ) tự chuyển đổi khi bổ sung/làm mới. Torrent không có lịch sử tải sẽ đọc danh sách file torrent phân tích số tập; phim lẻ mặc định bỏ qua. Torrent trúng bất kỳ nhãn loại trừ nào sẽ bỏ qua; khi cấu hình nhãn bao gồm chỉ xử lý torrent trúng một nhãn bao gồm (để trống xử lý tất cả). Lọc nhãn chỉ ảnh hưởng quét tồn kho (định kỳ/bổ sung ngay), không ảnh hưởng gắn nhãn tức thì cho tác vụ tải mới.",
+    "立即补全/刷新(一次)": "Bổ sung/làm mới ngay (một lần)",
+    "跳过电影": "Bỏ qua phim lẻ",
+    "逗号分隔，如：电影,手动管理": "Cách nhau bằng dấu phẩy, ví dụ: Phim lẻ,Quản lý tay",
+    "逗号分隔，如：电视剧,动漫；留空则处理全部": "Cách nhau bằng dấu phẩy, ví dụ: Phim truyền hình,Anime; để trống xử lý tất cả",
+    "集数标签": "Nhãn số tập",
+    "默认 -，可改为空或其他字符": "Mặc định -, có thể đổi thành trống hoặc ký tự khác",
+    "默认 2；连续超过该集数则合并，≤1 不合并": "Mặc định 2; liên tục vượt số tập này thì gộp, ≤1 không gộp",
+    "默认 E，必填；留空自动回退 E": "Mặc định E, bắt buộc; để trống tự dự phòng E"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "en-US": {
+    "5位cron表达式": "5-field cron expression",
+    "入库延迟时间（秒）": "Library ingest delay (seconds)",
+    "全部": "All",
+    "删除非中文演员": "Remove non-Chinese cast",
+    "刮削条件": "Scraping conditions",
+    "刮削演职人员图片以及中文名称。": "Scrapes cast/crew photos and Chinese names.",
+    "启用插件": "Enable plugin",
+    "媒体库扫描周期": "Library scan interval",
+    "媒体服务器": "Media server",
+    "演员非中文": "Non-Chinese cast",
+    "演职人员刮削": "Cast & Crew Scraping",
+    "立即运行一次": "Run once now",
+    "角色非中文": "Non-Chinese character names"
+  },
+  "vi-VN": {
+    "5位cron表达式": "Biểu thức cron 5 trường",
+    "入库延迟时间（秒）": "Thời gian chờ đưa vào thư viện (giây)",
+    "全部": "Tất cả",
+    "删除非中文演员": "Xóa diễn viên không phải người Trung Quốc",
+    "刮削条件": "Điều kiện cào dữ liệu",
+    "刮削演职人员图片以及中文名称。": "Cào ảnh và tên tiếng Trung của diễn viên/đoàn phim.",
+    "启用插件": "Bật plugin",
+    "媒体库扫描周期": "Chu kỳ quét thư viện",
+    "媒体服务器": "Máy chủ media",
+    "演员非中文": "Diễn viên không phải người Trung Quốc",
+    "演职人员刮削": "Cào dữ liệu diễn viên & đoàn phim",
+    "立即运行一次": "Chạy ngay một lần",
+    "角色非中文": "Tên nhân vật không phải tiếng Trung"
+  }
+}

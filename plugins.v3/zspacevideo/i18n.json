@@ -1,0 +1,10 @@
+{
+  "en-US": {
+    "极空间官方授权登录（不用 cookie），整理后只刷新对应目录；极影视已看列表，可按选项移出库或连同做种一起删除。": "Official ZSpace authorized login (no cookie needed); after organizing, refreshes only the matching folder; for the ZSpace Video watched list, can remove titles from the library or delete them together with seeding, per option.",
+    "极空间影视": "ZSpace Video"
+  },
+  "vi-VN": {
+    "极空间官方授权登录（不用 cookie），整理后只刷新对应目录；极影视已看列表，可按选项移出库或连同做种一起删除。": "Đăng nhập ủy quyền chính thức của ZSpace (không cần cookie); sau khi sắp xếp chỉ làm mới thư mục tương ứng; với danh sách đã xem của ZSpace Video, có thể gỡ khỏi thư viện hoặc xóa cùng lúc với seed tùy theo lựa chọn.",
+    "极空间影视": "Phim ZSpace"
+  }
+}
