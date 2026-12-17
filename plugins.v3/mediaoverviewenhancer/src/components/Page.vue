@@ -1,4 +1,5 @@
 <script setup>
+import '../i18n.js'
 import { ref } from 'vue'
 
 import AppPage from './AppPage.vue'

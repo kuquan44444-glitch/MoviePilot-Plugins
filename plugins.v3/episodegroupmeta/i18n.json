@@ -1,6 +1,8 @@
 {
   "en-US": {
     "TMDB剧集组刮削": "TMDB Episode Group Scraping",
+    "{} | 共{}个剧集组": "{} | {} episode groups in total",
+    "{}组, {}集": "{} groups, {} episodes",
     "「落盘存储标识」填 MoviePilot「存储」配置里的类型标识（local、rclone、alist、alipan、u115 等），不是存储项的显示名称，留空按 local 处理。「覆盖已有分集图」关闭时，媒体目录已存在同名图片就跳过不覆盖。「优先写入媒体目录，失败时回退」只有在本地写入不成功时才会向媒体服务器发写图指令，本地写入成功（包括同名图已存在被跳过）就不再惊动媒体服务器；「只写入媒体目录」写入失败也不回退，该集图片保持原样。与视频文件同名的 .jpg 就是媒体服务器读取的条目主图，带 -thumb 后缀的同名图片属于另一个图位，插件只提示不删除。": "For \"On-disk storage ID\", enter the type ID from MoviePilot Storage settings (local, rclone, alist, alipan, u115, etc.), not the storage item display name; blank means local. With \"Overwrite existing episode images\" off, an existing same-name image in the media folder is skipped. \"Prefer media folder, fall back on failure\" only sends a write-image command to the media server when the local write fails; a successful local write (including skipping an existing image) never touches the media server. \"Media folder only\" never falls back, leaving the episode image unchanged on failure. The .jpg sharing the video file name is the item main image the media server reads; a same-name image with the -thumb suffix is a different image slot, which the plugin only reports and never deletes.",
     "仅媒体服务器写入（默认）": "Media server write only (default)",
     "从TMDB剧集组刮削季集的实际顺序。": "Scrapes the actual season/episode order from TMDB episode groups.",
@@ -29,32 +31,34 @@
     "锁定的剧集也刮削": "Scrape locked series too"
   },
   "vi-VN": {
-    "TMDB剧集组刮削": "Cào nhóm tập TMDB",
+    "TMDB剧集组刮削": "Lấy metadata nhóm tập TMDB",
+    "{} | 共{}个剧集组": "{} | tổng {} nhóm tập",
+    "{}组, {}集": "{} nhóm, {} tập",
     "「落盘存储标识」填 MoviePilot「存储」配置里的类型标识（local、rclone、alist、alipan、u115 等），不是存储项的显示名称，留空按 local 处理。「覆盖已有分集图」关闭时，媒体目录已存在同名图片就跳过不覆盖。「优先写入媒体目录，失败时回退」只有在本地写入不成功时才会向媒体服务器发写图指令，本地写入成功（包括同名图已存在被跳过）就不再惊动媒体服务器；「只写入媒体目录」写入失败也不回退，该集图片保持原样。与视频文件同名的 .jpg 就是媒体服务器读取的条目主图，带 -thumb 后缀的同名图片属于另一个图位，插件只提示不删除。": "Mục \"Mã lưu trữ ghi đĩa\" điền mã loại trong cấu hình Lưu trữ của MoviePilot (local, rclone, alist, alipan, u115...), không phải tên hiển thị của mục lưu trữ; để trống coi như local. Khi tắt \"Ghi đè ảnh tập đã có\", ảnh cùng tên đã có trong thư mục media sẽ bị bỏ qua. \"Ưu tiên ghi vào thư mục media, lỗi thì dự phòng\" chỉ gửi lệnh ghi ảnh tới máy chủ media khi ghi cục bộ thất bại; ghi cục bộ thành công (kể cả bỏ qua vì ảnh đã có) sẽ không động tới máy chủ media. \"Chỉ ghi vào thư mục media\" lỗi cũng không dự phòng, ảnh tập giữ nguyên. File .jpg cùng tên với file video là ảnh chính máy chủ media đọc; ảnh cùng tên có hậu tố -thumb thuộc vị trí ảnh khác, plugin chỉ nhắc chứ không xóa.",
     "仅媒体服务器写入（默认）": "Chỉ ghi vào máy chủ media (mặc định)",
-    "从TMDB剧集组刮削季集的实际顺序。": "Cào thứ tự mùa/tập thực tế từ nhóm tập của TMDB.",
+    "从TMDB剧集组刮削季集的实际顺序。": "Lấy thứ tự mùa/tập thực tế từ nhóm tập của TMDB.",
     "优先写入媒体目录，失败时回退": "Ưu tiên ghi vào thư mục media, lỗi thì dự phòng",
     "使用,分隔电视剧名称": "Phân cách tên phim truyền hình bằng dấu phẩy",
     "入库延迟时间（秒）": "Thời gian chờ đưa vào thư viện (giây)",
     "分集图落盘方式": "Cách ghi ảnh tập xuống đĩa",
     "分集图落盘路径映射": "Ánh xạ đường dẫn ghi ảnh tập",
-    "刮削指定剧集组": "Cào dữ liệu nhóm tập chỉ định",
-    "刮削白名单": "Danh sách cho phép cào dữ liệu",
+    "刮削指定剧集组": "Lấy metadata nhóm tập chỉ định",
+    "刮削白名单": "Danh sách cho phép lấy metadata",
     "只写入媒体目录": "Chỉ ghi vào thư mục media",
     "合并窗口上限（分钟）": "Giới hạn cửa sổ gộp (phút)",
     "启用插件": "Bật plugin",
-    "季集匹配时自动刮削": "Tự cào dữ liệu khi khớp mùa/tập",
+    "季集匹配时自动刮削": "Tự lấy metadata khi khớp mùa/tập",
     "开启通知": "Bật thông báo",
     "忽略": "Bỏ qua",
     "暂无待处理数据": "Chưa có dữ liệu chờ xử lý",
     "注意：1. 点击名字可跳转tmdb剧集组页面。2. 选择剧集组时后台已经开始执行，请通过日志查看进度，不要重复执行。": "Lưu ý: 1. Bấm tên để chuyển tới trang nhóm tập TMDB. 2. Chọn nhóm tập là nền đã bắt đầu chạy, hãy xem tiến độ qua nhật ký, đừng chạy lại.",
     "注意：分集图按 MoviePilot 命名（视频文件名.jpg）写入媒体目录；媒体服务器与 MoviePilot 挂载路径不一致时，每行配置一条「媒体服务器前缀=MoviePilot前缀」。": "Lưu ý: ảnh tập ghi vào thư mục media theo cách đặt tên MoviePilot (tên file video.jpg); khi đường dẫn gắn của máy chủ media và MoviePilot không khớp, mỗi dòng cấu hình một mục \"tiền tố máy chủ media=tiền tố MoviePilot\".",
-    "注意：刮削白名单(留空)则全部刮削. 否则仅刮削白名单.": "Lưu ý: danh sách cho phép cào dữ liệu để trống thì cào tất cả, ngược lại chỉ cào danh sách cho phép.",
-    "注意：如需刮削已经入库的项目, 可通过mp重新整理单集即可.": "Lưu ý: muốn cào dữ liệu mục đã vào thư viện, dùng MP sắp xếp lại tập đơn là được.",
+    "注意：刮削白名单(留空)则全部刮削. 否则仅刮削白名单.": "Lưu ý: danh sách cho phép lấy metadata để trống thì lấy tất cả, ngược lại chỉ lấy danh sách cho phép.",
+    "注意：如需刮削已经入库的项目, 可通过mp重新整理单集即可.": "Lưu ý: muốn lấy metadata mục đã vào thư viện, dùng MP sắp xếp lại tập đơn là được.",
     "移除待处理媒体信息": "Gỡ thông tin media chờ xử lý",
     "落盘存储标识": "Mã lưu trữ ghi đĩa",
     "覆盖已有分集图": "Ghi đè ảnh tập đã có",
     "选择剧集组": "Chọn nhóm tập",
-    "锁定的剧集也刮削": "Phim bộ đã khóa cũng cào dữ liệu"
+    "锁定的剧集也刮削": "Phim bộ đã khóa cũng lấy metadata"
   }
 }

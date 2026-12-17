@@ -19,13 +19,13 @@
     "入库延迟时间（秒）": "Thời gian chờ đưa vào thư viện (giây)",
     "全部": "Tất cả",
     "删除非中文演员": "Xóa diễn viên không phải người Trung Quốc",
-    "刮削条件": "Điều kiện cào dữ liệu",
-    "刮削演职人员图片以及中文名称。": "Cào ảnh và tên tiếng Trung của diễn viên/đoàn phim.",
+    "刮削条件": "Điều kiện lấy metadata",
+    "刮削演职人员图片以及中文名称。": "Lấy ảnh và tên tiếng Trung của diễn viên/đoàn phim.",
     "启用插件": "Bật plugin",
     "媒体库扫描周期": "Chu kỳ quét thư viện",
     "媒体服务器": "Máy chủ media",
     "演员非中文": "Diễn viên không phải người Trung Quốc",
-    "演职人员刮削": "Cào dữ liệu diễn viên & đoàn phim",
+    "演职人员刮削": "Lấy metadata diễn viên & đoàn phim",
     "立即运行一次": "Chạy ngay một lần",
     "角色非中文": "Tên nhân vật không phải tiếng Trung"
   }

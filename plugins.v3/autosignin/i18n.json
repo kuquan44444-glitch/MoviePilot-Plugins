@@ -1,6 +1,9 @@
 {
   "en-US": {
     "5位cron表达式，留空自动": "5-field cron expression; leave blank for automatic",
+    "Cookie失效": "Cookie expired",
+    "{} 个站点": "{} sites",
+    "{} 条记录": "{} records",
     "不是所有的站点都会把程序自动登录/签到定义为用户活跃（比如馒头），提示签到/登录成功仍然存在掉号风险！请结合站点公告说明自行把握。": "Not every site counts automated login/sign-in as user activity (e.g. M-Team); even a successful sign-in/login prompt still carries account-loss risk. Judge for yourself based on the site announcements.",
     "今日": "Today",
     "优化消息通知样式": "Improve notification style",
@@ -9,6 +12,8 @@
     "发送通知": "Send notifications",
     "启用插件": "Enable plugin",
     "命中重试关键词次数（0-关闭）": "Retry keyword hits (0 = off)",
+    "失败": "Failed",
+    "成功": "Success",
     "执行周期": "Run schedule",
     "执行周期支持：1、5位cron表达式；2、配置间隔（小时），如2.3/9-23（9-23点之间每隔2.3小时执行一次）；3、周期不填默认9-23点随机执行2次。每天首次全量执行，其余重试未确认登录或命中重试关键词的站点。已确认登录但签到未确认的站点会单独记录登录成功。": "Schedule supports: 1) 5-field cron expressions; 2) an interval in hours, e.g. 2.3/9-23 (every 2.3 hours between 09:00 and 23:00); 3) blank defaults to 2 random runs between 09:00 and 23:00. The first run each day is a full run; later runs retry sites with unconfirmed login or retry-keyword hits. Sites with confirmed login but unconfirmed sign-in are recorded separately as login successes.",
     "支持正则表达式，命中才重签": "Regex supported; re-signs only on match",
@@ -28,10 +33,14 @@
     "自动模拟登录、签到站点。": "Automatically signs in and checks in to tracker sites.",
     "选择全部后自动包含后续新增站点": "Selecting all automatically includes sites added later",
     "重试关键词": "Retry keywords",
-    "队列数量": "Queue size"
+    "队列数量": "Queue size",
+    "需要重试": "Retry needed"
   },
   "vi-VN": {
     "5位cron表达式，留空自动": "Biểu thức cron 5 trường; để trống để tự động",
+    "Cookie失效": "Cookie hết hạn",
+    "{} 个站点": "{} trang nguồn",
+    "{} 条记录": "{} bản ghi",
     "不是所有的站点都会把程序自动登录/签到定义为用户活跃（比如馒头），提示签到/登录成功仍然存在掉号风险！请结合站点公告说明自行把握。": "Không phải trang nào cũng coi đăng nhập/điểm danh tự động là hoạt động của người dùng (ví dụ M-Team); dù báo điểm danh/đăng nhập thành công vẫn có rủi ro mất tài khoản. Hãy tự cân nhắc theo thông báo của trang.",
     "今日": "Hôm nay",
     "优化消息通知样式": "Tối ưu kiểu thông báo",
@@ -40,6 +49,8 @@
     "发送通知": "Gửi thông báo",
     "启用插件": "Bật plugin",
     "命中重试关键词次数（0-关闭）": "Số lần trúng từ khóa thử lại (0 = tắt)",
+    "失败": "Thất bại",
+    "成功": "Thành công",
     "执行周期": "Chu kỳ chạy",
     "执行周期支持：1、5位cron表达式；2、配置间隔（小时），如2.3/9-23（9-23点之间每隔2.3小时执行一次）；3、周期不填默认9-23点随机执行2次。每天首次全量执行，其余重试未确认登录或命中重试关键词的站点。已确认登录但签到未确认的站点会单独记录登录成功。": "Chu kỳ chạy hỗ trợ: 1, biểu thức cron 5 trường; 2, khoảng cách giờ, ví dụ 2.3/9-23 (từ 9–23 giờ mỗi 2,3 giờ chạy một lần); 3, không điền chu kỳ mặc định chạy ngẫu nhiên 2 lần trong 9–23 giờ. Mỗi ngày lần đầu chạy toàn bộ, các lần sau thử lại trang chưa xác nhận đăng nhập hoặc trúng từ khóa thử lại. Trang đã xác nhận đăng nhập nhưng chưa xác nhận điểm danh sẽ ghi riêng là đăng nhập thành công.",
     "支持正则表达式，命中才重签": "Hỗ trợ biểu thức chính quy, khớp mới điểm danh lại",
@@ -59,6 +70,7 @@
     "自动模拟登录、签到站点。": "Tự động đăng nhập và điểm danh các trang nguồn.",
     "选择全部后自动包含后续新增站点": "Chọn tất cả sẽ tự gồm trang thêm sau",
     "重试关键词": "Từ khóa thử lại",
-    "队列数量": "Số lượng hàng đợi"
+    "队列数量": "Số lượng hàng đợi",
+    "需要重试": "Cần thử lại"
   }
 }

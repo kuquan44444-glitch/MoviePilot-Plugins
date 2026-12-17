@@ -16,11 +16,13 @@
     "执行周期": "Run schedule",
     "排除": "Exclude",
     "支持正则表达式": "Regex supported",
+    "时间：{}": "Time: {}",
     "暂无数据": "No data yet",
     "每行一个RSS地址": "One RSS URL per line",
     "清理历史记录": "Clear history",
     "种子大小(GB)": "Torrent size (GB)",
     "立即运行一次": "Run once now",
+    "类型：{}": "Type: {}",
     "自定义订阅": "Custom RSS Subscriptions",
     "订阅": "Subscription"
   },
@@ -41,11 +43,13 @@
     "执行周期": "Chu kỳ chạy",
     "排除": "Loại trừ",
     "支持正则表达式": "Hỗ trợ biểu thức chính quy",
+    "时间：{}": "Thời gian: {}",
     "暂无数据": "Chưa có dữ liệu",
     "每行一个RSS地址": "Mỗi dòng một địa chỉ RSS",
     "清理历史记录": "Xóa lịch sử",
     "种子大小(GB)": "Kích thước torrent (GB)",
     "立即运行一次": "Chạy ngay một lần",
+    "类型：{}": "Loại: {}",
     "自定义订阅": "Đăng ký RSS tùy chỉnh",
     "订阅": "Đăng ký theo dõi"
   }

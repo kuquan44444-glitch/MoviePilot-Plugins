@@ -1,4 +1,5 @@
 <script setup>
+import '../i18n.js'
 import BrushFlowWorkbench from './BrushFlowWorkbench.vue'
 
 defineProps({

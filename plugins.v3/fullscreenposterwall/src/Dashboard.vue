@@ -62,6 +62,7 @@
 </template>
 
 <script setup>
+import './i18n.js'
 // Dashboard 组件 — MoviePilot 主页面的仪表板小窗格。
 //
 // 核心改进：

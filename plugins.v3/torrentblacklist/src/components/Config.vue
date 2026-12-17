@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import '../i18n.js'
 import { ref, watch } from 'vue'
 
 const props = withDefaults(defineProps<{ initialConfig?: { enabled?: boolean } }>(), { initialConfig: () => ({}) })

@@ -2,8 +2,10 @@
 
 每个插件目录下的 ``i18n.json`` 以中文原文为键，提供 ``en-US`` 与
 ``vi-VN`` 译文，覆盖插件类 ``plugin_name`` / ``plugin_desc`` 以及源码中
-展示键（label/hint/placeholder/title/text 等）下的中文字符串常量。
-宿主按当前 locale 对表单/页面 JSON 做精确匹配替换，约定见
+展示键（label/hint/placeholder/title/text 等）下的中文字符串常量，
+以及 f-string 动态文案（插值归一化为 ``{}`` 占位符模板）。
+宿主按当前 locale 对表单/页面 JSON 做精确匹配替换，动态模板按
+占位符模式匹配并按序填充，约定见
 docs/Plugin_I18n.md。日志、来源匹配键、配置键与存储值不在提取范围内，
 源码原文保持不变。
 """
@@ -47,6 +49,8 @@ HAN_LITERAL_SOURCES = {
     "光阴之外",
     "S01E22 - 老爷子，我要筑基了",
     "陈张太康、凌振赫、常文涛、万舒心、刘思岑",
+    # 动态模板中的字面聊天命令，用户需原样输入。
+    "⏳ {} 个文件待确认上传，可用 /emos_confirm 传 确认",
 }
 # 与相邻片段拼成完整短语的量词片段，译文为空才不重复（如「第 N 页」）。
 EMPTY_TRANSLATION_SOURCES = {"页"}
@@ -54,22 +58,64 @@ EMPTY_TRANSLATION_SOURCES = {"页"}
 HAN_LITERAL_PREFIXES = ("每一行一个配置，支持以下几种配置方式",)
 
 
-def _const_strings(node: ast.AST) -> list[str]:
-    if isinstance(node, ast.Constant) and isinstance(node.value, str):
-        return [node.value]
-    if isinstance(node, (ast.List, ast.Tuple)):
-        out: list[str] = []
+def _template(node: ast.JoinedStr) -> str:
+    """f-string 归一化为 {} 占位符模板。"""
+    return "".join(
+        str(val.value) if isinstance(val, ast.Constant) else "{}"
+        for val in node.values
+    )
+
+
+def _collect(node: ast.AST, out: set[str]) -> None:
+    """收集展示键表达式中的中文常量与 f-string 模板。
+
+    常量拼接合并为一条；``or``/三元分支逐条收集；``dict.get("键")``
+    的参数是数据键而非展示文案，跳过。
+    """
+    if isinstance(node, ast.Constant):
+        if isinstance(node.value, str) and HAN.search(node.value):
+            out.add(node.value)
+    elif isinstance(node, ast.JoinedStr):
+        s = _template(node)
+        if HAN.search(s):
+            out.add(s)
+    elif isinstance(node, ast.BinOp) and isinstance(node.op, ast.Add):
+        def as_template(n: ast.AST) -> str | None:
+            if isinstance(n, ast.Constant) and isinstance(n.value, str):
+                return n.value
+            if isinstance(n, ast.JoinedStr):
+                return _template(n)
+            if isinstance(n, ast.BinOp) and isinstance(n.op, ast.Add):
+                left, right = as_template(n.left), as_template(n.right)
+                if left is not None and right is not None:
+                    return left + right
+            return None
+
+        merged = as_template(node)
+        if merged is not None:
+            if HAN.search(merged):
+                out.add(merged)
+        else:
+            _collect(node.left, out)
+            _collect(node.right, out)
+    elif isinstance(node, ast.IfExp):
+        _collect(node.body, out)
+        _collect(node.orelse, out)
+    elif isinstance(node, ast.BoolOp):
+        for val in node.values:
+            _collect(val, out)
+    elif isinstance(node, (ast.List, ast.Tuple)):
         for elt in node.elts:
-            out += _const_strings(elt)
-        return out
-    if isinstance(node, ast.BinOp) and isinstance(node.op, ast.Add):
-        left, right = _const_strings(node.left), _const_strings(node.right)
-        if len(left) == 1 and len(right) == 1:
-            return [left[0] + right[0]]
-        return []
-    if isinstance(node, ast.IfExp):
-        return _const_strings(node.body) + _const_strings(node.orelse)
-    return []
+            _collect(elt, out)
+    elif isinstance(node, ast.Call):
+        if isinstance(node.func, ast.Attribute) and node.func.attr in (
+            "get", "pop", "setdefault",
+        ):
+            return
+        for arg in node.args:
+            _collect(arg, out)
+        for kw in node.keywords:
+            _collect(kw.value, out)
 
 
 def _display_strings(plugin_dir: Path) -> set[str]:
@@ -87,9 +133,7 @@ def _display_strings(plugin_dir: Path) -> set[str]:
                     if isinstance(target, ast.Name) and target.id in (
                         "plugin_name", "plugin_desc",
                     ):
-                        found.update(
-                            s for s in _const_strings(node.value) if HAN.search(s)
-                        )
+                        _collect(node.value, found)
             if isinstance(node, ast.Dict):
                 for key_node, value_node in zip(node.keys, node.values):
                     key = (
@@ -99,9 +143,7 @@ def _display_strings(plugin_dir: Path) -> set[str]:
                         else None
                     )
                     if key in DISPLAY_KEYS:
-                        found.update(
-                            s for s in _const_strings(value_node) if HAN.search(s)
-                        )
+                        _collect(value_node, found)
     return found
 
 
@@ -130,6 +172,10 @@ def test_every_v3_plugin_form_strings_have_en_and_vi() -> None:
                     translated.strip()
                     or source in EMPTY_TRANSLATION_SOURCES
                 ), f"{plugin_dir.name} i18n.{locale} 译文为空：{source!r}"
+                assert translated.count("{}") == source.count("{}"), (
+                    f"{plugin_dir.name} i18n.{locale} 占位符数量不一致："
+                    f"{source!r}"
+                )
 
 
 def test_form_translations_have_no_leftover_chinese() -> None:

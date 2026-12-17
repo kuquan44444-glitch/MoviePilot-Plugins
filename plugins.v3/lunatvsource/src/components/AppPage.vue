@@ -1,4 +1,5 @@
 <script setup>
+import '../i18n.js'
 import { computed, onBeforeUnmount, onMounted, ref } from 'vue'
 
 const props = defineProps({

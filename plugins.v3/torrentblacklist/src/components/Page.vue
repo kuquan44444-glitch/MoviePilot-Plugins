@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import '../i18n.js'
 import { computed, onBeforeUnmount, ref, watch } from 'vue'
 import type { Api, HistoryItem, HistoryPage, Rule, RulePage, Site } from '../types'
 import { errorMessage, unwrap } from '../types'

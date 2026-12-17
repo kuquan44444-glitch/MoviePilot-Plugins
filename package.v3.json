@@ -10,7 +10,7 @@
         "labels": "Movies & TV,Calendar,Discover,Dashboard"
       },
       "vi-VN": {
-        "name": "Lịch chiếu phim đơn giản",
+        "name": "Lịch phát hành phim",
         "description": "Xem ngày phát hành bản số, Blu-ray và trên nền tảng chiếu phim Trung Quốc, có thể ghim lên bảng điều khiển trang chủ MoviePilot.",
         "labels": "Phim & TV,Lịch,Khám phá,Bảng điều khiển"
       }
@@ -196,9 +196,9 @@
         "labels": "Scraping,Notifications,Monitoring"
       },
       "vi-VN": {
-        "name": "Giám sát thư mục & cào dữ liệu",
-        "description": "Quét định kỳ các thư mục được giám sát; khi có phim/bộ phim/anime mới sẽ gửi thông báo MoviePilot và tùy chọn cào dữ liệu NFO. Hỗ trợ gắn nhãn danh mục theo thư mục (ưu tiên hơn kết quả nhận diện), tạo mốc nền ở lần quét đầu (phim cũ không gây spam thông báo) và kiểm tra dấu vân tay mtime của cây thư mục (không đổi thì không đọc đĩa, bảo vệ ổ HDD).",
-        "labels": "Cào dữ liệu,Thông báo,Giám sát"
+        "name": "Giám sát thư mục & lấy metadata",
+        "description": "Quét định kỳ các thư mục được giám sát; khi có phim/bộ phim/anime mới sẽ gửi thông báo MoviePilot và tùy chọn lấy metadata NFO. Hỗ trợ gắn nhãn danh mục theo thư mục (ưu tiên hơn kết quả nhận diện), tạo mốc nền ở lần quét đầu (phim cũ không gây spam thông báo) và kiểm tra dấu vân tay mtime của cây thư mục (không đổi thì không đọc đĩa, bảo vệ ổ HDD).",
+        "labels": "Lấy metadata,Thông báo,Giám sát"
       }
     },
     "version": "1.0.4",
@@ -289,8 +289,8 @@
         "labels": "Sites"
       },
       "vi-VN": {
-        "name": "AutoSports tải trận đấu & cào dữ liệu",
-        "description": "Thêm bộ lập chỉ mục trang Sportscult và có thể tự tải trận đấu mới nhất của các đội đã cấu hình, sắp xếp file và cào dữ liệu cơ bản; đồng thời đăng ký nguồn dữ liệu AutoSports để tìm kiếm nhận diện torrent của trang này theo luật trận đấu thể thao. Hãy đọc hướng dẫn cấu hình trước khi dùng: https://github.com/Sinterdial/MoviePilot-Plugins/blob/main/README.md",
+        "name": "AutoSports tải trận đấu & lấy metadata",
+        "description": "Thêm bộ lập chỉ mục trang Sportscult và có thể tự tải trận đấu mới nhất của các đội đã cấu hình, sắp xếp file và lấy metadata cơ bản; đồng thời đăng ký nguồn dữ liệu AutoSports để tìm kiếm nhận diện torrent của trang này theo luật trận đấu thể thao. Hãy đọc hướng dẫn cấu hình trước khi dùng: https://github.com/Sinterdial/MoviePilot-Plugins/blob/main/README.md",
         "labels": "Trang nguồn"
       }
     },
@@ -690,9 +690,9 @@
         "labels": "Scraping"
       },
       "vi-VN": {
-        "name": "Cào nhóm tập TMDB",
-        "description": "Cào thứ tự mùa/tập thực tế từ nhóm tập của TMDB.",
-        "labels": "Cào dữ liệu"
+        "name": "Lấy metadata nhóm tập TMDB",
+        "description": "Lấy thứ tự mùa/tập thực tế từ nhóm tập của TMDB.",
+        "labels": "Lấy metadata"
       }
     },
     "version": "3.2.5",
@@ -875,9 +875,9 @@
         "labels": "Scraping"
       },
       "vi-VN": {
-        "name": "Cào dữ liệu thư viện",
-        "description": "Định kỳ cào dữ liệu thư viện phim để bổ sung thông tin và hình ảnh còn thiếu.",
-        "labels": "Cào dữ liệu"
+        "name": "Lấy metadata thư viện",
+        "description": "Định kỳ lấy metadata thư viện phim để bổ sung thông tin và hình ảnh còn thiếu.",
+        "labels": "Lấy metadata"
       }
     },
     "version": "3.1.2",
@@ -1030,9 +1030,9 @@
         "labels": "Library,Scraping"
       },
       "vi-VN": {
-        "name": "Cào dữ liệu diễn viên & đoàn phim",
-        "description": "Cào ảnh và tên tiếng Trung của diễn viên/đoàn phim.",
-        "labels": "Thư viện,Cào dữ liệu"
+        "name": "Lấy metadata diễn viên & đoàn phim",
+        "description": "Lấy ảnh và tên tiếng Trung của diễn viên/đoàn phim.",
+        "labels": "Thư viện,Lấy metadata"
       }
     },
     "version": "3.1.3",
@@ -1682,7 +1682,7 @@
       },
       "vi-VN": {
         "name": "Dọn file nguồn liên kết",
-        "description": "Dành cho việc dọn thủ công thư mục tải: sau khi bạn tự xóa file nguồn, plugin tự dọn file hard-link tương ứng trong thư viện, file đã cào (dữ liệu, hình ảnh, phụ đề) và bản ghi chuyển file, có trì hoãn xóa để tránh xóa nhầm.",
+        "description": "Dành cho việc dọn thủ công thư mục tải: sau khi bạn tự xóa file nguồn, plugin tự dọn file hard-link tương ứng trong thư viện, file metadata (dữ liệu, hình ảnh, phụ đề) và bản ghi chuyển file, có trì hoãn xóa để tránh xóa nhầm.",
         "labels": "Sắp xếp file,Thư viện"
       }
     },
@@ -2072,7 +2072,7 @@
       "vi-VN": {
         "name": "Thứ tự tập đặc biệt",
         "description": "Khớp chính xác tập giữa TMDb và TVDB, đồng bộ vị trí phát của tập đặc biệt Season 0, hỗ trợ xem trước và sửa file NFO hiện có.",
-        "labels": "Cào dữ liệu,Jellyfin,Tập đặc biệt"
+        "labels": "Lấy metadata,Jellyfin,Tập đặc biệt"
       }
     },
     "version": "3.2.0",

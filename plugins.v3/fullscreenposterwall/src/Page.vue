@@ -156,6 +156,7 @@
 </template>
 
 <script setup>
+import './i18n.js'
 /*
  * 全屏海报墙 — Page 详情组件（Vue 联邦 Page）。
  *

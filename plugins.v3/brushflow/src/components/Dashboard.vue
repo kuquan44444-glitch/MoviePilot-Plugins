@@ -1,4 +1,5 @@
 <script setup>
+import '../i18n.js'
 import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
 import { formatBytes, taskStateMeta, unwrapResponse } from '../utils'
 

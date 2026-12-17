@@ -1,4 +1,5 @@
 <script setup>
+import '../i18n.js'
 import { computed, onMounted, ref, watch } from 'vue'
 
 const DEFAULTS = {

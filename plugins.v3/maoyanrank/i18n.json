@@ -9,6 +9,8 @@
     "执行周期": "Run schedule",
     "无海报": "No poster",
     "暂无订阅历史": "No subscription history yet",
+    "未命名": "Unnamed",
+    "本页 {} 条": "{} records on this page",
     "榜单条数": "Chart item count",
     "清理历史记录": "Clear history",
     "爱奇艺榜单条数": "iQIYI chart item count",
@@ -19,6 +21,7 @@
     "电视剧热度榜单": "TV series popularity chart",
     "监控猫眼数据，自动添加订阅。": "Watches Maoyan data and auto-adds subscriptions.",
     "立即运行一次": "Run once now",
+    "第 {} / {} 页": "Page {} / {}",
     "综艺热度榜单": "Variety show popularity chart",
     "网剧热度榜单": "Web series popularity chart",
     "网络电影榜单": "Web movie chart",
@@ -26,6 +29,7 @@
     "腾讯热门订阅": "Tencent trending subscription",
     "芒果榜单条数": "Mango chart item count",
     "芒果热门订阅": "Mango trending subscription",
+    "订阅时间：{}": "Subscription time: {}",
     "订阅类型": "Subscription type"
   },
   "vi-VN": {
@@ -38,6 +42,8 @@
     "执行周期": "Chu kỳ chạy",
     "无海报": "Không có poster",
     "暂无订阅历史": "Chưa có lịch sử đăng ký theo dõi",
+    "未命名": "Chưa đặt tên",
+    "本页 {} 条": "Trang này {} bản ghi",
     "榜单条数": "Số mục bảng xếp hạng",
     "清理历史记录": "Xóa lịch sử",
     "爱奇艺榜单条数": "Số mục bảng xếp hạng iQIYI",
@@ -48,6 +54,7 @@
     "电视剧热度榜单": "Bảng độ nóng phim truyền hình",
     "监控猫眼数据，自动添加订阅。": "Theo dõi dữ liệu Maoyan và tự thêm đăng ký theo dõi.",
     "立即运行一次": "Chạy ngay một lần",
+    "第 {} / {} 页": "Trang {} / {}",
     "综艺热度榜单": "Bảng độ nóng tạp kỹ",
     "网剧热度榜单": "Bảng độ nóng phim mạng",
     "网络电影榜单": "Bảng xếp hạng phim mạng",
@@ -55,6 +62,7 @@
     "腾讯热门订阅": "Đăng ký theo dõi thịnh hành Tencent",
     "芒果榜单条数": "Số mục bảng xếp hạng Mango",
     "芒果热门订阅": "Đăng ký theo dõi thịnh hành Mango",
+    "订阅时间：{}": "Thời gian đăng ký theo dõi: {}",
     "订阅类型": "Loại đăng ký theo dõi"
   }
 }

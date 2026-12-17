@@ -1,4 +1,5 @@
 <script setup>
+import '../i18n.js'
 import { computed, onMounted, onUnmounted, ref } from 'vue'
 import Watched from './Watched.vue'
 

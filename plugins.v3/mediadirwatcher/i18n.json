@@ -22,7 +22,7 @@
     "通知接收用户ID(留空=默认)": "Notification recipient user ID (blank = default)"
   },
   "vi-VN": {
-    "写入NFO刮削(生成元数据文件)": "Ghi cào dữ liệu NFO (tạo file metadata)",
+    "写入NFO刮削(生成元数据文件)": "Ghi metadata NFO (tạo file metadata)",
     "启用插件": "Bật plugin",
     "媒体类型(辅助识别)": "Loại media (hỗ trợ nhận diện)",
     "扫描间隔(分钟)": "Khoảng quét (phút)",
@@ -31,8 +31,8 @@
     "电影": "Phim lẻ",
     "电视剧": "Phim truyền hình",
     "监控目录(每行一个，容器内能访问到的路径)": "Thư mục giám sát (mỗi dòng một thư mục, đường dẫn truy cập được trong container)",
-    "监控飞牛NAS指定目录，发现新增电影/电视剧后通过MP通知并刮削元数据(TMDB/豆瓣)。": "Giám sát thư mục chỉ định trên NAS fnOS, phát hiện phim lẻ/phim truyền hình mới sẽ thông báo qua MP và cào metadata (TMDB/Douban).",
-    "目录新增监控刮削": "Giám sát thư mục & cào dữ liệu",
+    "监控飞牛NAS指定目录，发现新增电影/电视剧后通过MP通知并刮削元数据(TMDB/豆瓣)。": "Giám sát thư mục chỉ định trên NAS fnOS, phát hiện phim lẻ/phim truyền hình mới sẽ thông báo qua MP và lấy metadata (TMDB/Douban).",
+    "目录新增监控刮削": "Giám sát thư mục & lấy metadata",
     "立即扫描监控目录，发现并处理新增媒体": "Quét ngay thư mục giám sát, phát hiện và xử lý media mới",
     "立即运行一次": "Chạy ngay một lần",
     "自动识别": "Tự nhận diện",

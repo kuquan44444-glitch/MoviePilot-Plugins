@@ -2,14 +2,14 @@ const currentImports = {};
       const exportSet = new Set(['Module', '__esModule', 'default', '_export_sfc']);
       let moduleMap = {
 "./Page":()=>{
-      dynamicLoadingCss(["__federation_expose_Page-CPnDOnou.css","__federation_expose_AppPage-CzKyIxyE.css"], false, './Page');
-      return __federation_import('./__federation_expose_Page-Dyr3_-Lb.js').then(module =>Object.keys(module).every(item => exportSet.has(item)) ? () => module.default : () => module)},
+      dynamicLoadingCss(["__federation_expose_Page-Lo1AiF_6.css","__federation_expose_AppPage-rRPFB6Ic.css"], false, './Page');
+      return __federation_import('./__federation_expose_Page-DZW3H2t0.js').then(module =>Object.keys(module).every(item => exportSet.has(item)) ? () => module.default : () => module)},
 "./Config":()=>{
-      dynamicLoadingCss(["__federation_expose_Config-BGewiI22.css"], false, './Config');
-      return __federation_import('./__federation_expose_Config-DNf_uf8e.js').then(module =>Object.keys(module).every(item => exportSet.has(item)) ? () => module.default : () => module)},
+      dynamicLoadingCss(["__federation_expose_Config-B1-HzTa5.css"], false, './Config');
+      return __federation_import('./__federation_expose_Config-DIpO_l83.js').then(module =>Object.keys(module).every(item => exportSet.has(item)) ? () => module.default : () => module)},
 "./AppPage":()=>{
-      dynamicLoadingCss(["__federation_expose_AppPage-CzKyIxyE.css"], false, './AppPage');
-      return __federation_import('./__federation_expose_AppPage-WhAA0SKT.js').then(module =>Object.keys(module).every(item => exportSet.has(item)) ? () => module.default : () => module)},};
+      dynamicLoadingCss(["__federation_expose_AppPage-rRPFB6Ic.css"], false, './AppPage');
+      return __federation_import('./__federation_expose_AppPage-BFi-lgq8.js').then(module =>Object.keys(module).every(item => exportSet.has(item)) ? () => module.default : () => module)},};
       const seen = {};
       const dynamicLoadingCss = (cssFilePaths, dontAppendStylesToHead, exposeItemName) => {
         const metaUrl = import.meta.url;

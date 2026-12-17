@@ -1,4 +1,5 @@
 <script setup>
+import '../i18n.js'
 import { ref, watch } from 'vue'
 
 const props = defineProps({

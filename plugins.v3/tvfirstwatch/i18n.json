@@ -1,11 +1,13 @@
 {
   "en-US": {
+    " | 共 {} 条记录": " | {} records in total",
     "RSS 地址": "RSS URL",
     "下载时间": "Download time",
     "仅下载集号≤最大集号的电视剧，自动跳过Complete/全集。单集上限：超过此大小的种子将跳过(防合集)。空间上限：超出将停止下载，0表示不限制。": "Only downloads TV episodes numbered at or below the max episode, skipping Complete/full-season packs. Per-episode cap: torrents larger than this are skipped (anti-pack). Space cap: downloads stop beyond it, 0 means unlimited.",
     "剧名": "Series title",
     "大小": "Size",
     "定时抓取 RSS, 只下载剧集前 N 集（首播试看），防重复推送。": "Periodically fetches RSS and downloads only the first N episodes (premiere preview), preventing duplicate pushes.",
+    "已用空间: {} GB": "Used space: {} GB",
     "暂无下载记录": "No download history yet",
     "来源": "Source",
     "每行一个地址，格式：\nhttps://site/rss?passkey=xxx\n# 需要Cookie：https://site/rss|Cookie: uid=1; pass=abc": "One URL per line, format:\nhttps://site/rss?passkey=xxx\n# Cookie required: https://site/rss|Cookie: uid=1; pass=abc",
@@ -15,12 +17,14 @@
     "首播试看立即检查": "Premiere preview check now"
   },
   "vi-VN": {
+    " | 共 {} 条记录": " | tổng {} bản ghi",
     "RSS 地址": "Địa chỉ RSS",
     "下载时间": "Thời gian tải",
     "仅下载集号≤最大集号的电视剧，自动跳过Complete/全集。单集上限：超过此大小的种子将跳过(防合集)。空间上限：超出将停止下载，0表示不限制。": "Chỉ tải tập phim truyền hình có số tập ≤ số tập tối đa, tự bỏ qua bản Complete/trọn bộ. Giới hạn mỗi tập: torrent lớn hơn sẽ bị bỏ qua (chống gói trọn bộ). Giới hạn dung lượng: vượt quá sẽ dừng tải, 0 là không giới hạn.",
     "剧名": "Tên phim bộ",
     "大小": "Kích thước",
     "定时抓取 RSS, 只下载剧集前 N 集（首播试看），防重复推送。": "Định kỳ lấy RSS, chỉ tải N tập đầu của phim bộ (xem thử tập đầu), chống đẩy trùng.",
+    "已用空间: {} GB": "Không gian đã dùng: {} GB",
     "暂无下载记录": "Chưa có lịch sử tải",
     "来源": "Nguồn",
     "每行一个地址，格式：\nhttps://site/rss?passkey=xxx\n# 需要Cookie：https://site/rss|Cookie: uid=1; pass=abc": "Mỗi dòng một địa chỉ, định dạng:\nhttps://site/rss?passkey=xxx\n# Cần Cookie: https://site/rss|Cookie: uid=1; pass=abc",

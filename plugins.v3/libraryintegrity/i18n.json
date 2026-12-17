@@ -4,9 +4,12 @@
     "AI 摘要": "AI summary",
     "Emby 媒体库名称": "Emby library name",
     "Emby 服务器": "Emby server",
+    "上次扫描 {}，耗时 {} 秒；{}，{} 个媒体库，{} 部剧 / {} 个单集条目 / {} 部电影；读取 NFO {} 个，TMDB 查询 {} 次，新读取媒体信息 {} 个，AI 调用 {} 次": "Last scan {}, took {} s; {}, {} libraries, {} shows / {} episode items / {} movies; read {} NFOs, {} TMDB queries, {} newly read media info items, {} AI calls",
+    "仅显示前 {} 条，共 {} 条；完整数据可调用插件 /report 接口获取。": "Showing only the first {} of {} records; full data is available via the plugin /report API.",
     "发布组/字幕组差异只作提示；未知取值不参与比较": "Release-group/subtitle-group differences are hints only; unknown values are excluded from comparison",
     "媒体": "Media",
     "定时扫描周期": "Scheduled scan interval",
+    "已按忽略规则隐藏 {} 条问题，可在配置页的「忽略规则」中恢复。": "{} issues hidden by ignore rules; restore them under “Ignore rules” on the configuration page.",
     "影视库完整性检查": "Library Integrity Check",
     "忽略": "Ignore",
     "按标准 crontab 解析，星期 0 和 7 都表示周日": "Parsed as standard crontab; weekday 0 and 7 both mean Sunday",
@@ -14,6 +17,7 @@
     "插件只读取 Emby、本地目录、NFO 与 TMDB 数据并生成报告，不修改、不删除任何文件，也不会自动订阅。缺集只与 TMDB 已播出的集比较；无法确定 TMDB ID 或 TMDB 查询失败的剧集归入「无法核对」，不视为完整。忽略规则格式为 [类型@]tmdb:ID[:S季[E集]]，类型可选 missing、version、duplicate、conflict、unchecked、suggestion。": "The plugin only reads Emby, local folders, NFO and TMDB data to generate a report; it never modifies or deletes files and never auto-subscribes. Missing episodes are compared only against episodes already aired on TMDB; series whose TMDB ID cannot be determined or whose TMDB lookup fails go to \"Unchecked\" and are not treated as complete. Ignore rule format: [type@]tmdb:ID[:Sseason[Eepisode]], type may be missing, version, duplicate, conflict, unchecked or suggestion.",
     "操作": "Action",
     "检查剧集缺集、同季版本不一致与多文件，支持 Emby 与本地目录（含 strm、NFO、媒体信息），可选 AI 建议，只生成报告不改动文件。": "Checks for missing episodes, inconsistent versions within a season and duplicate files, supporting Emby and local folders (including strm, NFO and media info), with optional AI suggestions; report-only, never modifies files.",
+    "正在扫描：{}": "Scanning: {}",
     "没有发现问题。": "No issues found.",
     "版本比较维度": "Version comparison dimensions",
     "留空表示全部已启用的 Emby 服务器": "Blank means all enabled Emby servers",
@@ -23,16 +27,20 @@
     "还没有扫描报告，点击「立即扫描」或等待定时扫描。": "No scan report yet; click \"Scan now\" or wait for the scheduled scan.",
     "采纳": "Accept",
     "问题": "Issue",
-    "问题数量超过上限，报告已截断。可添加忽略规则或缩小扫描的媒体库范围。": "Issue count exceeds the cap; the report is truncated. Add ignore rules or narrow the scanned library scope."
+    "问题数量超过上限，报告已截断。可添加忽略规则或缩小扫描的媒体库范围。": "Issue count exceeds the cap; the report is truncated. Add ignore rules or narrow the scanned library scope.",
+    "（另有 {} 项沿用上次结果）": "({} more items reuse the last result)"
   },
   "vi-VN": {
     "5 位 cron 表达式，留空不定时": "Biểu thức cron 5 trường; để trống nếu không hẹn giờ",
     "AI 摘要": "Tóm tắt AI",
     "Emby 媒体库名称": "Tên thư viện Emby",
     "Emby 服务器": "Máy chủ Emby",
+    "上次扫描 {}，耗时 {} 秒；{}，{} 个媒体库，{} 部剧 / {} 个单集条目 / {} 部电影；读取 NFO {} 个，TMDB 查询 {} 次，新读取媒体信息 {} 个，AI 调用 {} 次": "Quét lần trước {}, tốn {} giây; {}, {} thư viện, {} phim bộ / {} mục tập lẻ / {} phim lẻ; đọc {} NFO, truy vấn TMDB {} lần, đọc mới thông tin media {} mục, gọi AI {} lần",
+    "仅显示前 {} 条，共 {} 条；完整数据可调用插件 /report 接口获取。": "Chỉ hiện {} bản ghi đầu, tổng {} bản ghi; dữ liệu đầy đủ lấy qua giao diện /report của plugin.",
     "发布组/字幕组差异只作提示；未知取值不参与比较": "Khác biệt nhóm phát hành/nhóm phụ đề chỉ để gợi ý; giá trị không rõ không tham gia so sánh",
     "媒体": "Media",
     "定时扫描周期": "Chu kỳ quét định kỳ",
+    "已按忽略规则隐藏 {} 条问题，可在配置页的「忽略规则」中恢复。": "Đã ẩn {} vấn đề theo quy tắc bỏ qua, khôi phục trong “Quy tắc bỏ qua” ở trang cấu hình.",
     "影视库完整性检查": "Kiểm tra toàn vẹn thư viện",
     "忽略": "Bỏ qua",
     "按标准 crontab 解析，星期 0 和 7 都表示周日": "Phân tích theo crontab chuẩn, thứ 0 và 7 đều là Chủ nhật",
@@ -40,6 +48,7 @@
     "插件只读取 Emby、本地目录、NFO 与 TMDB 数据并生成报告，不修改、不删除任何文件，也不会自动订阅。缺集只与 TMDB 已播出的集比较；无法确定 TMDB ID 或 TMDB 查询失败的剧集归入「无法核对」，不视为完整。忽略规则格式为 [类型@]tmdb:ID[:S季[E集]]，类型可选 missing、version、duplicate、conflict、unchecked、suggestion。": "Plugin chỉ đọc dữ liệu Emby, thư mục cục bộ, NFO và TMDB để tạo báo cáo, không sửa, không xóa file nào, cũng không tự đăng ký theo dõi. Tập thiếu chỉ so với tập TMDB đã phát; phim bộ không xác định được ID TMDB hoặc tra TMDB thất bại xếp vào \"Không kiểm tra được\", không coi là đầy đủ. Định dạng quy tắc bỏ qua: [loại@]tmdb:ID[:Smùa[Etập]], loại có thể là missing, version, duplicate, conflict, unchecked, suggestion.",
     "操作": "Thao tác",
     "检查剧集缺集、同季版本不一致与多文件，支持 Emby 与本地目录（含 strm、NFO、媒体信息），可选 AI 建议，只生成报告不改动文件。": "Kiểm tra tập bị thiếu, phiên bản không nhất quán trong cùng mùa và file trùng, hỗ trợ Emby và thư mục cục bộ (gồm strm, NFO, thông tin phim), tùy chọn gợi ý AI; chỉ tạo báo cáo, không sửa file.",
+    "正在扫描：{}": "Đang quét: {}",
     "没有发现问题。": "Không phát hiện vấn đề.",
     "版本比较维度": "Chiều so sánh phiên bản",
     "留空表示全部已启用的 Emby 服务器": "Để trống nghĩa là mọi máy chủ Emby đang bật",
@@ -49,6 +58,7 @@
     "还没有扫描报告，点击「立即扫描」或等待定时扫描。": "Chưa có báo cáo quét, bấm \"Quét ngay\" hoặc chờ quét định kỳ.",
     "采纳": "Chấp nhận",
     "问题": "Vấn đề",
-    "问题数量超过上限，报告已截断。可添加忽略规则或缩小扫描的媒体库范围。": "Số vấn đề vượt giới hạn, báo cáo đã cắt ngắn. Có thể thêm quy tắc bỏ qua hoặc thu hẹp phạm vi thư viện quét."
+    "问题数量超过上限，报告已截断。可添加忽略规则或缩小扫描的媒体库范围。": "Số vấn đề vượt giới hạn, báo cáo đã cắt ngắn. Có thể thêm quy tắc bỏ qua hoặc thu hẹp phạm vi thư viện quét.",
+    "（另有 {} 项沿用上次结果）": "(còn {} mục dùng lại kết quả lần trước)"
   }
 }

@@ -1,4 +1,5 @@
 <script setup>
+import '../i18n.js'
 import { reactive } from 'vue'
 
 const props = defineProps({

@@ -38,7 +38,7 @@
     "用户标记": "Đánh dấu người dùng",
     "登录失败": "Đăng nhập thất bại",
     "登录成功": "Đăng nhập thành công",
-    "请在整理刮削设置中写入媒体数据源（media_source）和媒体ID（media_id），以保证聚合准确性。": "Hãy ghi nguồn dữ liệu media (media_source) và ID media (media_id) trong cài đặt sắp xếp cào dữ liệu, để bảo đảm độ chính xác gom nhóm.",
+    "请在整理刮削设置中写入媒体数据源（media_source）和媒体ID（media_id），以保证聚合准确性。": "Hãy ghi nguồn dữ liệu media (media_source) và ID media (media_id) trong cài đặt sắp xếp và lấy metadata, để bảo đảm độ chính xác gom nhóm.",
     "需要设置媒体服务器Webhook，回调相对路径为 /api/v1/webhook?token=API_TOKEN&source=媒体服务器名（3001端口），其中 API_TOKEN 为设置的 API_TOKEN。": "Cần cài Webhook máy chủ media, đường dẫn tương đối gọi lại là /api/v1/webhook?token=API_TOKEN&source=<tên máy chủ media> (cổng 3001), trong đó API_TOKEN là API_TOKEN đã cài."
   }
 }

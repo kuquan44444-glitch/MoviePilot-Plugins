@@ -5,9 +5,11 @@
     "不选则统计全部已启用下载器": "Leave unselected to count all enabled downloaders",
     "做种/辅种趋势（最近 7 天）": "Seeding / cross-seeding trend (last 7 days)",
     "做种数 Top 12": "Top 12 by seeding count",
+    "共 {} 个站点 ｜ 统计时间 {}": "{} sites in total | Statistics time {}",
     "关闭时只统计当前配置的站点": "When off, only counts currently configured sites",
     "刷新间隔(分钟)": "Refresh interval (minutes)",
     "只读插件：统计在后台线程定时计算并缓存，页面/仪表板读缓存秒出。账户信息取自 MoviePilot 站点数据（上传/下载/分享率/等级/魔力）。「时魔*」优先用插件自建的魔力快照估算（0.5~12 小时窗口），首次运行回退到站点数据的日级快照（标记为粗估），非站点官方数值。保存配置后会立即重新统计一次。": "Read-only plugin: statistics are computed on a schedule in a background thread and cached, so pages/dashboard load instantly from cache. Account info comes from MoviePilot site data (upload/download/ratio/level/bonus). \"Hourly bonus*\" is estimated from the plugin’s own bonus snapshots (0.5–12 hour window) when available, falling back to daily site-data snapshots on first run (marked as rough estimates); these are not official site figures. Saving the config recomputes statistics immediately.",
+    "各站点明细（统计时间：{}）": "Per-site details (statistics time: {})",
     "合计包含已删除站点": "Totals include deleted sites",
     "启用插件": "Enable plugin",
     "按 tracker 汇总各站点做种/辅种数量与做种体积，合并站点账户信息（上传/下载/分享率/等级/魔力/时魔估算），并给出数据过期与零做种告警。": "Aggregates per-site seeding/cross-seeding counts and seeding volume by tracker, merges site account info (upload/download/ratio/level/bonus/estimated hourly bonus), and warns on stale data and zero seeding.",
@@ -25,7 +27,9 @@
     "统计的下载器": "Downloaders to count",
     "辅种 = 带「辅种」标签且正在做种的任务；辅种暂停单列。时魔* = 插件自建魔力快照增量 ÷ 时间（粗估标记为日级快照回退，非站点官方数值）；效率* = 每小时魔力 / 做种体积(TB)。": "Cross-seeding = tasks with the cross-seed tag that are seeding; paused cross-seeds are listed separately. Hourly bonus* = plugin bonus-snapshot delta ÷ time (rough estimates marked as daily-snapshot fallback, not official site figures); Efficiency* = hourly bonus / seeding size (TB).",
     "辅种占比": "Cross-seeding share",
-    "辅种（做种中）": "Cross-seeding (seeding)"
+    "辅种（做种中）": "Cross-seeding (seeding)",
+    "首次统计进行中，稍后自动刷新": "First statistics run in progress; auto-refreshing shortly",
+    "首次统计进行中，请稍等十几秒后重新打开本页面。": "First statistics run in progress; wait a dozen seconds and reopen this page."
   },
   "vi-VN": {
     "bgp.technology=BGP\npt.example.com=示例站": "bgp.technology=BGP\npt.example.com=TrangMau",
@@ -33,9 +37,11 @@
     "不选则统计全部已启用下载器": "Không chọn thì thống kê mọi trình tải đang bật",
     "做种/辅种趋势（最近 7 天）": "Xu hướng seed / seed phụ (7 ngày gần nhất)",
     "做种数 Top 12": "Top 12 theo số lượng seed",
+    "共 {} 个站点 ｜ 统计时间 {}": "Tổng {} trang nguồn ｜ Thời gian thống kê {}",
     "关闭时只统计当前配置的站点": "Khi tắt chỉ thống kê các trang đang cấu hình",
     "刷新间隔(分钟)": "Khoảng làm mới (phút)",
     "只读插件：统计在后台线程定时计算并缓存，页面/仪表板读缓存秒出。账户信息取自 MoviePilot 站点数据（上传/下载/分享率/等级/魔力）。「时魔*」优先用插件自建的魔力快照估算（0.5~12 小时窗口），首次运行回退到站点数据的日级快照（标记为粗估），非站点官方数值。保存配置后会立即重新统计一次。": "Plugin chỉ đọc: thống kê được tính định kỳ ở luồng nền và lưu đệm, trang/bảng điều khiển đọc đệm nên hiện ngay. Thông tin tài khoản lấy từ dữ liệu trang nguồn của MoviePilot (tải lên/tải xuống/tỉ lệ chia sẻ/cấp độ/điểm thưởng). \"Điểm thưởng theo giờ*\" ưu tiên ước tính từ ảnh chụp điểm thưởng của plugin (cửa sổ 0,5–12 giờ), lần đầu chạy dự phòng bằng ảnh chụp theo ngày của dữ liệu trang (đánh dấu ước tính thô), không phải số chính thức của trang. Lưu cấu hình sẽ thống kê lại ngay một lần.",
+    "各站点明细（统计时间：{}）": "Chi tiết từng trang nguồn (thời gian thống kê: {})",
     "合计包含已删除站点": "Tổng gồm cả trang đã xóa",
     "启用插件": "Bật plugin",
     "按 tracker 汇总各站点做种/辅种数量与做种体积，合并站点账户信息（上传/下载/分享率/等级/魔力/时魔估算），并给出数据过期与零做种告警。": "Tổng hợp số lượng seed/seed chéo và dung lượng seed của từng trang theo tracker, gộp thông tin tài khoản trang nguồn (tải lên/tải xuống/tỷ lệ/cấp bậc/điểm thưởng/ước tính điểm theo giờ), cảnh báo dữ liệu cũ và không còn seed.",
@@ -53,6 +59,8 @@
     "统计的下载器": "Trình tải thống kê",
     "辅种 = 带「辅种」标签且正在做种的任务；辅种暂停单列。时魔* = 插件自建魔力快照增量 ÷ 时间（粗估标记为日级快照回退，非站点官方数值）；效率* = 每小时魔力 / 做种体积(TB)。": "Seed phụ = tác vụ có nhãn seed phụ và đang seed; seed phụ tạm dừng liệt kê riêng. Điểm thưởng theo giờ* = chênh lệch ảnh chụp điểm thưởng của plugin ÷ thời gian (ước tính thô đánh dấu dự phòng ảnh chụp theo ngày, không phải số chính thức của trang); Hiệu suất* = điểm thưởng mỗi giờ / dung lượng seed (TB).",
     "辅种占比": "Tỉ lệ seed phụ",
-    "辅种（做种中）": "Seed phụ (đang seed)"
+    "辅种（做种中）": "Seed phụ (đang seed)",
+    "首次统计进行中，稍后自动刷新": "Thống kê lần đầu đang tiến hành, lát nữa tự làm mới",
+    "首次统计进行中，请稍等十几秒后重新打开本页面。": "Thống kê lần đầu đang tiến hành, chờ hơn mười giây rồi mở lại trang này."
   }
 }

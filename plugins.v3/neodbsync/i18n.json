@@ -9,10 +9,12 @@
     "同步天数": "Sync days",
     "启用插件": "Enable plugin",
     "执行周期": "Run schedule",
+    "时间：{}": "Time: {}",
     "暂无数据": "No data yet",
     "清理历史记录": "Clear history",
     "用户 Token 列表": "User token list",
     "立即运行一次": "Run once now",
+    "类型：{}": "Type: {}",
     "获取 NeoDB Token 的方法请见：https://www.eallion.com/neodb_token/": "How to get a NeoDB Token: https://www.eallion.com/neodb_token/"
   },
   "vi-VN": {
@@ -25,10 +27,12 @@
     "同步天数": "Số ngày đồng bộ",
     "启用插件": "Bật plugin",
     "执行周期": "Chu kỳ chạy",
+    "时间：{}": "Thời gian: {}",
     "暂无数据": "Chưa có dữ liệu",
     "清理历史记录": "Xóa lịch sử",
     "用户 Token 列表": "Danh sách token người dùng",
     "立即运行一次": "Chạy ngay một lần",
+    "类型：{}": "Loại: {}",
     "获取 NeoDB Token 的方法请见：https://www.eallion.com/neodb_token/": "Cách lấy Token NeoDB xem tại: https://www.eallion.com/neodb_token/"
   }
 }

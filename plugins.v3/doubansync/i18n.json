@@ -9,10 +9,13 @@
     "执行周期": "Run schedule",
     "搜索下载": "Search and download",
     "搜索下载开启后，会优先按订阅优先级规则组搜索过滤下载，搜索站点为设置的订阅站点，下载失败/无资源/剧集不完整时仍会添加订阅": "With search-download on, it first searches and filters downloads by the subscription priority rule group on the configured subscription sites; if the download fails, no resource is found, or episodes are incomplete, a subscription is still added",
+    "操作：{}": "Action: {}",
+    "时间：{}": "Time: {}",
     "暂无数据": "No data yet",
     "清理历史记录": "Clear history",
     "用户列表": "User list",
     "立即运行一次": "Run once now",
+    "类型：{}": "Type: {}",
     "豆瓣想看": "Douban Want-to-Watch",
     "豆瓣用户ID，多个用英文逗号分隔": "Douban user IDs, separated by commas"
   },
@@ -26,10 +29,13 @@
     "执行周期": "Chu kỳ chạy",
     "搜索下载": "Tìm kiếm và tải",
     "搜索下载开启后，会优先按订阅优先级规则组搜索过滤下载，搜索站点为设置的订阅站点，下载失败/无资源/剧集不完整时仍会添加订阅": "Bật tìm kiếm tải sẽ ưu tiên tìm và lọc tải theo nhóm quy tắc ưu tiên đăng ký theo dõi, trang tìm kiếm là trang đăng ký đã cài; tải thất bại/không có tài nguyên/tập chưa đủ vẫn thêm đăng ký theo dõi",
+    "操作：{}": "Thao tác: {}",
+    "时间：{}": "Thời gian: {}",
     "暂无数据": "Chưa có dữ liệu",
     "清理历史记录": "Xóa lịch sử",
     "用户列表": "Danh sách người dùng",
     "立即运行一次": "Chạy ngay một lần",
+    "类型：{}": "Loại: {}",
     "豆瓣想看": "Douban muốn xem",
     "豆瓣用户ID，多个用英文逗号分隔": "ID người dùng Douban, nhiều ID cách nhau bằng dấu phẩy"
   }

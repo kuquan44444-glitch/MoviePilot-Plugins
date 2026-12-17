@@ -184,6 +184,7 @@
 </template>
 
 <script setup>
+import './i18n.js'
 // 参考 MoviePilot-Plugins 官方 agenttokens 的 Config.vue 写法：
 // 保存完全交给宿主前端（emit('save', cfg)），宿主会用 api.put('plugin/{id}', cfg)
 // 持久化。在 baseURL='api/v1/' 的 axios 下，绝对不能在组件里写 'api/v1/plugin/...'，
