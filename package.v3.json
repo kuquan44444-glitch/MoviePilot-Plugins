@@ -105,13 +105,14 @@
         "labels": "Tải xuống,Lọc"
       }
     },
-    "version": "1.0.0",
+    "version": "1.0.1",
     "icon": "Moviepilot_A.png",
     "author": "cwd0204",
     "level": 1,
     "release": true,
     "system_version": ">=3.2.3",
     "history": {
+      "v1.0.1": "插件界面文案新增 en-US / vi-VN 多语言资源（i18n.json）。",
       "v1.0.0": "新增永久关键词、站点及历史同站同名规则，支持管理页面与资源选择、下载前拦截。"
     }
   },
@@ -230,13 +231,14 @@
         "labels": "Âm nhạc,Sắp xếp,Tải xuống"
       }
     },
-    "version": "1.0.0",
+    "version": "1.0.1",
     "icon": "https://raw.githubusercontent.com/jxxghp/MoviePilot-Plugins/main/icons/163music_A.png",
     "author": "buaapyj",
     "level": 2,
     "release": true,
     "system_version": ">=3.1.2",
     "history": {
+      "v1.0.1": "插件界面文案新增 en-US / vi-VN 多语言资源（i18n.json）。",
       "v1.0.0": "新增大合集单资源下载、缺失作品补全、私密候选校验、任务记录及只读资源命名预览。"
     }
   },
@@ -444,13 +446,14 @@
         "labels": "Cày lưu lượng,Bảng điều khiển"
       }
     },
-    "version": "6.1.8",
+    "version": "6.1.9",
     "icon": "brush-flow.png",
     "author": "jxxghp,InfinityPacer,Seed680",
     "level": 2,
     "release": true,
     "system_version": ">=3.0.0",
     "history": {
+      "v6.1.9": "插件界面文案新增 en-US / vi-VN 多语言资源（i18n.json）。",
       "v6.1.8": "开启删除促销过期的未完成下载后，未获取到促销截止时间的种子会在日志中提示并跳过，便于定位该项未生效的原因。",
       "v6.1.7": "修复单任务动态删种在候选为空时可能误删任务范围外的种子，兜底清理仅处理本轮允许删除的种子。",
       "v6.1.6": "修复间接下载接口以 HTTP 200 返回错误 JSON 时被误传给下载器，并对失败候选退避至次日。",
@@ -535,7 +538,7 @@
         "labels": "Sắp xếp file"
       }
     },
-    "version": "2.0.10",
+    "version": "2.0.11",
     "icon": "https://raw.githubusercontent.com/jxxghp/MoviePilot-Plugins/main/icons/courseorganizer.png",
     "author": "OneBigMoon",
     "project_url": "https://github.com/OneBigMoon/moviepilot-v2-course-organizer",
@@ -543,6 +546,7 @@
     "release": true,
     "system_version": ">=3.0.0",
     "history": {
+      "v2.0.11": "插件界面文案新增 en-US / vi-VN 多语言资源（i18n.json）。",
       "v2.0.10": "目录改为插件独立维护的可增删下载目录和归档目录列表，支持多下载目录、多归档目录并兼容旧配置。",
       "v2.0.9": "修复插件主图使用相对路径时显示为默认拼图的问题。",
       "v2.0.8": "修复插件图标和作者头像地址；自动检测来源目录的 MoviePilot 监控冲突，冲突时强制保持安全预览并禁止自动整理。",
@@ -1130,7 +1134,7 @@
         "labels": "Đăng ký theo dõi,Apple CMS,m3u8,Tải xuống,Thư viện"
       }
     },
-    "version": "0.4.82",
+    "version": "0.4.83",
     "icon": "https://raw.githubusercontent.com/OneBigMoon/moviepilot-v3-lunatv-source/master/icons/lunatvsource.png",
     "author": "OneBigMoon",
     "project_url": "https://github.com/OneBigMoon/moviepilot-v3-lunatv-source",
@@ -1138,6 +1142,7 @@
     "release": true,
     "system_version": ">=3.0.0",
     "history": {
+      "v0.4.83": "插件界面文案新增 en-US / vi-VN 多语言资源（i18n.json）。",
       "0.4.82": "修复 MoviePilot V3 分类协议兼容：保留 CMS 类型、分类标签及分类事实，贯通媒体、下载任务和历史记录。",
       "0.4.81": "修复 MoviePilot 原生下载页失败任务恢复：失败任务重新入队前清空旧进度、错误信息和已下载字节，电影与电视剧均可从失败状态重新开始下载。",
       "0.4.80": "修复同一媒体资产内嵌广告在分辨率探测不可用时仍进入成品：识别高置信度分片序号插入并在 N_m3u8DL-RE 前跳过广告分片；保留普通连续分片和不确定场景的安全策略。",
@@ -1449,12 +1454,13 @@
         "labels": "Trang nguồn,Tải xuống"
       }
     },
-    "version": "2.0.0",
+    "version": "2.0.1",
     "icon": "hrblocker.png",
     "author": "ltdstudio",
     "level": 1,
     "system_version": ">=3.0.0",
     "history": {
+      "v2.0.1": "插件界面文案新增 en-US / vi-VN 多语言资源（i18n.json）。",
       "v2.0.0": "V3 专用版本：迁移至稳定 SDK（app.sdk.*），适配 V3 插件体系；功能与 V2 端 1.3.0 对齐",
       "v1.3.0": "屏蔽记录按类型分类（显示拦截/订阅拦截/资源选择/下载拦截），弹窗顶部分类筛选条；搜索显示过滤也写入记录（同标题去重防刷屏）",
       "v1.2.0": "搜索结果列表直接过滤H&R种子（显示层也不出现）；记录显示 X/100；屏蔽记录弹窗新增「清除记录」功能",
@@ -1481,13 +1487,14 @@
         "labels": "Hiển thị phim"
       }
     },
-    "version": "2.0.0",
+    "version": "2.0.1",
     "icon": "https://raw.githubusercontent.com/ltdstudio/posterwall/main/icons/fullscreenposterwall.png",
     "author": "ltdstudio",
     "level": 1,
     "release": true,
     "system_version": ">=3.0.0",
     "history": {
+      "v2.0.1": "插件界面文案新增 en-US / vi-VN 多语言资源（i18n.json）。",
       "v2.0.0": "V3 专用版本：迁移至稳定 SDK（app.sdk.*），适配 V3 插件体系；功能与 V2 端 1.15.11 对齐",
       "v1.15.11": "插件页/配置页右上角新增关闭按钮；效果卡片收窄；文案精简",
       "v1.15.10": "数据源改为下拉多选（配置页不再过长）；插件市场「项目主页」指向插件仓库",
@@ -1557,13 +1564,14 @@
         "labels": "Phụ đề"
       }
     },
-    "version": "2.0.1",
+    "version": "2.0.2",
     "icon": "https://raw.githubusercontent.com/yubanmeiqin9048/MoviePilot-Plugins/main/icons/SubtitleAssistant.png",
     "author": "yubanmeiqin9048",
     "level": 1,
     "release": true,
     "system_version": ">=3.0.0",
     "history": {
+      "v2.0.2": "插件界面文案新增 en-US / vi-VN 多语言资源（i18n.json）。",
       "v2.0.1": "补齐 Vue 联邦组件构建文件，修复组件加载错误",
       "v2.0.0": "适配 MoviePilot V3 插件依赖清单与运行合同"
     },
@@ -1798,13 +1806,14 @@
         "labels": "Thông báo,Thư viện,Mẫu tùy chỉnh"
       }
     },
-    "version": "3.1.3",
+    "version": "3.1.4",
     "icon": "mediaplay.png",
     "author": "changzhanghs",
     "level": 1,
     "release": true,
     "system_version": ">=3.0.0",
     "history": {
+      "v3.1.4": "插件界面文案新增 en-US / vi-VN 多语言资源（i18n.json）。",
       "v3.1.3": "不值一提",
       "v3.1.2": "不值一提",
       "v3.1.1": "不值一提",
@@ -1839,13 +1848,14 @@
         "labels": "Dữ liệu phim,Thư viện,AI"
       }
     },
-    "version": "1.14.0",
+    "version": "1.14.1",
     "icon": "https://raw.githubusercontent.com/jxxghp/MoviePilot-Frontend/refs/heads/v2/src/assets/images/misc/edit.png",
     "author": "miguelito39721",
     "level": 1,
     "release": true,
     "system_version": ">=3.0.0",
     "history": {
+      "v1.14.1": "插件界面文案新增 en-US / vi-VN 多语言资源（i18n.json）。",
       "v1.14.0": "修复中文人名幻觉误判并增加自动降级改写：人名检测改为「带饰演上下文 + 常见姓氏开头 + 与演职员名相似度容错」三道保险，素材原文里出现过的名字直接放行，不再把「围中各自」这类普通短语当成编造人名；质量闸门失败后先用「禁止人名 / 禁止剧透 / 禁用套话」的保守提示词自动改写一次并重新校验，仍不过才进失败清单（可在配置中关闭）；新增「存量简介体检」：只读扫描媒体库已有简介，检测缺失/过短、技术词、模板化开头、AI 味偏重与同季雷同，页面列出低质清单并支持勾选批量重写，扫描本身不调用大模型、不写库。",
       "v1.13.1": "新增「仅补分集标题」维护模式：只改写「第 N 集」这类占位标题（同步 Emby Name 与 NFO），不读取、不改写简介；详情页「处理对象」新增该选项，试跑可直接预览将要改写的标题。用于修复旧版本中「改标题必须连简介一起重写」的问题。",
       "v1.13.0": "质量与功能扩展：新增 AI 味评分闸门、幻觉人名校验、跨集相似度阈值三件套；失败原因分类统计与当日大模型调用统计（次数/耗时/空返回/限流）；最小调用间隔与限流自适应降并发；分集标题美化（占位标题生成有辨识度标题并写入 Emby 与 NFO）；整剧 / 整季简介；演职员生平简介补全；文风模板（客观/剧情向/影评/宣传）与剧透开关；试跑样张可单条直写；NFO 写入扩展到电影与分集（就地合并保留原字段）；人物头像默认只在缺失时写入，避免覆盖手动设置；增量过滤新增「仅未锁定」「仅占位简介」；支持 Jellyfin（与 Emby 同构 API）。",
@@ -2154,7 +2164,7 @@
         "labels": "ZSpace,Thư viện"
       }
     },
-    "version": "0.2.6",
+    "version": "0.2.7",
     "icon": "Zspace_A.png",
     "author": "xiaoyaner0201",
     "project_url": "https://github.com/xiaoyaner0201/MoviePilot-ZSpaceVideo",
@@ -2162,6 +2172,7 @@
     "release": true,
     "system_version": ">=3.2.8,<4",
     "history": {
+      "v0.2.7": "插件界面文案新增 en-US / vi-VN 多语言资源（i18n.json）。",
       "v0.2.6": "插件停止或保存配置时打断了刷新结果查询，不再记成失败、也不再发「刷新失败」提醒。",
       "v0.2.5": "查整理/下载记录时带上媒体类型（电影和剧集共用同一个 TMDB 数字 ID 时不再串）；删 qB 任务前再核内容路径，任务被移动过就不删；整理记录在确认清单里的路径都已不在后才删；删除接口传空的版本列表不再当成全部版本；插件停止后不再提交排队中的刷新。",
       "v0.2.4": "删完库入口后清理空目录时，每一层都只删真正空的目录，止于媒体库的类型/分类目录；上级目录里有别的文件（如 pdf）就停下，不再整个删掉。",

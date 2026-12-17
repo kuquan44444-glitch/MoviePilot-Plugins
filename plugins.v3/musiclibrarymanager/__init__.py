@@ -51,7 +51,7 @@ class MusicLibraryManager(_PluginBase):
         "按 MusicBrainz 官方目录下载艺术家合集、补全缺失作品及只读资源命名预览。"
     )
     plugin_icon = "https://raw.githubusercontent.com/jxxghp/MoviePilot-Plugins/main/icons/163music_A.png"
-    plugin_version = "1.0.0"
+    plugin_version = "1.0.1"
     plugin_author = "buaapyj"
     author_url = "https://github.com/dogodefi"
     plugin_config_prefix = "musiclibrarymanager_"

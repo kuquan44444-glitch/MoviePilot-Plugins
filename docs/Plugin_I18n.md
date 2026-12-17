@@ -82,20 +82,44 @@ AST 静态提取：插件类 `plugin_name` / `plugin_desc`，以及源码中展�
 - 运行时 f-string 拼出的动态文案（全仓约 96 处展示键表达式，如
   `f"共 {n} 条"`）无法精确匹配，需宿主支持模板占位符或插件侧 locale
   后再处理。
-- Vue 联邦插件（brushflow、courseorganizer、fullscreenposterwall、
-  hrblocker、lunatvsource、mediaoverviewenhancer、
-  mediaservernotifyplus、musiclibrarymanager、subtitleassistant、
-  torrentblacklist、zspacevideo）的界面文案在前端 `src/` 与已构建
-  `dist/` 包内，本阶段只覆盖其 Python 侧名称/描述/侧栏；前端文案需
-  在各自源码接入 i18n 并重新构建 `dist/`。
+- Vue 联邦插件前端文案的译文资源已在 checkpoint 4 补齐（见下），
+  但运行时接入（前端读 locale 并替换）与重新构建 `dist/` 尚未做，
+  界面在接入前仍显示中文原文。
 - 发布时需同步提升各插件 `plugin_version` 与 `package.v3.json`
-  版本，否则已安装副本不会通过插件更新拿到 `i18n.json`。
+  版本，否则已安装副本不会通过插件更新拿到 `i18n.json`
+  （checkpoint 4 已提升 11 个联邦插件的 patch 版本）。
 
-## 宿主接入设计（待宿主仓库实现）
+## Vue 联邦插件前端文案（checkpoint 4）
 
-本仓库只提供译文资源，不改宿主。宿主接入点如下（后端
-`MoviePilot-muse` 与前端 `MoviePilot-Frontend-muse` 正在并行开发，
-为避免冲突本阶段只记录设计，不直接改宿主）：
+11 个带自有界面的插件（brushflow、courseorganizer、
+fullscreenposterwall、hrblocker、lunatvsource、mediaoverviewenhancer、
+mediaservernotifyplus、musiclibrarymanager、subtitleassistant、
+torrentblacklist、zspacevideo）的前端展示文案已补齐 `en-US` /
+`vi-VN` 译文，写入各自 `i18n.json`：本阶段新增 1,996 条/语言
+（全局去重 1,881 条原文，其中 1,819 条新译、62 条复用 checkpoint 3
+已有译文）。提取范围为前端 `src/` 的模板文本节点、属性值与脚本
+字符串字面量；hrblocker 与 subtitleassistant 无前端源码，只提交了
+`dist/` 构建产物，故从 `dist/` 的 JS 中提取。模板字面量的
+`${...}` 插值归一化为 `{}` 占位符，译文占位符数量与原文一致，
+运行时按顺序填充。注释、正则字面量（来源匹配键）、`console.*`
+日志不提取；已存储的标签/角色名默认值、占位简介字面值等必须保留
+中文原文的条目在 CI 白名单中逐条列明。源码与 `dist/` 原文均未
+改动，配置键、存储枚举值与匹配逻辑不受影响。
+
+尚未覆盖（运行时接入）：联邦组件的文案在前端包内，后端表单/页面
+JSON 遍历够不到。接入方式：插件前端在构建时把 `i18n.json` 打入
+包内，运行时读宿主写入 `localStorage` 的 `MP_LOCALE`，以中文原文
+精确匹配（`{}` 占位符按序填充）替换展示文案，中文 locale 或未
+命中保留原文；接入后须重新构建并提交 `dist/`。hrblocker 与
+subtitleassistant 没有前端源码，接入前需先补回源码或由上游提供。
+
+## 宿主接入设计
+
+本仓库只提供译文资源，不改宿主。宿主后端已实现下述第 2、3 项
+（`app/runtime/extensions/plugin/i18n.py` 按插件目录 `i18n.json`
+精确匹配，只替换展示键，locale 取请求上下文）；插件市场
+`package.v3.json` 的 `i18n` 字段与联邦前端文案的运行时接入
+仍待宿主/插件前端实现。接入点如下：
 
 1. 插件市场：读取 `package.v3.json` 时按当前界面 locale 取
    `i18n[locale].name/description/labels`，缺失字段逐项回退顶层中文。
@@ -124,3 +148,8 @@ AST 静态提取：插件类 `plugin_name` / `plugin_desc`，以及源码中展�
 `i18n.json`，`en-US` / `vi-VN` 键集合一致，AST 提取的全部展示文案
 都有译文，译文除白名单字面量外不得残留汉字。新增展示文案时须同步
 补齐译文，否则 CI 失败。
+
+`tests/ci/test_plugin_i18n_frontend.py` 守门：11 个联邦插件前端
+（`src/`，无源码者为 `dist/`）提取的全部中文展示文案都有
+`en-US` / `vi-VN` 译文，占位符数量一致，译文除白名单字面量外
+不得残留汉字。新增前端文案时须同步补齐译文，否则 CI 失败。

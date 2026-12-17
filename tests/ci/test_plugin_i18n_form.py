@@ -31,7 +31,25 @@ HAN_LITERAL_SOURCES = {
     "确认待上传文件（传=[全部编号]），例：/emos_confirm 传 1 2 / 不传 1",
     "登录态失效后，向 MoviePilot 应用回复 #登录企业微信 重新扫码；若需手机验证，按 #123456 格式回复验证码。",
     "联动删除种子需安装插件[下载器助手]并打开监听源文件事件。清理刮削文件功能会删除相关的.nfo、.jpg等元数据文件，请谨慎开启。",
+    # checkpoint 4 前端文案中的字面量：已存储的标签/角色名默认值、
+    # 占位简介字面值、示例中文人名与预览样张标题、回调地址示例占位符，
+    # 明细见 tests/ci/test_plugin_i18n_frontend.py。
+    "默认：刷流-站点名",
+    "下载器中的种子标签，留空自动使用「刷流-站点名」；同一站点存在多个任务时请设置为不同标签",
+    "演员角色名（默认「演唱」）",
+    "成员角色名（默认「成员」）",
+    "演唱",
+    "成员",
+    "只处理占位简介（暂无简介 / 待补充 / 空文本）",
+    "中文译名（如 李彩琳）",
+    "中文 + 原名（如 李彩琳 (CL)）",
+    "http://localhost:3000/api/v1/webhook?token=API_TOKEN&source=媒体服务器名:3001",
+    "光阴之外",
+    "S01E22 - 老爷子，我要筑基了",
+    "陈张太康、凌振赫、常文涛、万舒心、刘思岑",
 }
+# 与相邻片段拼成完整短语的量词片段，译文为空才不重复（如「第 N 页」）。
+EMPTY_TRANSLATION_SOURCES = {"页"}
 # 以插件名前缀匹配的长占位符说明（原文含字面插件名列表）。
 HAN_LITERAL_PREFIXES = ("每一行一个配置，支持以下几种配置方式",)
 
@@ -108,9 +126,10 @@ def test_every_v3_plugin_form_strings_have_en_and_vi() -> None:
         )
         for locale in LOCALES:
             for source, translated in i18n[locale].items():
-                assert isinstance(translated, str) and translated.strip(), (
-                    f"{plugin_dir.name} i18n.{locale} 译文为空：{source!r}"
-                )
+                assert isinstance(translated, str) and (
+                    translated.strip()
+                    or source in EMPTY_TRANSLATION_SOURCES
+                ), f"{plugin_dir.name} i18n.{locale} 译文为空：{source!r}"
 
 
 def test_form_translations_have_no_leftover_chinese() -> None:
