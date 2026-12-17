@@ -27,11 +27,16 @@
     "绝对": "Absolute",
     "自动取消订阅并通知": "Auto-cancel subscription with notification",
     "设置了用户名填写用户名，否则填写UID": "Enter the username if set, otherwise the UID",
-    "选择站点": "Select sites"
+    "选择站点": "Select sites",
+    "{}({}) 第{}季 已取消订阅": "{} ({}) Season {} subscription cancelled",
+    "原因: 已选Bangumi收藏类型中不存在\n订阅用户: {}\n创建时间: {}": "Reason: not in the selected Bangumi collection types\nSubscriber: {}\nCreated: {}",
+    "开始添加用户: {} 的收藏 ...": "Adding user {}'s collection ...",
+    "添加完成": "Added successfully",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "5位cron表达式，留空自动": "Biểu thức cron 5 trường; để trống để tự động",
-    "Bangumi收藏订阅": "Đăng ký bộ sưu tập Bangumi",
+    "Bangumi收藏订阅": "Đăng ký theo dõi bộ sưu tập Bangumi",
     "UID/用户名": "UID / tên người dùng",
     "保存目录": "Thư mục lưu",
     "初始播出日期": "Ngày phát sóng đầu tiên",
@@ -57,6 +62,11 @@
     "绝对": "Tuyệt đối",
     "自动取消订阅并通知": "Tự hủy đăng ký theo dõi và thông báo",
     "设置了用户名填写用户名，否则填写UID": "Đã đặt tên người dùng thì điền tên người dùng, ngược lại điền UID",
-    "选择站点": "Chọn trang nguồn"
+    "选择站点": "Chọn trang nguồn",
+    "{}({}) 第{}季 已取消订阅": "{} ({}) Mùa {} đã hủy đăng ký theo dõi",
+    "原因: 已选Bangumi收藏类型中不存在\n订阅用户: {}\n创建时间: {}": "Lý do: không có trong loại bộ sưu tập Bangumi đã chọn\nNgười đăng ký theo dõi: {}\nNgày tạo: {}",
+    "开始添加用户: {} 的收藏 ...": "Bắt đầu thêm bộ sưu tập của người dùng: {} ...",
+    "添加完成": "Đã thêm xong",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

@@ -9,7 +9,14 @@
     "说明": "Description",
     "输入": "Input",
     "进度": "Progress",
-    "错误": "Error"
+    "错误": "Error",
+    "SHA256 不匹配": "SHA256 mismatch",
+    "SHA256 匹配": "SHA256 matches",
+    "下载完成且校验通过": "Download complete and verified",
+    "文件不存在": "File does not exist",
+    "模型下载已开始": "Model download started",
+    "正在下载": "Downloading",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "动漫视频超分": "Nâng độ phân giải video anime",
@@ -21,6 +28,13 @@
     "说明": "Mô tả",
     "输入": "Đầu vào",
     "进度": "Tiến độ",
-    "错误": "Lỗi"
+    "错误": "Lỗi",
+    "SHA256 不匹配": "SHA256 không khớp",
+    "SHA256 匹配": "SHA256 khớp",
+    "下载完成且校验通过": "Tải xuống hoàn tất và kiểm tra đạt",
+    "文件不存在": "File không tồn tại",
+    "模型下载已开始": "Đã bắt đầu tải mô hình",
+    "正在下载": "Đang tải xuống",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

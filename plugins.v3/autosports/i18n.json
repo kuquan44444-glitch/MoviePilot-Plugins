@@ -62,7 +62,16 @@
     "转移方式": "Transfer mode",
     "转移目录": "Transfer folder",
     "软链接": "Symlink",
-    "运行模式": "Run mode"
+    "运行模式": "Run mode",
+    "API密钥错误": "Invalid API key",
+    "体育比赛【{}】已入库": "Sports match [{}] added to library",
+    "体育比赛种子【{}】已开始下载": "Sports match torrent [{}] download started",
+    "删除成功": "Deleted successfully",
+    "未找到历史记录": "History record not found",
+    "第 {} / {} 页": "Page {} / {}",
+    "自动下载体育比赛服务": "Automatic sports match download service",
+    "赛事：{}\n轮次: {}\n对阵: {}": "Event: {}\nRound: {}\nMatchup: {}",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "(暂不支持)订阅优先级规则": "(Chưa hỗ trợ) Quy tắc ưu tiên đăng ký theo dõi",
@@ -70,7 +79,7 @@
     "上一页": "Trang trước",
     "下一页": "Trang sau",
     "下载+整理（默认）": "Tải + sắp xếp (mặc định)",
-    "下载器": "Trình tải",
+    "下载器": "Trình tải xuống",
     "下载目录": "Thư mục tải xuống",
     "仅（全量）整理": "Chỉ sắp xếp (toàn bộ)",
     "以暂停状态添加种子": "Thêm torrent ở trạng thái tạm dừng",
@@ -99,7 +108,7 @@
     "普通模式（性能更好）": "Chế độ thường (hiệu năng tốt hơn)",
     "暂无数据": "Chưa có dữ liệu",
     "最低清晰度(p)，请输入整数": "Độ nét tối thiểu (p), nhập số nguyên",
-    "根据设置的球队名自动下载最新比赛，进行文件整理及简单的刮削": "Tự tải trận đấu mới nhất theo tên đội đã cài, sắp xếp file và lấy metadata đơn giản",
+    "根据设置的球队名自动下载最新比赛，进行文件整理及简单的刮削": "Tự tải trận đấu mới nhất theo tên đội đã cài, sắp xếp file và lấy thông tin media đơn giản",
     "欧冠": "Champions League",
     "欧洲冠军联赛": "UEFA Champions League",
     "比赛元数据 API key (请前往 football-data.org 自行获取)": "API key metadata trận đấu (tự lấy tại football-data.org)",
@@ -127,6 +136,15 @@
     "转移方式": "Cách chuyển",
     "转移目录": "Thư mục chuyển",
     "软链接": "Symlink",
-    "运行模式": "Chế độ chạy"
+    "运行模式": "Chế độ chạy",
+    "API密钥错误": "Khóa API không đúng",
+    "体育比赛【{}】已入库": "Trận đấu thể thao [{}] đã vào thư viện",
+    "体育比赛种子【{}】已开始下载": "Torrent trận đấu thể thao [{}] đã bắt đầu tải xuống",
+    "删除成功": "Đã xóa thành công",
+    "未找到历史记录": "Không tìm thấy bản ghi lịch sử",
+    "第 {} / {} 页": "Trang {} / {}",
+    "自动下载体育比赛服务": "Dịch vụ tự động tải trận đấu thể thao",
+    "赛事：{}\n轮次: {}\n对阵: {}": "Giải đấu: {}\nVòng: {}\nCặp đấu: {}",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

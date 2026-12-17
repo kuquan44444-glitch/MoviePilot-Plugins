@@ -27,7 +27,10 @@
     "视频同目录": "Same folder as video",
     "视频源目录": "Video source folder",
     "请求间隔(秒)": "Request interval (seconds)",
-    "过多请求可能导致字幕站点封禁 IP !": "Too many requests may get your IP banned by subtitle sites!"
+    "过多请求可能导致字幕站点封禁 IP !": "Too many requests may get your IP banned by subtitle sites!",
+    "字幕下载完成 - {}": "Subtitle download complete - {}",
+    "已下载并安装{}中文字幕: {}": "Downloaded and installed {} Chinese subtitles: {}",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "下载次数": "Số lần tải",
@@ -57,6 +60,9 @@
     "视频同目录": "Cùng thư mục với video",
     "视频源目录": "Thư mục gốc video",
     "请求间隔(秒)": "Khoảng yêu cầu (giây)",
-    "过多请求可能导致字幕站点封禁 IP !": "Yêu cầu quá nhiều có thể khiến trang phụ đề chặn IP!"
+    "过多请求可能导致字幕站点封禁 IP !": "Yêu cầu quá nhiều có thể khiến trang phụ đề chặn IP!",
+    "字幕下载完成 - {}": "Tải phụ đề hoàn tất - {}",
+    "已下载并安装{}中文字幕: {}": "Đã tải và cài phụ đề tiếng Trung {}: {}",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

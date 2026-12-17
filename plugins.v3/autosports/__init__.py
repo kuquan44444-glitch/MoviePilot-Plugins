@@ -49,7 +49,7 @@ class AutoSports(Recognition, Search, Monitor, Ui, _PluginBase):
     plugin_icon = "https://raw.githubusercontent.com/Sinterdial/MoviePilot-Plugins/main/icons/autosports.png"
 
     # 插件版本
-    plugin_version = "3.1.1"
+    plugin_version = "3.1.2"
 
     # 插件作者
     plugin_author = "Sinterdial"

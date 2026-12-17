@@ -87,13 +87,8 @@ AST 静态提取：插件类 `plugin_name` / `plugin_desc`，以及源码中展�
 （前端联邦包内已实现同一规则，见下；后端表单/页面遍历的模板
 支持属宿主仓库任务）。
 
-尚未覆盖：
-
-- hrblocker 与 subtitleassistant 无前端源码，其界面文案只有译文
-  资源，运行时接入待补回源码后构建 `dist/`。
-- 发布时需同步提升各插件 `plugin_version` 与 `package.v3.json`
-  版本，否则已安装副本不会通过插件更新拿到 `i18n.json`
-  （checkpoint 4 已提升 11 个联邦插件的 patch 版本）。
+checkpoint 5 已补齐运行时文案与无源码插件的 dist 运行时，并提升
+全部 61 个插件的 patch 版本（见下节）。
 
 ## Vue 联邦插件前端文案（checkpoint 4）
 
@@ -118,8 +113,42 @@ torrentblacklist、zspacevideo）的前端展示文案已补齐 `en-US` /
 placeholder/title/aria-label/alt 属性以中文原文精确匹配
 （`{}` 占位符按模式匹配、按序填充）替换展示文案；中文 locale
 或未命中保留原文，只改展示文本，不碰输入值与存储枚举。
-hrblocker 与 subtitleassistant 没有前端源码，接入前需先补回
-源码或由上游提供，构建后提交 `dist/`。
+hrblocker 与 subtitleassistant 没有前端源码，checkpoint 5 在其
+`dist` 的 `remoteEntry.js` 末尾打包同一套运行时与译文表
+（`[i18n-runtime]` 段，CI 校验与 `i18n.json` 一致）；补回源码后
+应改由 `src/i18n.js` 提供并移除该段。
+
+## 运行时文案、changelog 与发布（checkpoint 5）
+
+运行时下发给用户的文案已补齐 `en-US` / `vi-VN` 译文：`post_message`
+通知标题/正文、通知类型名称/说明、`get_service` / `get_command` /
+`get_sidebar_nav` / `get_dashboard` 的 name/category/title/desc 等
+展示字段（服务名即工作流/定时任务列表所见名称，命令 category 为
+命令菜单分组，下拉选项展示名在 `items[].title` 已于 checkpoint 3
+覆盖），以及 API `Response(message=)` / `HTTPException(detail=)` 与
+`message` / `error` 字典值（前端 toast）。本阶段新增 400 条/语言
+（383 条原文），动态文案以 `{}` 模板收录、占位符数量一致；连同
+最新 changelog 条目译文 61 条/语言，`i18n.json` 合计 3,746 条/语言，
+无多余键（每条均可溯源到表单/前端/运行时提取或 changelog）。
+`package.v3.json` 每个插件最新 `history` 条目即本次多语言发布说明，
+其译文在插件 `i18n.json` 中，宿主展示 changelog 时按同一精确匹配
+规则替换；更早的历史条目保持中文原文回退。
+
+发布：全部 61 个插件同步提升 patch 版本（`plugin_version` 与
+`package.v3.json` 的 `version` / `history` 一致），9 个有前端源码的
+联邦插件重新构建 `dist/`（含新译文表，旧 hash 产物已清理，不发布
+Vuetify 共享基础样式），2 个无源码插件更新 dist 运行时打包译文表，
+使新装与已装副本都能通过插件更新拿到译文。vi-VN 术语统一：
+Lấy thông tin media（不用 cào dữ liệu）、Lịch phát hành phim、
+Đăng ký theo dõi、Trang nguồn、Số seeder、Trình tải xuống、
+Thư viện media、Máy chủ media、Quy trình tự động（工作流）、
+Bảng điều khiển、Trợ lý AI，CI 守门防回退。
+
+尚未覆盖（宿主/上游任务）：插件市场 catalog 的 `i18n` 字段读取、
+后端动态模板匹配、通知下发前翻译遍历、changelog 展示替换，均需
+宿主仓库实现（见下节）；各插件 `README.md` 正文仍为中文，根目录
+提供 `README.en.md` / `README.vi.md` 用户说明；API `summary` 与
+schema `Field(description=)` 为开发者/Agent 面向文本，未纳入。
 
 ## 宿主接入设计
 
@@ -145,6 +174,10 @@ hrblocker 与 subtitleassistant 没有前端源码，接入前需先补回
    一律不碰。未命中保留中文原文。
 4. 通知卡片/命令说明中已收录的 `title` / `text` / `desc` 文案可按
    同一规则在通知下发前替换；日志不翻译。
+5. 运行时提示（`Response.message` / `HTTPException.detail` /
+   `message` / `error`）、服务名、命令 category 与 changelog 最新
+   条目已收录译文，宿主在对应下发/展示路径按同一精确匹配（动态
+   模板按占位符模式）替换；未命中保留中文原文。
 
 ## 校验
 
@@ -161,3 +194,8 @@ hrblocker 与 subtitleassistant 没有前端源码，接入前需先补回
 （`src/`，无源码者为 `dist/`）提取的全部中文展示文案都有
 `en-US` / `vi-VN` 译文，占位符数量一致，译文除白名单字面量外
 不得残留汉字。新增前端文案时须同步补齐译文，否则 CI 失败。
+
+`tests/ci/test_plugin_i18n_runtime.py` 守门：运行时文案（通知、服务/
+命令/侧栏/仪表板展示字段、API message/detail）都有译文且占位符
+一致；最新 changelog 条目有译文；vi-VN 术语不回退；无源码插件
+dist 打包译文表与 `i18n.json` 一致。

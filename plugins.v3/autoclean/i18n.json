@@ -20,15 +20,19 @@
     "源文件": "Source files",
     "立即运行一次": "Run once now",
     "类型：{}": "Type: {}",
-    "集：{}": "Episode: {}"
+    "集：{}": "Episode: {}",
+    "【定时清理媒体库任务完成】": "[Scheduled media library cleanup finished]",
+    "清理媒体名称 {}\n下载媒体用户 {}\n删除历史记录 {}": "Cleaned media: {}\nDownload user: {}\nDeleted history records: {}",
+    "清理媒体库定时服务": "Scheduled media library cleanup service",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "全局清理方式": "Cách dọn dẹp toàn cục",
     "全局清理日期": "Số ngày lưu giữ toàn cục",
     "启用插件": "Bật plugin",
-    "媒体库文件": "File thư viện",
+    "媒体库文件": "File thư viện media",
     "季：{}": "Mùa: {}",
-    "定时清理媒体库": "Dọn thư viện theo lịch",
+    "定时清理媒体库": "Dọn thư viện media theo lịch",
     "定时清理用户下载的种子、源文件、媒体库文件。": "Định kỳ dọn torrent đã tải, file nguồn và file trong thư viện của người dùng.",
     "年份：{}": "Năm: {}",
     "开启通知": "Bật thông báo",
@@ -43,6 +47,10 @@
     "源文件": "File gốc",
     "立即运行一次": "Chạy ngay một lần",
     "类型：{}": "Loại: {}",
-    "集：{}": "Tập: {}"
+    "集：{}": "Tập: {}",
+    "【定时清理媒体库任务完成】": "[Hoàn tất tác vụ dọn thư viện media theo lịch]",
+    "清理媒体名称 {}\n下载媒体用户 {}\n删除历史记录 {}": "Media đã dọn: {}\nNgười dùng đã tải: {}\nBản ghi lịch sử đã xóa: {}",
+    "清理媒体库定时服务": "Dịch vụ dọn thư viện media theo lịch",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }
