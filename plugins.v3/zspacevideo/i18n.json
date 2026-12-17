@@ -172,7 +172,9 @@
     "，新增 {}": ", added {}",
     "，腾出": ", freed",
     "： 删了": ": deleted",
-    "：删": ": deleted"
+    "：删": ": deleted",
+    "极影视已看同步与自动删除": "ZSpace Video watched sync and auto-delete",
+    "界面文案接入 en-US / vi-VN 多语言（i18n.json 与前端运行时，dist 已重新构建），通知、服务名称与运行时提示同步补齐译文。": "UI text now supports en-US / vi-VN (i18n.json and frontend runtime, dist rebuilt); notifications, service names, and runtime messages are translated too."
   },
   "vi-VN": {
     "qB 任务（连同文件删除）": "tác vụ qB (xóa cùng tệp)",
@@ -347,6 +349,8 @@
     "，新增 {}": ", thêm {}",
     "，腾出": ", trống ra",
     "： 删了": ": đã xóa",
-    "：删": "：đã xóa"
+    "：删": "：đã xóa",
+    "极影视已看同步与自动删除": "Đồng bộ đã xem và tự xóa ZSpace Video",
+    "界面文案接入 en-US / vi-VN 多语言（i18n.json 与前端运行时，dist 已重新构建），通知、服务名称与运行时提示同步补齐译文。": "Giao diện hỗ trợ en-US / vi-VN (i18n.json và runtime frontend, dist đã build lại); thông báo, tên dịch vụ và gợi ý khi chạy cũng đã dịch."
   }
 }
