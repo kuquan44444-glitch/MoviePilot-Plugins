@@ -22,19 +22,22 @@
     "调用失败通知": "Call failure notification",
     "这里汇总插件发起的识别请求用量和缓存数量，便于观察模型消耗并按需清理。": "Summarizes recognition request usage and cache size initiated by the plugin, to observe model consumption and clean up as needed.",
     "选择 Agent Tokens 管理插件时，请先启用该插件，并至少配置一个已启用、未耗尽且填写了模型地址、API Key 和模型 ID 的供应商。": "When choosing the Agent Tokens manager plugin, enable it first and configure at least one enabled, non-exhausted provider with model URL, API Key and model ID filled in.",
-    "音乐识别系统提示词": "Music recognition system prompt"
+    "音乐识别系统提示词": "Music recognition system prompt",
+    "Token 用量统计已清除": "Token usage statistics cleared",
+    "识别缓存已清除": "Recognition cache cleared",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "Agent Tokens 模式会发出 Agent LLM 供应商链式事件，并读取插件返回的 API Base URL、API Key 与模型 ID。": "Chế độ Agent Tokens sẽ phát sự kiện chuỗi nhà cung cấp LLM cho Agent và đọc API Base URL, API Key cùng ID mô hình plugin trả về.",
     "使用 Agent Tokens 管理插件": "Dùng plugin quản lý Agent Tokens",
-    "使用 MoviePilot 系统智能助手或 Agent Tokens 管理插件的 LLM 配置增强媒体名称识别。": "Tăng cường nhận diện tên media bằng cấu hình LLM của trợ lý hệ thống MoviePilot hoặc plugin quản lý Agent Tokens.",
-    "使用系统智能助手设置": "Dùng cài đặt trợ lý hệ thống",
+    "使用 MoviePilot 系统智能助手或 Agent Tokens 管理插件的 LLM 配置增强媒体名称识别。": "Tăng cường nhận diện tên media bằng cấu hình LLM của trợ lý AI của hệ thống MoviePilot hoặc plugin quản lý Agent Tokens.",
+    "使用系统智能助手设置": "Dùng cài đặt trợ lý AI của hệ thống",
     "刷新统计": "Làm mới thống kê",
     "启用识别增强": "Bật tăng cường nhận diện",
     "启用音乐识别增强": "Bật tăng cường nhận diện nhạc",
     "开启后监听媒体名称辅助识别链式事件": "Bật lên sẽ lắng nghe sự kiện chuỗi hỗ trợ nhận diện tên media",
     "开启后监听音乐名称辅助识别链式事件，解析曲名、艺术家、专辑、年份": "Bật lên sẽ lắng nghe sự kiện chuỗi hỗ trợ nhận diện tên nhạc, phân tích tên bài, nghệ sĩ, album, năm",
-    "插件仅在 MoviePilot 原生识别失败后参与名称识别增强，不再处理聊天消息。模型配置可直接使用系统智能助手设置，或通过 Agent Tokens 管理插件动态分配。": "Plugin chỉ tham gia tăng cường nhận diện tên sau khi nhận diện gốc MoviePilot thất bại, không còn xử lý tin nhắn chat. Cấu hình mô hình có thể dùng thẳng cài đặt trợ lý hệ thống, hoặc cấp phát động qua plugin quản lý Agent Tokens.",
+    "插件仅在 MoviePilot 原生识别失败后参与名称识别增强，不再处理聊天消息。模型配置可直接使用系统智能助手设置，或通过 Agent Tokens 管理插件动态分配。": "Plugin chỉ tham gia tăng cường nhận diện tên sau khi nhận diện gốc MoviePilot thất bại, không còn xử lý tin nhắn chat. Cấu hình mô hình có thể dùng thẳng cài đặt trợ lý AI của hệ thống, hoặc cấp phát động qua plugin quản lý Agent Tokens.",
     "模型来源": "Nguồn mô hình",
     "模型配置缺失或调用失败时发送插件通知": "Gửi thông báo plugin khi thiếu cấu hình mô hình hoặc gọi thất bại",
     "清除所有缓存": "Xóa mọi đệm",
@@ -47,6 +50,9 @@
     "调用失败通知": "Thông báo gọi thất bại",
     "这里汇总插件发起的识别请求用量和缓存数量，便于观察模型消耗并按需清理。": "Ở đây tổng hợp lượng yêu cầu nhận diện plugin khởi tạo và số lượng đệm, tiện quan sát tiêu hao mô hình và dọn theo nhu cầu.",
     "选择 Agent Tokens 管理插件时，请先启用该插件，并至少配置一个已启用、未耗尽且填写了模型地址、API Key 和模型 ID 的供应商。": "Khi chọn plugin quản lý Agent Tokens, hãy bật plugin đó trước và cấu hình ít nhất một nhà cung cấp đã bật, chưa cạn, đã điền địa chỉ mô hình, API Key và ID mô hình.",
-    "音乐识别系统提示词": "Prompt hệ thống nhận diện nhạc"
+    "音乐识别系统提示词": "Prompt hệ thống nhận diện nhạc",
+    "Token 用量统计已清除": "Đã xóa thống kê lượng Token đã dùng",
+    "识别缓存已清除": "Đã xóa bộ nhớ đệm nhận diện",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

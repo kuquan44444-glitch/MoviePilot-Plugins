@@ -156,7 +156,11 @@
     "项，其余项目将按顺序执行。": "; the remaining items will run in order.",
     "预览已重新扫描": "Preview rescanned",
     "预览状态统计": "Preview status statistics",
-    "默认只扫描并生成建议，不会移动文件。开启自动整理后，仅识别可靠且目标媒体库明确的项目会自动执行；不确定项目仍等待人工确认。": "By default it only scans and suggests, without moving files. With auto-organization on, only reliably recognized items with a clear target library run automatically; uncertain items still wait for manual confirmation."
+    "默认只扫描并生成建议，不会移动文件。开启自动整理后，仅识别可靠且目标媒体库明确的项目会自动执行；不确定项目仍等待人工确认。": "By default it only scans and suggests, without moving files. With auto-organization on, only reliably recognized items with a clear target library run automatically; uncertain items still wait for manual confirmation.",
+    "CourseOrganizer 课程整理服务": "CourseOrganizer course organization service",
+    "课程人工复核权限依赖未就绪": "Course manual-review permission dependency is not ready",
+    "需要超级管理员权限": "Super administrator permission required",
+    "界面文案接入 en-US / vi-VN 多语言（i18n.json 与前端运行时，dist 已重新构建），通知、服务名称与运行时提示同步补齐译文。": "UI text now supports en-US / vi-VN (i18n.json and frontend runtime, dist rebuilt); notifications, service names, and runtime messages are translated too."
   },
   "vi-VN": {
     "1. 目录来自 MoviePilot": "1. Thư mục lấy từ MoviePilot",
@@ -315,6 +319,10 @@
     "项，其余项目将按顺序执行。": "; các mục còn lại sẽ chạy theo thứ tự.",
     "预览已重新扫描": "Đã quét lại bản xem trước",
     "预览状态统计": "Thống kê trạng thái xem trước",
-    "默认只扫描并生成建议，不会移动文件。开启自动整理后，仅识别可靠且目标媒体库明确的项目会自动执行；不确定项目仍等待人工确认。": "Mặc định chỉ quét và gợi ý, không di chuyển tệp. Khi bật sắp xếp tự động, chỉ mục nhận diện chắc chắn và thư viện đích rõ ràng mới tự chạy; mục chưa chắc vẫn chờ xác nhận thủ công."
+    "默认只扫描并生成建议，不会移动文件。开启自动整理后，仅识别可靠且目标媒体库明确的项目会自动执行；不确定项目仍等待人工确认。": "Mặc định chỉ quét và gợi ý, không di chuyển tệp. Khi bật sắp xếp tự động, chỉ mục nhận diện chắc chắn và thư viện đích rõ ràng mới tự chạy; mục chưa chắc vẫn chờ xác nhận thủ công.",
+    "CourseOrganizer 课程整理服务": "Dịch vụ sắp xếp khóa học CourseOrganizer",
+    "课程人工复核权限依赖未就绪": "Phụ thuộc quyền duyệt thủ công khóa học chưa sẵn sàng",
+    "需要超级管理员权限": "Cần quyền quản trị viên cấp cao",
+    "界面文案接入 en-US / vi-VN 多语言（i18n.json 与前端运行时，dist 已重新构建），通知、服务名称与运行时提示同步补齐译文。": "Giao diện hỗ trợ en-US / vi-VN (i18n.json và runtime frontend, dist đã build lại); thông báo, tên dịch vụ và gợi ý khi chạy cũng đã dịch."
   }
 }

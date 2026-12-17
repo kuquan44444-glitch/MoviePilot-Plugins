@@ -36,12 +36,15 @@
     "计划任务设置": "Scheduled task settings",
     "请填写下载器里已创建的动漫分类名称": "Enter the anime category name already created in the downloader",
     "请填写下载器里已创建的电影分类名称": "Enter the movie category name already created in the downloader",
-    "请填写下载器里已创建的电视分类名称": "Enter the TV category name already created in the downloader"
+    "请填写下载器里已创建的电视分类名称": "Enter the TV category name already created in the downloader",
+    "删除下载器中未被使用的标签": "Delete unused tags in the downloader",
+    "补全下载历史的标签与分类": "Fill in tags and categories for download history",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "Tracker域名映射规则": "Quy tắc ánh xạ tên miền tracker",
     "下载任务分类与标签": "Danh mục & nhãn tải xuống",
-    "下载器": "Trình tải",
+    "下载器": "Trình tải xuống",
     "以下为tracker映射规则，您可以根据需要修改或添加新的规则。": "Dưới đây là quy tắc ánh xạ tracker, bạn có thể sửa hoặc thêm quy tắc mới theo nhu cầu.",
     "分钟": "Phút",
     "剧名标签前缀": "Tiền tố nhãn tên phim bộ",
@@ -73,8 +76,11 @@
     "补全下载历史的标签与分类(一次性任务)": "Bổ sung nhãn và phân loại cho lịch sử tải (tác vụ một lần)",
     "计划任务": "Tác vụ kế hoạch",
     "计划任务设置": "Cài đặt tác vụ kế hoạch",
-    "请填写下载器里已创建的动漫分类名称": "Điền tên danh mục anime đã tạo trong trình tải",
-    "请填写下载器里已创建的电影分类名称": "Điền tên danh mục phim lẻ đã tạo trong trình tải",
-    "请填写下载器里已创建的电视分类名称": "Điền tên danh mục TV đã tạo trong trình tải"
+    "请填写下载器里已创建的动漫分类名称": "Điền tên danh mục anime đã tạo trong trình tải xuống",
+    "请填写下载器里已创建的电影分类名称": "Điền tên danh mục phim lẻ đã tạo trong trình tải xuống",
+    "请填写下载器里已创建的电视分类名称": "Điền tên danh mục TV đã tạo trong trình tải xuống",
+    "删除下载器中未被使用的标签": "Xóa nhãn không còn dùng trong trình tải xuống",
+    "补全下载历史的标签与分类": "Bổ sung nhãn và danh mục cho lịch sử tải xuống",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

@@ -17,7 +17,15 @@
     "立即运行一次": "Run once now",
     "类型：{}": "Type: {}",
     "豆瓣想看": "Douban Want-to-Watch",
-    "豆瓣用户ID，多个用英文逗号分隔": "Douban user IDs, separated by commas"
+    "豆瓣用户ID，多个用英文逗号分隔": "Douban user IDs, separated by commas",
+    "API密钥错误": "Invalid API key",
+    "删除成功": "Deleted successfully",
+    "同步豆瓣想看数据完成！": "Douban want-to-watch sync complete!",
+    "开始同步豆瓣想看 ...": "Starting Douban want-to-watch sync ...",
+    "未找到历史记录": "History record not found",
+    "订阅": "Subscription",
+    "豆瓣想看同步服务": "Douban want-to-watch sync service",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "5位cron表达式，留空自动": "Biểu thức cron 5 trường; để trống để tự động",
@@ -37,6 +45,14 @@
     "立即运行一次": "Chạy ngay một lần",
     "类型：{}": "Loại: {}",
     "豆瓣想看": "Douban muốn xem",
-    "豆瓣用户ID，多个用英文逗号分隔": "ID người dùng Douban, nhiều ID cách nhau bằng dấu phẩy"
+    "豆瓣用户ID，多个用英文逗号分隔": "ID người dùng Douban, nhiều ID cách nhau bằng dấu phẩy",
+    "API密钥错误": "Khóa API không đúng",
+    "删除成功": "Đã xóa thành công",
+    "同步豆瓣想看数据完成！": "Đồng bộ dữ liệu muốn xem Douban hoàn tất!",
+    "开始同步豆瓣想看 ...": "Bắt đầu đồng bộ muốn xem Douban ...",
+    "未找到历史记录": "Không tìm thấy bản ghi lịch sử",
+    "订阅": "Đăng ký theo dõi",
+    "豆瓣想看同步服务": "Dịch vụ đồng bộ muốn xem Douban",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }

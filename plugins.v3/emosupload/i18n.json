@@ -26,17 +26,23 @@
     "轮询间隔（秒）": "Polling interval (seconds)",
     "通知渠道": "Notification channel",
     "速度": "Speed",
-    "静默模式 (silent) - 自动上传": "Silent mode (silent) - auto upload"
+    "静默模式 (silent) - 自动上传": "Silent mode (silent) - auto upload",
+    "getUploadToken 失败: {}": "getUploadToken failed: {}",
+    "presign 失败: {}": "presign failed: {}",
+    "不支持的存储类型: {}": "Unsupported storage type: {}",
+    "插件命令": "Plugin commands",
+    "文件不存在: {}": "File does not exist: {}",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Added en-US / vi-VN language resources (i18n.json) covering marketplace info, config forms, pages, notifications, service names, and runtime messages."
   },
   "vi-VN": {
     "EMOS上传": "Tải lên EMOS",
-    "MoviePilot 下载完成后自动上传到 EMOS（Emby 资源站上传分发系统），轮询下载器检测下载完成即上传源文件，支持服务器端识别、版本对比、分片并发上传。": "Tự tải lên EMOS (hệ thống tải lên/phân phối của trang nguồn Emby) sau khi MoviePilot tải xong: quét trình tải và tải file nguồn ngay khi hoàn tất, hỗ trợ nhận diện phía máy chủ, so sánh phiên bản và tải lên theo từng phần song song.",
+    "MoviePilot 下载完成后自动上传到 EMOS（Emby 资源站上传分发系统），轮询下载器检测下载完成即上传源文件，支持服务器端识别、版本对比、分片并发上传。": "Tự tải lên EMOS (hệ thống tải lên/phân phối của trang nguồn Emby) sau khi MoviePilot tải xong: quét trình tải xuống và tải file nguồn ngay khi hoàn tất, hỗ trợ nhận diện phía máy chủ, so sánh phiên bản và tải lên theo từng phần song song.",
     "Token 文件路径": "Đường dẫn file Token",
     "ask 模式确认消息发送到的渠道；多选则发送到所选渠道，留空不发送通知（注意：ask 模式无确认消息将无法确认）。": "Kênh gửi tin xác nhận của chế độ ask; chọn nhiều thì gửi tới tất cả kênh đã chọn, để trống thì không gửi thông báo (lưu ý: không có tin xác nhận thì chế độ ask không xác nhận được).",
     "⏳ {} 个文件待确认上传，可用 /emos_confirm 传 确认": "⏳ {} tệp chờ xác nhận tải lên, dùng /emos_confirm 传 để xác nhận",
     "上传模式": "Chế độ tải lên",
     "上传模式: {} | 待确认: {} | 历史: {} 条": "Chế độ tải lên: {} | Chờ xác nhận: {} | Lịch sử: {} bản ghi",
-    "下载器轮询间隔，检测种子下载完成即上传": "Khoảng quét trình tải; torrent tải xong là tải lên ngay",
+    "下载器轮询间隔，检测种子下载完成即上传": "Khoảng quét trình tải xuống; torrent tải xong là tải lên ngay",
     "启用插件": "Bật plugin",
     "大小": "Kích thước",
     "并发数": "Số lượng song song",
@@ -50,11 +56,17 @@
     "获取当前待确认上传的列表": "Lấy danh sách chờ xác nhận tải lên hiện tại",
     "获取当前插件状态、待确认列表和上传历史": "Lấy trạng thái plugin hiện tại, danh sách chờ xác nhận và lịch sử tải lên",
     "询问模式 (ask) - 识别后确认再上传": "Chế độ hỏi (ask) - nhận diện xong xác nhận rồi tải lên",
-    "说明：轮询下载器，种子下载完成后自动识别并处理。ask 模式先汇报待确认，silent 模式自动上传。相同版本不重复上传。": "Mô tả: quét trình tải, torrent tải xong tự nhận diện và xử lý. Chế độ ask báo mục chờ xác nhận trước, chế độ silent tự tải lên. Cùng phiên bản không tải lên lặp.",
+    "说明：轮询下载器，种子下载完成后自动识别并处理。ask 模式先汇报待确认，silent 模式自动上传。相同版本不重复上传。": "Mô tả: quét trình tải xuống, torrent tải xong tự nhận diện và xử lý. Chế độ ask báo mục chờ xác nhận trước, chế độ silent tự tải lên. Cùng phiên bản không tải lên lặp.",
     "跳过标签（逗号分隔，命中种子的标签则不上传）": "Nhãn bỏ qua (cách nhau bằng dấu phẩy, torrent trúng nhãn thì không tải lên)",
     "轮询间隔（秒）": "Khoảng quét (giây)",
     "通知渠道": "Kênh thông báo",
     "速度": "Tốc độ",
-    "静默模式 (silent) - 自动上传": "Chế độ im lặng (silent) - tự tải lên"
+    "静默模式 (silent) - 自动上传": "Chế độ im lặng (silent) - tự tải lên",
+    "getUploadToken 失败: {}": "getUploadToken thất bại: {}",
+    "presign 失败: {}": "presign thất bại: {}",
+    "不支持的存储类型: {}": "Loại lưu trữ không được hỗ trợ: {}",
+    "插件命令": "Lệnh plugin",
+    "文件不存在: {}": "File không tồn tại: {}",
+    "新增 en-US / vi-VN 多语言资源（i18n.json），覆盖市场信息、配置表单、页面、通知、服务名称与运行时提示等展示文案。": "Thêm tài nguyên ngôn ngữ en-US / vi-VN (i18n.json), bao phủ thông tin chợ plugin, biểu mẫu cấu hình, trang, thông báo, tên dịch vụ và gợi ý khi chạy."
   }
 }
